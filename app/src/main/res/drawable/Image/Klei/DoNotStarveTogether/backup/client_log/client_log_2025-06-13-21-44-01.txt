@@ -1,0 +1,294 @@
+[00:00:01]: 
+System Memory:
+	Memory Load: 63%
+	Available Physical Memory: 2961m/8081m
+	Available Page File: 9622m/17809m
+	Available Virtual Memory: 134213454m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:01]: 
+Process Memory:
+	Peak Working Set Size: 33m
+	Working Set Size: 33m
+	Quota Peak Page Pool Usage: 256k
+	Quota Page Pool Usage: 254k
+	Quota Peak Non Paged Pool Usage:18k
+	Quota Non Paged Pool Usage: 18k
+	Page File Usage: 6m
+	Peak Page File Usage: 6m
+[00:00:01]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/ 
+[00:00:01]: Starting Up
+[00:00:01]: Version: 665003
+[00:00:01]: Current time: Sat May 31 22:29:02 2025
+
+[00:00:01]: Don't Starve Together: 665003 WIN32_STEAM
+[00:00:01]: Build Date: 3244
+[00:00:01]: Mode: 64-bit
+[00:00:01]: Parsing command line
+[00:00:01]: Command Line Arguments: 
+[00:00:01]: Initializing distribution platform
+[00:00:01]: Initializing Minidump handler
+[00:00:01]: ....Done
+[00:00:01]: Steam AppBuildID: 18136769
+[00:00:01]: ....Done
+[00:00:01]: PersistUserStorage is now APP:Klei//DoNotStarveTogether/408523563/ 
+[00:00:01]: Fixing DPI
+[00:00:01]: ...Done
+[00:00:01]: THREAD - started 'GAClient' (2296)
+[00:00:01]: CurlRequestManager::ClientThread::Main()
+[00:00:01]: ProfileIndex:5.42
+[00:00:01]: Mounting file system databundles/klump.zip successful.
+[00:00:01]: Mounting file system databundles/shaders.zip successful.
+[00:00:01]: Mounting file system databundles/fonts.zip successful.
+[00:00:01]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:01]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:01]: Mounting file system databundles/images.zip successful.
+[00:00:01]: Mounting file system databundles/scripts.zip successful.
+[00:00:03]: THREAD - started 'IC' (7908)
+[00:00:03]: Texture Streaming: ENABLED
+[00:00:03]: Texture Streaming: DISABLED
+[00:00:03]: Threaded Renderer: ENABLED
+[00:00:03]: THREAD - started 'SimUpdateThread' (3108)
+[00:00:03]: THREAD - started 'RenderThread' (11484)
+[00:00:03]: [Connect] PendingConnection::Reset(true)
+[00:00:03]: Platform: 1
+[00:00:03]: Network tick rate: U=15(2), D=0
+[00:00:03]: Authorized application G:\SteamLibrary\steamapps\common\Don't Starve Together\bin64\dontstarve_steam_x64.exe is enabled in the firewall.
+[00:00:03]: WindowsFirewall - Application already authorized
+[00:00:03]: THREAD - started 'StreamInput' (10312)
+[00:00:03]: loaded ping_cache
+[00:00:03]: Offline user ID: OU_76561198368789291
+[00:00:03]: Cached userid loaded:
+[00:00:03]: SteamID: 76561198368789291
+[00:00:03]: THREAD - started 'AsynTextureLoadthread' (12752)
+[00:00:03]: THREAD - started 'AsynTextureLoadthread' (4724)
+[00:00:03]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 10 Home Single Language
+    version                   10.0.19045
+    platformSpecific          SP 0.0
+    architecture              64-bit
+  CPU                       
+    clockSpeed                2201
+    name                      Intel(R) Core(TM) i7-3632QM CPU @ 2.20GHz
+    manufacturer              GenuineIntel
+    numCores                  4
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 8192
+  GPU                       
+    megsOfRam                 2048
+    videoModeDescription      
+    name                      NVIDIA GeForce GT 730M
+    driverVersion             24.21.13.9836
+    driverDate                20180624000000.000000-000
+    refreshRate               0
+
+[00:00:03]: cGame::InitializeOnMainThread
+[00:00:03]: WindowManager::Initialize
+[00:00:03]: CreateWindow: Requesting 1217,684 - 5/6/5 - -1/-1/-1 - 0
+[00:00:04]: CreateEGLContext: 12 configs found
+[00:00:04]:      0: 8/8/8 -  0/ 0/ 0 - 0
+[00:00:04]:      1: 8/8/8 -  0/16/ 0 - 0
+[00:00:04]:      2: 8/8/8 -  0/24/ 0 - 0
+[00:00:04]:      3: 8/8/8 -  0/24/ 8 - 0
+[00:00:04]:      4: 5/5/5 -  0/ 0/ 0 - 0
+[00:00:04]:      5: 5/5/5 -  0/16/ 0 - 0
+[00:00:04]:      6: 5/5/5 -  0/24/ 0 - 0
+[00:00:04]:      7: 5/5/5 -  0/24/ 8 - 0
+[00:00:04]:      8: 8/8/8 -  8/ 0/ 0 - 0
+[00:00:04]:      9: 8/8/8 -  8/16/ 0 - 0
+[00:00:04]:     10: 8/8/8 -  8/24/ 0 - 0
+[00:00:04]:     11: 8/8/8 -  8/24/ 8 - 0
+[00:00:04]: RestoreWindowPosition
+[00:00:04]:    Saved Client Pos (409 x 233)
+[00:00:04]:    Adjusted Window Pos (401 x 202)
+[00:00:04]: EnsureWindowOnScreen
+[00:00:04]:    All good.
+[00:00:04]: GLInfo
+[00:00:04]: ~~~~~~
+[00:00:04]: GL_VENDOR: Google Inc.
+[00:00:04]: GL_RENDERER: ANGLE (NVIDIA GeForce GT 730M)
+[00:00:04]: GL_VERSION: OpenGL ES 2.0 (ANGLE 1.0.0.2249)
+[00:00:04]: GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 1.00 (ANGLE 1.0.0.2249)
+[00:00:04]: THREAD - started 'WindowsInputManager' (18192)
+[00:00:04]: OpenGL extensions (19, 19):
+[00:00:04]: GL_ANGLE_depth_texture
+[00:00:04]: GL_ANGLE_framebuffer_blit
+[00:00:04]: GL_ANGLE_framebuffer_multisample
+[00:00:04]: GL_ANGLE_instanced_arrays
+[00:00:04]: GL_ANGLE_pack_reverse_row_order
+[00:00:04]: GL_ANGLE_texture_compression_dxt3
+[00:00:04]: GL_ANGLE_texture_compression_dxt5
+[00:00:04]: GL_ANGLE_texture_usage
+[00:00:04]: GL_ANGLE_translated_shader_source
+[00:00:04]: GL_EXT_read_format_bgra
+[00:00:04]: GL_EXT_robustness
+[00:00:04]: GL_EXT_texture_compression_dxt1
+[00:00:04]: GL_EXT_texture_format_BGRA8888
+[00:00:04]: GL_EXT_texture_storage
+[00:00:04]: GL_OES_get_program_binary
+[00:00:04]: GL_OES_packed_depth_stencil
+[00:00:04]: GL_OES_rgb8_rgba8
+[00:00:04]: GL_OES_standard_derivatives
+[00:00:04]: GL_OES_texture_npot
+[00:00:04]: GL_MAX_TEXTURE_SIZE = 16384
+[00:00:04]: GL_MAX_TEXTURE_IMAGE_UNITS = 16
+[00:00:04]: GL_MAX_RENDERBUFFER_SIZE = 16384
+[00:00:04]: GL_MAX_VIEWPORT_DIMS = 16384, 16384
+[00:00:04]: GL_MAX_VARYING_VECTORS = 10
+[00:00:04]: GL_MAX_VERTEX_ATTRIBS = 16
+[00:00:04]: GL_MAX_VERTEX_UNIFORM_VECTORS = 254
+[00:00:04]: GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS = 4
+[00:00:04]: GL_MAX_FRAGMENT_UNIFORM_VECTORS = 221
+[00:00:04]: 4 compressed texture formats
+[00:00:04]: texture format 0x83f0
+[00:00:04]: texture format 0x83f1
+[00:00:04]: texture format 0x83f2
+[00:00:04]: texture format 0x83f3
+[00:00:05]: Renderer initialize: Okay
+[00:00:06]: AnimManager initialize: Okay
+[00:00:06]: Buffers initialize: Okay
+[00:00:06]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:06]: GameSpecific initialize: Okay
+[00:00:06]: cGame::StartPlaying
+[00:00:06]: AppVersion::GetArchitecture() x64
+[00:00:06]: LOADING LUA
+[00:00:06]: DoLuaFile scripts/main.lua
+[00:00:06]: DoLuaFile loading buffer scripts/main.lua
+[00:00:13]:   taskgrouplist:	default	Together	
+[00:00:13]:   taskgrouplist:	classic	Classic	
+[00:00:13]:   taskgrouplist:	cave_default	Underground	
+[00:00:13]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:13]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:14]: Running main.lua
+	
+[00:00:14]: loaded modindex	
+[00:00:14]: ModIndex: Beginning normal load sequence.
+	
+[00:00:14]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:01:01]: LOADING LUA SUCCESS
+[00:01:01]: PlayerDeaths loaded morgue	6368	
+[00:01:01]: PlayerHistory loaded player_history (v2) len:1334	
+[00:01:01]: ServerPreferences loaded server_preferences	2	
+[00:01:01]: ConsoleScreenSettings could not load consolescreen	
+[00:01:01]: bloom_enabled	true	
+[00:01:01]: EnableShadeRenderer: 	true	
+[00:01:01]: loaded shardsaveindex	
+[00:01:01]: OnFilesLoaded()	
+[00:01:01]: OnUpdatePurchaseStateComplete	
+[00:01:01]: Klump load on boot started.	
+[00:01:01]: Klump files loaded: 	0	
+[00:01:03]: 	Load FE	
+[00:01:21]: 	Load FE: done	
+[00:01:21]: THREAD - started 'FilesExistAsyncThread' (1992)
+[00:01:21]: FilesExistAsyncThread started (26628 files)...
+[00:01:21]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/blocklist.txt (Failure)
+[00:01:21]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/adminlist.txt (Failure)
+[00:01:21]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/408523563/client_save/whitelist.txt (Failure)
+[00:01:21]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=665003	
+[00:01:21]: Check for write access: TRUE
+[00:01:21]: Check for read access: TRUE
+[00:01:21]: Available disk space for save files: 9822 MB
+[00:01:21]: ModIndex: Load sequence finished successfully.	
+[00:01:21]: Reset() returning
+[00:01:22]: FMOD detected a new audio device and set audio to the current default device.
+[00:01:22]: Do AutoLogin	
+[00:01:22]: [Steam] Auth Session Ticket requested...
+[00:01:23]: [Steam] Got Auth Session Ticket
+[00:01:26]: CURL ERROR: (motd.klei.com) [28]Resolving timed out after 5047 milliseconds
+[00:01:26]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=665003'. Result Code: 0, Status . Retrying (4).	
+[00:01:27]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=665003	
+[00:01:28]: [200] Account Communication Success (3)
+[00:01:28]: Logging in as KU_X5RJzTx1
+[00:01:32]: CURL ERROR: (motd.klei.com) [6]Could not resolve host: motd.klei.com
+[00:01:32]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=665003'. Result Code: 0, Status . Retrying (3).	
+[00:01:33]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=665003	
+[00:01:34]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/pricing_cache
+[00:01:34]: There is no active event to get the status of.
+[00:01:34]: could not load pending_keyvalues_prod
+[00:01:35]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook0_prod
+[00:01:35]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook2_prod
+[00:01:35]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook3_prod
+[00:01:35]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook5_prod
+[00:01:35]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook6_prod
+[00:01:35]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook7_prod
+[00:01:35]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook10_prod
+[00:01:35]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook11_prod
+[00:01:35]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook12_prod
+[00:01:35]: loaded inventory_cache_prod
+[00:01:35]: using inventory state token from cached file
+[00:01:36]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod
+[00:01:36]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod_sig
+[00:01:37]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:01:37]: [Workshop] ModQuery got 0 results
+[00:01:37]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:01:37]: [Workshop] ItemQuery finished downloading everything
+[00:01:38]: CURL ERROR: (motd.klei.com) [28]Resolving timed out after 5047 milliseconds
+[00:01:38]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=665003'. Result Code: 0, Status . Retrying (2).	
+[00:01:39]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=665003	
+[00:01:44]: CURL ERROR: (motd.klei.com) [28]Resolving timed out after 5031 milliseconds
+[00:01:44]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=665003'. Result Code: 0, Status . Retrying (1).	
+[00:01:45]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=665003	
+[00:01:47]: [MOTD] Done Loading.	
+[00:01:47]: [MOTD] Downloading image for box8 from https://klei-motd.klei.com/dst/febskill/steam/en/DST_SkillSpotlight_MOTD_b73aa.tex
+[00:01:48]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box8.tex
+[00:01:48]: [MOTD] Downloading image for box4 from https://klei-motd.klei.com/dst/febskill/steam/en/MOTD_Ancient_Skins_beec4.tex
+[00:01:49]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box4.tex
+[00:01:49]: [MOTD] Downloading image for box7 from https://klei-motd.klei.com/dst/febskill/steam/en/MOTD_Relic_abfbc.tex
+[00:01:50]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box7.tex
+[00:01:51]: [MOTD] Downloading image for box5 from https://klei-motd.klei.com/dst/febskill/steam/en/MOTD_LostAndFound_faf43.tex
+[00:01:52]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box5.tex
+[00:01:52]: [MOTD] Downloading image for box9 from https://klei-motd.klei.com/dst/febskill/steam/en/discord_776e2.tex
+[00:01:52]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box9.tex
+[00:01:52]: [MOTD] Downloading image for box1 from https://klei-motd.klei.com/dst/febskill/steam/en/LABRAT_item_3fffa.tex
+[00:01:53]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box1.tex
+[00:04:58]: ... FilesExistAsyncThread complete
+[00:08:49]: [Workshop] CancelDownloads for all pending downloads
+[00:09:01]: CURL ERROR: (lobby-v2-cdn.klei.com) [6]Could not resolve host: lobby-v2-cdn.klei.com
+[00:09:01]: CURL ERROR: (lobby-v2-cdn.klei.com) [6]Could not resolve host: lobby-v2-cdn.klei.com
+[00:09:01]: CURL ERROR: (lobby-v2-cdn.klei.com) [6]Could not resolve host: lobby-v2-cdn.klei.com
+[00:09:01]: CURL ERROR: (lobby-v2-cdn.klei.com) [6]Could not resolve host: lobby-v2-cdn.klei.com
+[00:09:01]: Failed to retrieve server listings
+[00:09:01]: Failed to retrieve server listings
+[00:09:01]: Failed to retrieve server listings
+[00:09:01]: Failed to retrieve server listings
+[00:09:05]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:09:05]: [Workshop] ModQuery got 0 results
+[00:09:05]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:09:05]: [Workshop] ItemQuery finished downloading everything
+[00:09:17]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:09:17]: [Workshop] ModQuery got 0 results
+[00:09:17]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:09:17]: [Workshop] ItemQuery finished downloading everything
+[00:09:23]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:09:23]: [Workshop] ModQuery got 0 results
+[00:09:23]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:09:23]: [Workshop] ItemQuery finished downloading everything
+[00:09:32]: CURL ERROR: (lobby-v2-cdn.klei.com) [6]Could not resolve host: lobby-v2-cdn.klei.com
+[00:09:32]: CURL ERROR: (lobby-v2-cdn.klei.com) [6]Could not resolve host: lobby-v2-cdn.klei.com
+[00:09:32]: CURL ERROR: (lobby-v2-cdn.klei.com) [6]Could not resolve host: lobby-v2-cdn.klei.com
+[00:09:32]: CURL ERROR: (lobby-v2-cdn.klei.com) [6]Could not resolve host: lobby-v2-cdn.klei.com
+[00:09:32]: Failed to retrieve server listings
+[00:09:32]: Failed to retrieve server listings
+[00:09:32]: Failed to retrieve server listings
+[00:09:32]: Failed to retrieve server listings
+[00:09:40]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:09:40]: [Workshop] ModQuery got 0 results
+[00:09:40]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:09:40]: [Workshop] ItemQuery finished downloading everything
+[00:09:51]: [Workshop] CancelDownloads for all pending downloads
+[00:09:51]: Collecting garbage...
+[00:09:51]: lua_gc took 0.08 seconds
+[00:09:51]: ~ShardLuaProxy()
+[00:09:51]: ~cEventLeaderboardProxy()
+[00:09:51]: ~ItemServerLuaProxy()
+[00:09:51]: ~InventoryLuaProxy()
+[00:09:51]: ~NetworkLuaProxy()
+[00:09:51]: ~SimLuaProxy()
+[00:09:51]: [Workshop] CancelDownloads for all pending downloads
+[00:09:51]: lua_close took 0.12 seconds
+[00:09:52]: [Workshop] CancelDownloads for all pending downloads
+[00:09:52]: [Steam] Auth ticket cancelled
+[00:09:52]: CurlRequestManager::ClientThread::Main() complete
+[00:09:52]: HttpClient2 discarded 0 callbacks.
+[00:09:52]: Shutting down

@@ -1,0 +1,4 @@
+[00:14:48]: [Death Announcement] Malvaza was killed by Darkness.
+[00:56:06]: [Death Announcement] NeverMore was killed by Spider.
+[01:48:46]: [Death Announcement] Malvaza was killed by Freezing.
+[01:48:51]: [Vote Announcement] rollback passed

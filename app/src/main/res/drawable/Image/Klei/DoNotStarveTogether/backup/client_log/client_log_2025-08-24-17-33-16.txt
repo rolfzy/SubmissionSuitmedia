@@ -1,0 +1,410 @@
+[00:00:01]: 
+System Memory:
+	Memory Load: 87%
+	Available Physical Memory: 1018m/8081m
+	Available Page File: 4188m/19345m
+	Available Virtual Memory: 134213454m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:01]: 
+Process Memory:
+	Peak Working Set Size: 33m
+	Working Set Size: 33m
+	Quota Peak Page Pool Usage: 255k
+	Quota Page Pool Usage: 253k
+	Quota Peak Non Paged Pool Usage:18k
+	Quota Non Paged Pool Usage: 17k
+	Page File Usage: 6m
+	Peak Page File Usage: 6m
+[00:00:01]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/ 
+[00:00:01]: Starting Up
+[00:00:01]: Version: 674842
+[00:00:01]: Current time: Fri Jun 13 21:44:02 2025
+
+[00:00:01]: Don't Starve Together: 674842 WIN32_STEAM
+[00:00:01]: Build Date: 3359
+[00:00:01]: Mode: 64-bit
+[00:00:01]: Parsing command line
+[00:00:01]: Command Line Arguments: 
+[00:00:01]: Initializing distribution platform
+[00:00:01]: Initializing Minidump handler
+[00:00:01]: ....Done
+[00:00:01]: Steam AppBuildID: 18849277
+[00:00:01]: ....Done
+[00:00:01]: PersistUserStorage is now APP:Klei//DoNotStarveTogether/408523563/ 
+[00:00:01]: Fixing DPI
+[00:00:01]: ...Done
+[00:00:01]: THREAD - started 'GAClient' (16228)
+[00:00:01]: CurlRequestManager::ClientThread::Main()
+[00:00:01]: ProfileIndex:5.20
+[00:00:01]: Mounting file system databundles/klump.zip successful.
+[00:00:01]: Mounting file system databundles/shaders.zip successful.
+[00:00:01]: Mounting file system databundles/fonts.zip successful.
+[00:00:01]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:01]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:01]: Mounting file system databundles/images.zip successful.
+[00:00:01]: Mounting file system databundles/scripts.zip successful.
+[00:00:01]: THREAD - started 'IC' (27632)
+[00:00:01]: Texture Streaming: ENABLED
+[00:00:01]: Texture Streaming: DISABLED
+[00:00:01]: Threaded Renderer: ENABLED
+[00:00:01]: THREAD - started 'SimUpdateThread' (19352)
+[00:00:01]: THREAD - started 'RenderThread' (33672)
+[00:00:01]: [Connect] PendingConnection::Reset(true)
+[00:00:01]: Platform: 1
+[00:00:01]: Network tick rate: U=15(2), D=0
+[00:00:01]: Authorized application G:\SteamLibrary\steamapps\common\Don't Starve Together\bin64\dontstarve_steam_x64.exe is enabled in the firewall.
+[00:00:01]: WindowsFirewall - Application already authorized
+[00:00:01]: THREAD - started 'StreamInput' (9116)
+[00:00:01]: loaded ping_cache
+[00:00:01]: Offline user ID: OU_76561198368789291
+[00:00:01]: Cached userid loaded:
+[00:00:01]: SteamID: 76561198368789291
+[00:00:01]: THREAD - started 'AsynTextureLoadthread' (31684)
+[00:00:01]: THREAD - started 'AsynTextureLoadthread' (6556)
+[00:00:01]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 10 Home Single Language
+    version                   10.0.19045
+    platformSpecific          SP 0.0
+    architecture              64-bit
+  CPU                       
+    clockSpeed                2201
+    name                      Intel(R) Core(TM) i7-3632QM CPU @ 2.20GHz
+    manufacturer              GenuineIntel
+    numCores                  4
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 8192
+  GPU                       
+    megsOfRam                 2048
+    videoModeDescription      
+    name                      NVIDIA GeForce GT 730M
+    driverVersion             24.21.13.9836
+    driverDate                20180624000000.000000-000
+    refreshRate               0
+
+[00:00:01]: cGame::InitializeOnMainThread
+[00:00:01]: WindowManager::Initialize
+[00:00:01]: CreateWindow: Requesting 1217,684 - 5/6/5 - -1/-1/-1 - 0
+[00:00:03]: CreateEGLContext: 12 configs found
+[00:00:03]:      0: 8/8/8 -  0/ 0/ 0 - 0
+[00:00:03]:      1: 8/8/8 -  0/16/ 0 - 0
+[00:00:03]:      2: 8/8/8 -  0/24/ 0 - 0
+[00:00:03]:      3: 8/8/8 -  0/24/ 8 - 0
+[00:00:03]:      4: 5/5/5 -  0/ 0/ 0 - 0
+[00:00:03]:      5: 5/5/5 -  0/16/ 0 - 0
+[00:00:03]:      6: 5/5/5 -  0/24/ 0 - 0
+[00:00:03]:      7: 5/5/5 -  0/24/ 8 - 0
+[00:00:03]:      8: 8/8/8 -  8/ 0/ 0 - 0
+[00:00:03]:      9: 8/8/8 -  8/16/ 0 - 0
+[00:00:03]:     10: 8/8/8 -  8/24/ 0 - 0
+[00:00:03]:     11: 8/8/8 -  8/24/ 8 - 0
+[00:00:03]: RestoreWindowPosition
+[00:00:03]:    Saved Client Pos (409 x 233)
+[00:00:03]:    Adjusted Window Pos (401 x 202)
+[00:00:03]: EnsureWindowOnScreen
+[00:00:03]:    All good.
+[00:00:03]: GLInfo
+[00:00:03]: ~~~~~~
+[00:00:03]: GL_VENDOR: Google Inc.
+[00:00:03]: GL_RENDERER: ANGLE (NVIDIA GeForce GT 730M)
+[00:00:03]: GL_VERSION: OpenGL ES 2.0 (ANGLE 1.0.0.2249)
+[00:00:03]: GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 1.00 (ANGLE 1.0.0.2249)
+[00:00:03]: OpenGL extensions (19, 19):
+[00:00:03]: GL_ANGLE_depth_texture
+[00:00:03]: GL_ANGLE_framebuffer_blit
+[00:00:03]: GL_ANGLE_framebuffer_multisample
+[00:00:03]: GL_ANGLE_instanced_arrays
+[00:00:03]: GL_ANGLE_pack_reverse_row_order
+[00:00:03]: GL_ANGLE_texture_compression_dxt3
+[00:00:03]: GL_ANGLE_texture_compression_dxt5
+[00:00:03]: GL_ANGLE_texture_usage
+[00:00:03]: GL_ANGLE_translated_shader_source
+[00:00:03]: GL_EXT_read_format_bgra
+[00:00:03]: GL_EXT_robustness
+[00:00:03]: GL_EXT_texture_compression_dxt1
+[00:00:03]: GL_EXT_texture_format_BGRA8888
+[00:00:03]: GL_EXT_texture_storage
+[00:00:03]: GL_OES_get_program_binary
+[00:00:03]: GL_OES_packed_depth_stencil
+[00:00:03]: GL_OES_rgb8_rgba8
+[00:00:03]: GL_OES_standard_derivatives
+[00:00:03]: GL_OES_texture_npot
+[00:00:03]: GL_MAX_TEXTURE_SIZE = 16384
+[00:00:03]: GL_MAX_TEXTURE_IMAGE_UNITS = 16
+[00:00:03]: GL_MAX_RENDERBUFFER_SIZE = 16384
+[00:00:03]: GL_MAX_VIEWPORT_DIMS = 16384, 16384
+[00:00:03]: GL_MAX_VARYING_VECTORS = 10
+[00:00:03]: GL_MAX_VERTEX_ATTRIBS = 16
+[00:00:03]: GL_MAX_VERTEX_UNIFORM_VECTORS = 254
+[00:00:03]: GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS = 4
+[00:00:03]: GL_MAX_FRAGMENT_UNIFORM_VECTORS = 221
+[00:00:03]: 4 compressed texture formats
+[00:00:03]: texture format 0x83f0
+[00:00:03]: texture format 0x83f1
+[00:00:03]: texture format 0x83f2
+[00:00:03]: texture format 0x83f3
+[00:00:03]: THREAD - started 'WindowsInputManager' (17908)
+[00:00:04]: Renderer initialize: Okay
+[00:00:05]: AnimManager initialize: Okay
+[00:00:05]: Buffers initialize: Okay
+[00:00:05]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:05]: GameSpecific initialize: Okay
+[00:00:05]: cGame::StartPlaying
+[00:00:05]: AppVersion::GetArchitecture() x64
+[00:00:05]: LOADING LUA
+[00:00:05]: DoLuaFile scripts/main.lua
+[00:00:05]: DoLuaFile loading buffer scripts/main.lua
+[00:00:12]:   taskgrouplist:	default	Together	
+[00:00:12]:   taskgrouplist:	classic	Classic	
+[00:00:12]:   taskgrouplist:	cave_default	Underground	
+[00:00:12]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:12]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:12]: Running main.lua
+	
+[00:00:12]: loaded modindex	
+[00:00:12]: ModIndex: Beginning normal load sequence.
+	
+[00:00:13]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:51]: LOADING LUA SUCCESS
+[00:00:51]: CURL ERROR: (dst.metrics.klei.com) [6]Could not resolve host: dst.metrics.klei.com
+[00:00:52]: PlayerDeaths loaded morgue	6368	
+[00:00:52]: PlayerHistory loaded player_history (v2) len:1334	
+[00:00:52]: ServerPreferences loaded server_preferences	2	
+[00:00:52]: ConsoleScreenSettings could not load consolescreen	
+[00:00:52]: bloom_enabled	true	
+[00:00:52]: EnableShadeRenderer: 	true	
+[00:00:52]: loaded shardsaveindex	
+[00:00:52]: OnFilesLoaded()	
+[00:00:53]: OnUpdatePurchaseStateComplete	
+[00:00:53]: Klump load on boot started.	
+[00:00:53]: Klump files loaded: 	0	
+[00:00:53]: CURL ERROR: (dst.metrics.klei.com) [28]Resolving timed out after 5047 milliseconds
+[00:00:58]: 	Load FE	
+[00:01:12]: 	Load FE: done	
+[00:01:12]: THREAD - started 'FilesExistAsyncThread' (13952)
+[00:01:12]: FilesExistAsyncThread started (27072 files)...
+[00:01:12]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/blocklist.txt (Failure)
+[00:01:12]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/adminlist.txt (Failure)
+[00:01:12]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/408523563/client_save/whitelist.txt (Failure)
+[00:01:12]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=674842	
+[00:01:13]: Check for write access: TRUE
+[00:01:13]: Check for read access: TRUE
+[00:01:13]: Available disk space for save files: 6957 MB
+[00:01:13]: ModIndex: Load sequence finished successfully.	
+[00:01:13]: Reset() returning
+[00:01:13]: Do AutoLogin	
+[00:01:13]: [Steam] Auth Session Ticket requested...
+[00:01:14]: [Steam] Got Auth Session Ticket
+[00:01:17]: CURL ERROR: (motd.klei.com) [28]Resolving timed out after 5046 milliseconds
+[00:01:17]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=674842'. Result Code: 0, Status . Retrying (4).	
+[00:01:18]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=674842	
+[00:01:22]: [200] Account Communication Success (3)
+[00:01:22]: Logging in as KU_X5RJzTx1
+[00:01:23]: CURL ERROR: (motd.klei.com) [28]Resolving timed out after 5078 milliseconds
+[00:01:23]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=674842'. Result Code: 0, Status . Retrying (3).	
+[00:01:24]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=674842	
+[00:01:27]: [MOTD] Done Loading.	
+[00:01:27]: [MOTD] Downloading image for box8 from https://klei-motd.klei.com/dst/kfest2025/steam/en/HTmotd_9896c.tex
+[00:01:32]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box8.tex
+[00:01:32]: [MOTD] Downloading image for box4 from https://klei-motd.klei.com/dst/kfest2025/steam/en/moonbound_ches_4fd2a.tex
+[00:01:32]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box4.tex
+[00:01:32]: [MOTD] Downloading image for box7 from https://klei-motd.klei.com/dst/kfest2025/steam/en/witchitem_kf_474eb.tex
+[00:01:33]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box7.tex
+[00:01:33]: [MOTD] Downloading image for box5 from https://klei-motd.klei.com/dst/kfest2025/steam/en/discord_776e2.tex
+[00:01:34]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box5.tex
+[00:01:35]: CURL ERROR: (items.kleientertainment.com) [6]Could not resolve host: items.kleientertainment.com
+[00:01:35]: CURL ERROR: (lobby-v2-cdn.klei.com) [6]Could not resolve host: lobby-v2-cdn.klei.com
+[00:01:35]: Error retrieving validating skins data.
+[00:01:35]: ERROR reading region capabilities. 
+[00:01:36]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:01:36]: [Workshop] ModQuery got 0 results
+[00:01:36]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:01:36]: [Workshop] ItemQuery finished downloading everything
+[00:05:17]: ... FilesExistAsyncThread complete
+[00:09:23]: [Connect] OnDirectJoinRequested( '', '-', '90268604964606988' )
+[00:09:23]: [Connect] PendingConnection::Reset(true)
+[00:09:23]: [Connect] PendingConnection::Reset(true)
+[00:09:23]: [Workshop] CancelDownloads for all pending downloads
+[00:09:23]: [Connect] InternalInitClient <250592808340829549>
+[00:09:23]: [Shard] Starting shard mode as player
+[00:09:23]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:09:23]: [Connect] Sending ping(s)...
+[00:09:23]: [P2P] Create session: 19.96.136.196|1 '90268604964606988'
+[00:09:23]: [Connect] Punchthrough address is 19.96.136.196|1.
+[00:09:23]: [Connect] Punchthrough Ping 19.96.136.196|1
+[00:09:23]: [P2P] Sent to 19.96.136.196|1 '90268604964606988'
+[00:09:23]: [Connect] Punchthrough Ping 19.96.136.196|1
+[00:09:24]: [Connect] Punchthrough Ping 19.96.136.196|1
+[00:09:24]: [Connect] Punchthrough Ping 19.96.136.196|1
+[00:09:24]: [Connect] Punchthrough Ping 19.96.136.196|1
+[00:09:24]: [Connect] Punchthrough Ping 19.96.136.196|1
+[00:09:24]: [Connect] Punchthrough Ping 19.96.136.196|1
+[00:09:25]: [Connect] Punchthrough Ping 19.96.136.196|1
+[00:09:25]: [Connect] Punchthrough Ping 19.96.136.196|1
+[00:09:38]: [P2P] Received from 19.96.136.196|1 '90268604964606988'
+[00:09:38]: [Connect] Ping response from 19.96.136.196|1
+[00:09:38]: [Connect] Joining server from ping response...
+[00:09:38]: Friends are currently playing in 2 games(s)!
+[00:09:38]: You belong to 2 clan(s)!
+[00:10:04]: [Connect] Got join server response from lua
+[00:10:05]: [200] Account Communication Success (13)
+[00:10:05]: [Connect] PendingConnectionDoConnect to 19.96.136.196|1
+[00:10:05]: [Connect] DirectConnect to 19.96.136.196|1
+[00:10:05]: [P2P] Sent to 19.96.136.196|1 '90268604964606988'
+[00:10:05]: [P2P] Received from 19.96.136.196|1 '90268604964606988'
+[00:10:06]: [Connect] PendingConnection::Reset(true)
+[00:10:06]: PushNetworkDisconnectEvent With Reason: "ID_INVALID_PASSWORD", reset: true
+[00:10:06]: [Shard] Stopping shard mode
+[00:10:06]: [Workshop] CancelDownloads for all pending downloads
+[00:10:09]: [Workshop] CancelDownloads for all pending downloads
+[00:10:09]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:10:09]: [Workshop] ModQuery got 0 results
+[00:10:09]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:10:09]: [Workshop] ItemQuery finished downloading everything
+[00:10:29]: [Connect] OnDirectJoinRequested( '', '-', '90268604964606988' )
+[00:10:29]: [Connect] PendingConnection::Reset(true)
+[00:10:29]: [Connect] PendingConnection::Reset(true)
+[00:10:29]: [Workshop] CancelDownloads for all pending downloads
+[00:10:29]: [Connect] InternalInitClient <8653507890653286985>
+[00:10:29]: [Shard] Starting shard mode as player
+[00:10:29]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:10:29]: [Connect] Sending ping(s)...
+[00:10:29]: [Connect] Punchthrough address is 19.96.136.196|1.
+[00:10:29]: [Connect] Punchthrough Ping 19.96.136.196|1
+[00:10:29]: [P2P] Sent to 19.96.136.196|1 '90268604964606988'
+[00:10:29]: [P2P] Received from 19.96.136.196|1 '90268604964606988'
+[00:10:29]: [Connect] Ping response from 19.96.136.196|1
+[00:10:29]: [Connect] Joining server from ping response...
+[00:10:37]: [Connect] Got join server response from lua
+[00:10:37]: [200] Account Communication Success (13)
+[00:10:37]: [Connect] PendingConnectionDoConnect to 19.96.136.196|1
+[00:10:37]: [Connect] DirectConnect to 19.96.136.196|1
+[00:10:37]: Connection accepted to 19.96.136.196|1 <8634899406050186568>
+[00:10:37]: Network external address discovered: 186.215.77.98|1
+[00:10:37]: SendClientHandShakePacket to <8634899406050186568>
+[00:10:37]: DeserializeHandShakeServerListing
+[00:10:37]: Network tick rate: U=10(3), D=15
+[00:10:37]: Platform: 1
+[00:10:37]: Version: 674842
+[00:10:37]: [Steam] Game Connection initiated
+[00:10:38]: SendClientInventoryHandShakePacket to <8634899406050186568>
+[00:10:38]: Begin Session: 2D5D2D17CEF154C6
+[00:10:38]: Done Downloading Client Object Data
+[00:10:38]: DownloadMods and temp disable	
+[00:10:38]: Failed to find mod workshop-2285992327 v:200929	
+[00:10:39]: Failed to find mod workshop-3270112719 v:1.0	
+[00:10:39]: Failed to find mod workshop-378160973 v:1.7.5	
+[00:10:39]: Failed to find mod workshop-1185229307 v:96	
+[00:10:39]: Failed to find mod workshop-2281925291 v:1.1	
+[00:10:39]: Failed to find mod workshop-2311599832 v:1.9	
+[00:10:39]: Failed to find mod workshop-2465171637 v:0.9.1	
+[00:10:39]: DownloadTempMods(7)
+[00:10:59]: ModWorkshop::OnError: Failed getting temp mod details
+[00:10:59]: ModWorkshop::CompleteCallback (failure, Failed getting temp mod details) set
+[00:10:59]: SimLuaProxy::OnDownloadTempModsComplete(failed, Failed getting temp mod details)
+[00:10:59]: !!!!  Warning  !!!!
+[00:10:59]: Downloading server mods failed
+[00:10:59]: Failed getting temp mod details
+[00:10:59]: [Connect] PendingConnection::Reset(true)
+[00:10:59]: PushNetworkDisconnectEvent With Reason: "SERVER_MODS_WORKSHOP_FAILURE", reset: true
+[00:10:59]: [Steam] Game Connection terminated (325093572|1)
+[00:10:59]: [Shard] Stopping shard mode
+[00:10:59]: [Workshop] CancelDownloads for all pending downloads
+[00:11:09]: [Workshop] CancelDownloads for all pending downloads
+[00:11:09]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:11:09]: [Workshop] ModQuery got 0 results
+[00:11:09]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:11:09]: [Workshop] ItemQuery finished downloading everything
+[00:11:20]: [Connect] OnDirectJoinRequested( '', '-', '90268604964606988' )
+[00:11:20]: [Connect] PendingConnection::Reset(true)
+[00:11:20]: [Connect] PendingConnection::Reset(true)
+[00:11:20]: [Workshop] CancelDownloads for all pending downloads
+[00:11:20]: [Connect] InternalInitClient <605543468166963006>
+[00:11:20]: [Shard] Starting shard mode as player
+[00:11:20]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:11:20]: [Connect] Sending ping(s)...
+[00:11:21]: [Connect] Punchthrough address is 19.96.136.196|1.
+[00:11:21]: [Connect] Punchthrough Ping 19.96.136.196|1
+[00:11:21]: [P2P] Sent to 19.96.136.196|1 '90268604964606988'
+[00:11:21]: [P2P] Received from 19.96.136.196|1 '90268604964606988'
+[00:11:21]: [Connect] Punchthrough Ping 19.96.136.196|1
+[00:11:21]: [Connect] Ping response from 19.96.136.196|1
+[00:11:21]: [Connect] Joining server from ping response...
+[00:11:36]: [Connect] Got join server response from lua
+[00:11:36]: [200] Account Communication Success (13)
+[00:11:36]: [Connect] PendingConnectionDoConnect to 19.96.136.196|1
+[00:11:36]: [Connect] DirectConnect to 19.96.136.196|1
+[00:11:36]: [P2P] Sent to 19.96.136.196|1 '90268604964606988'
+[00:11:38]: [P2P] Received from 19.96.136.196|1 '90268604964606988'
+[00:11:39]: Connection accepted to 19.96.136.196|1 <8634899406050186568>
+[00:11:39]: Network external address discovered: 186.215.77.98|1
+[00:11:39]: SendClientHandShakePacket to <8634899406050186568>
+[00:11:40]: DeserializeHandShakeServerListing
+[00:11:40]: Network tick rate: U=10(3), D=15
+[00:11:40]: Platform: 1
+[00:11:40]: Version: 674842
+[00:11:40]: [Steam] Game Connection initiated
+[00:11:40]: SendClientInventoryHandShakePacket to <8634899406050186568>
+[00:11:41]: Begin Session: 2D5D2D17CEF154C6
+[00:11:41]: Done Downloading Client Object Data
+[00:11:41]: DownloadMods and temp disable	
+[00:11:41]: Failed to find mod workshop-2285992327 v:200929	
+[00:11:41]: Failed to find mod workshop-3270112719 v:1.0	
+[00:11:41]: Failed to find mod workshop-378160973 v:1.7.5	
+[00:11:41]: Failed to find mod workshop-1185229307 v:96	
+[00:11:41]: Failed to find mod workshop-2281925291 v:1.1	
+[00:11:41]: Failed to find mod workshop-2311599832 v:1.9	
+[00:11:41]: Failed to find mod workshop-2465171637 v:0.9.1	
+[00:11:41]: DownloadTempMods(7)
+[00:11:41]: [Workshop] ModQuery got 7 results
+[00:11:41]: [Workshop] ModQuery queued to download IDs: 2285992327 3270112719 378160973 1185229307 2281925291 2311599832 2465171637
+[00:11:41]: Temp mod listing complete.
+[00:11:52]: [Workshop] OnDownloadPublishedUGCFile [1] 2285992327
+[00:11:52]: [Workshop] ODPUF noticed this is a legacy item
+[00:11:52]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\2285992327\1667982787569194897_legacy.bin
+[00:12:04]: [Workshop] UMFD is now trying to unpack the mod
+[00:12:04]: DelDirectory [../mods/workshop-2285992327] 2: FAILED
+[00:12:04]: cWorkshopMod::UnzipMod ../mods/workshop-2285992327
+[00:12:08]: [Workshop] OnDownloadPublishedUGCFile [1] 3270112719
+[00:12:08]: [Workshop] OnDownloadPublishedUGCFile [1] 378160973
+[00:12:11]: [Workshop] OnDownloadPublishedUGCFile [1] 1185229307
+[00:12:23]: [Workshop] OnDownloadPublishedUGCFile [16] 2281925291
+[00:12:23]: [Workshop] ODPUF failed entirely: 16
+[00:12:25]: [Workshop] OnDownloadPublishedUGCFile [1] 2311599832
+[00:12:28]: [Workshop] OnDownloadPublishedUGCFile [1] 2465171637
+[00:12:28]: [Workshop] ODPUF temp mods completed
+[00:12:28]: ModWorkshop::CompleteCallback (success, Temp mods were updated.) set
+[00:12:28]: SimLuaProxy::OnDownloadTempModsComplete(ok., Temp mods were updated.)
+[00:12:28]: !!!!  Warning  !!!!
+[00:12:28]: Downloading server mods failed
+[00:12:28]: The server's version of Finder Redux does not match the version on the Steam Workshop. Server version: 1.1 Workshop version: 
+[00:12:28]: [Connect] PendingConnection::Reset(true)
+[00:12:28]: PushNetworkDisconnectEvent With Reason: "SERVER_MODS_WORKSHOP_VERSION_MISMATCH", reset: true
+[00:12:28]: [Steam] Game Connection terminated (325093572|1)
+[00:12:28]: [Shard] Stopping shard mode
+[00:12:28]: [Workshop] CancelDownloads for all pending downloads
+[00:13:24]: [Workshop] CancelDownloads for all pending downloads
+[00:13:24]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:13:24]: [Workshop] ModQuery got 0 results
+[00:13:24]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:13:24]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 2285992327
+[00:13:24]: [Workshop] ItemQuery deleting 1 pending mods marked to delete
+[00:13:24]: [Workshop] Deleting directory: ../mods/workshop-2285992327
+[00:13:24]: [Workshop] ItemQuery finished downloading everything
+[00:13:32]: [Workshop] CancelDownloads for all pending downloads
+[00:13:32]: Collecting garbage...
+[00:13:32]: lua_gc took 0.09 seconds
+[00:13:32]: ~ShardLuaProxy()
+[00:13:32]: ~cEventLeaderboardProxy()
+[00:13:32]: ~ItemServerLuaProxy()
+[00:13:32]: ~InventoryLuaProxy()
+[00:13:32]: ~NetworkLuaProxy()
+[00:13:32]: ~SimLuaProxy()
+[00:13:32]: [Workshop] CancelDownloads for all pending downloads
+[00:13:32]: lua_close took 0.21 seconds
+[00:13:33]: [Workshop] CancelDownloads for all pending downloads
+[00:13:33]: [Steam] Auth ticket cancelled
+[00:13:34]: CurlRequestManager::ClientThread::Main() complete
+[00:13:34]: HttpClient2 discarded 0 callbacks.
+[00:13:34]: Shutting down

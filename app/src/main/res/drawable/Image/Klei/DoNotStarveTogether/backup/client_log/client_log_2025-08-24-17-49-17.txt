@@ -1,0 +1,1188 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 79%
+	Available Physical Memory: 1693m/8081m
+	Available Page File: 4901m/13946m
+	Available Virtual Memory: 134213454m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 33m
+	Working Set Size: 33m
+	Quota Peak Page Pool Usage: 256k
+	Quota Page Pool Usage: 254k
+	Quota Peak Non Paged Pool Usage:18k
+	Quota Non Paged Pool Usage: 18k
+	Page File Usage: 6m
+	Peak Page File Usage: 6m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 682257
+[00:00:00]: Current time: Sun Aug 24 17:33:16 2025
+
+[00:00:00]: Don't Starve Together: 682257 WIN32_STEAM
+[00:00:00]: Build Date: 3490
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:01]: Steam AppBuildID: 19504765
+[00:00:01]: ....Done
+[00:00:01]: PersistUserStorage is now APP:Klei//DoNotStarveTogether/408523563/ 
+[00:00:01]: Fixing DPI
+[00:00:01]: ...Done
+[00:00:01]: THREAD - started 'GAClient' (15176)
+[00:00:01]: CurlRequestManager::ClientThread::Main()
+[00:00:02]: ProfileIndex:5.26
+[00:00:02]: Mounting file system databundles/klump.zip successful.
+[00:00:02]: Mounting file system databundles/shaders.zip successful.
+[00:00:02]: Mounting file system databundles/fonts.zip successful.
+[00:00:02]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:02]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:02]: Mounting file system databundles/images.zip successful.
+[00:00:02]: Mounting file system databundles/scripts.zip successful.
+[00:00:03]: THREAD - started 'IC' (14792)
+[00:00:03]: Texture Streaming: ENABLED
+[00:00:03]: Small Textures: DISABLED
+[00:00:03]: Threaded Renderer: ENABLED
+[00:00:03]: THREAD - started 'SimUpdateThread' (2232)
+[00:00:03]: THREAD - started 'RenderThread' (3868)
+[00:00:03]: [Connect] PendingConnection::Reset(true)
+[00:00:03]: Platform: 1
+[00:00:03]: Network tick rate: U=15(2), D=0
+[00:00:03]: Authorized application G:\SteamLibrary\steamapps\common\Don't Starve Together\bin64\dontstarve_steam_x64.exe is enabled in the firewall.
+[00:00:03]: WindowsFirewall - Application already authorized
+[00:00:03]: THREAD - started 'StreamInput' (2672)
+[00:00:03]: loaded ping_cache
+[00:00:03]: Offline user ID: OU_76561198368789291
+[00:00:03]: Cached userid loaded:
+[00:00:03]: SteamID: 76561198368789291
+[00:00:03]: THREAD - started 'AsynTextureLoadthread' (15640)
+[00:00:03]: THREAD - started 'AsynTextureLoadthread' (15636)
+[00:00:04]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 10 Home Single Language
+    version                   10.0.19045
+    platformSpecific          SP 0.0
+    architecture              64-bit
+  CPU                       
+    clockSpeed                2201
+    name                      Intel(R) Core(TM) i7-3632QM CPU @ 2.20GHz
+    manufacturer              GenuineIntel
+    numCores                  4
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 8192
+  GPU                       
+    megsOfRam                 2048
+    videoModeDescription      
+    name                      NVIDIA GeForce GT 730M
+    driverVersion             24.21.13.9836
+    driverDate                20180624000000.000000-000
+    refreshRate               0
+
+[00:00:04]: cGame::InitializeOnMainThread
+[00:00:04]: WindowManager::Initialize
+[00:00:04]: CreateWindow: Requesting 1217,684 - 5/6/5 - -1/-1/-1 - 0
+[00:00:06]: CreateEGLContext: 12 configs found
+[00:00:06]:      0: 8/8/8 -  0/ 0/ 0 - 0
+[00:00:06]:      1: 8/8/8 -  0/16/ 0 - 0
+[00:00:06]:      2: 8/8/8 -  0/24/ 0 - 0
+[00:00:06]:      3: 8/8/8 -  0/24/ 8 - 0
+[00:00:06]:      4: 5/5/5 -  0/ 0/ 0 - 0
+[00:00:06]:      5: 5/5/5 -  0/16/ 0 - 0
+[00:00:06]:      6: 5/5/5 -  0/24/ 0 - 0
+[00:00:06]:      7: 5/5/5 -  0/24/ 8 - 0
+[00:00:06]:      8: 8/8/8 -  8/ 0/ 0 - 0
+[00:00:06]:      9: 8/8/8 -  8/16/ 0 - 0
+[00:00:06]:     10: 8/8/8 -  8/24/ 0 - 0
+[00:00:06]:     11: 8/8/8 -  8/24/ 8 - 0
+[00:00:06]: RestoreWindowPosition
+[00:00:06]:    Saved Client Pos (409 x 233)
+[00:00:06]:    Adjusted Window Pos (401 x 202)
+[00:00:06]: EnsureWindowOnScreen
+[00:00:06]:    All good.
+[00:00:06]: GLInfo
+[00:00:06]: ~~~~~~
+[00:00:06]: GL_VENDOR: Google Inc.
+[00:00:06]: GL_RENDERER: ANGLE (NVIDIA GeForce GT 730M)
+[00:00:06]: GL_VERSION: OpenGL ES 2.0 (ANGLE 1.0.0.2249)
+[00:00:06]: GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 1.00 (ANGLE 1.0.0.2249)
+[00:00:06]: THREAD - started 'WindowsInputManager' (1624)
+[00:00:06]: OpenGL extensions (19, 19):
+[00:00:06]: GL_ANGLE_depth_texture
+[00:00:06]: GL_ANGLE_framebuffer_blit
+[00:00:06]: GL_ANGLE_framebuffer_multisample
+[00:00:06]: GL_ANGLE_instanced_arrays
+[00:00:06]: GL_ANGLE_pack_reverse_row_order
+[00:00:06]: GL_ANGLE_texture_compression_dxt3
+[00:00:06]: GL_ANGLE_texture_compression_dxt5
+[00:00:06]: GL_ANGLE_texture_usage
+[00:00:06]: GL_ANGLE_translated_shader_source
+[00:00:06]: GL_EXT_read_format_bgra
+[00:00:06]: GL_EXT_robustness
+[00:00:06]: GL_EXT_texture_compression_dxt1
+[00:00:06]: GL_EXT_texture_format_BGRA8888
+[00:00:06]: GL_EXT_texture_storage
+[00:00:06]: GL_OES_get_program_binary
+[00:00:06]: GL_OES_packed_depth_stencil
+[00:00:06]: GL_OES_rgb8_rgba8
+[00:00:06]: GL_OES_standard_derivatives
+[00:00:06]: GL_OES_texture_npot
+[00:00:06]: GL_MAX_TEXTURE_SIZE = 16384
+[00:00:06]: GL_MAX_TEXTURE_IMAGE_UNITS = 16
+[00:00:06]: GL_MAX_RENDERBUFFER_SIZE = 16384
+[00:00:06]: GL_MAX_VIEWPORT_DIMS = 16384, 16384
+[00:00:06]: GL_MAX_VARYING_VECTORS = 10
+[00:00:06]: GL_MAX_VERTEX_ATTRIBS = 16
+[00:00:06]: GL_MAX_VERTEX_UNIFORM_VECTORS = 254
+[00:00:06]: GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS = 4
+[00:00:06]: GL_MAX_FRAGMENT_UNIFORM_VECTORS = 221
+[00:00:06]: 4 compressed texture formats
+[00:00:06]: texture format 0x83f0
+[00:00:06]: texture format 0x83f1
+[00:00:06]: texture format 0x83f2
+[00:00:06]: texture format 0x83f3
+[00:00:07]: Renderer initialize: Okay
+[00:00:07]: AnimManager initialize: Okay
+[00:00:08]: Buffers initialize: Okay
+[00:00:08]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:08]: GameSpecific initialize: Okay
+[00:00:08]: cGame::StartPlaying
+[00:00:08]: AppVersion::GetArchitecture() x64
+[00:00:08]: LOADING LUA
+[00:00:08]: DoLuaFile scripts/main.lua
+[00:00:08]: DoLuaFile loading buffer scripts/main.lua
+[00:00:15]:   taskgrouplist:	default	Together	
+[00:00:15]:   taskgrouplist:	classic	Classic	
+[00:00:15]:   taskgrouplist:	cave_default	Underground	
+[00:00:15]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:15]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:16]: Running main.lua
+	
+[00:00:16]: loaded modindex	
+[00:00:16]: ModIndex: Beginning normal load sequence.
+	
+[00:00:16]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:53]: LOADING LUA SUCCESS
+[00:00:54]: PlayerDeaths loaded morgue	6368	
+[00:00:54]: PlayerHistory loaded player_history (v2) len:1334	
+[00:00:54]: ServerPreferences loaded server_preferences	2	
+[00:00:54]: ConsoleScreenSettings could not load consolescreen	
+[00:00:54]: bloom_enabled	true	
+[00:00:54]: EnableShadeRenderer: 	true	
+[00:00:54]: loaded shardsaveindex	
+[00:00:54]: OnFilesLoaded()	
+[00:00:54]: OnUpdatePurchaseStateComplete	
+[00:00:54]: Klump load on boot started.	
+[00:00:54]: Klump files loaded: 	0	
+[00:00:58]: 	Load FE	
+[00:01:11]: 	Load FE: done	
+[00:01:12]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/blocklist.txt (Failure)
+[00:01:12]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/adminlist.txt (Failure)
+[00:01:12]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/408523563/client_save/whitelist.txt (Failure)
+[00:01:12]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257	
+[00:01:13]: THREAD - started 'FilesExistAsyncThread' (10244)
+[00:01:13]: FilesExistAsyncThread started (27242 files)...
+[00:01:13]: Check for write access: TRUE
+[00:01:13]: Check for read access: TRUE
+[00:01:13]: Available disk space for save files: 5667 MB
+[00:01:13]: ModIndex: Load sequence finished successfully.	
+[00:01:13]: Reset() returning
+[00:01:15]: [MOTD] Done Loading.	
+[00:01:15]: [MOTD] Downloading image for box8 from https://klei-motd.klei.com/dst/kfest2025/steam/en/forgon_82042.tex
+[00:01:15]: Do AutoLogin	
+[00:01:15]: [Steam] Auth Session Ticket requested...
+[00:01:16]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box8.tex
+[00:01:16]: [MOTD] Downloading image for box7 from https://klei-motd.klei.com/dst/kfest2025/steam/en/wx-wicker-MOTD_31f35.tex
+[00:01:16]: [Steam] Got Auth Session Ticket
+[00:01:17]: [MOTD] MOTDImageLoader: Downloaded image: ../data/images/motd_box7.tex
+[00:01:19]: [200] Account Communication Success (3)
+[00:01:19]: Logging in as KU_X5RJzTx1
+[00:01:20]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/pricing_cache
+[00:01:20]: There is no active event to get the status of.
+[00:01:21]: [DLCS] 0, 2132800:0, 1338540:0, 1485060:0, 2236180:0, 282470:0, 840750:0, 1558300:0, 1205500:0, 1084430:0, 1289760:0, 1899050:0, 1051700:0, 3155070:0, 1205501:0, 981701:0, 840770:0, 1167510:0, 1447360:0, 981700:0, 840760:0, 382560:0, 1694780:0, 1874370:0, 798750:0, 1522880:0, 1230830:0, 1710241:0, 457140:0, 1172860:0, 1272440:0, 1710240:0, 2241030:0, 2711510:0, 3373370:0, 393010:0, 987340:0, 2058281:0, 962960:0, 1167330:0, 2170670:0, 2058280:0, 798740:0, 2170671:0, 1612410:0, 1836630:0, 2769680:0, 3373360:0, 974740:0, 1698560:0, 2377640:0, 2007370:0, 712640:0, 981702:0
+[00:01:21]: could not load pending_keyvalues_prod
+[00:01:21]: loaded inventory_cache_prod
+[00:01:21]: using inventory state token from cached file
+[00:01:25]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod
+[00:01:25]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod_sig
+[00:01:29]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:01:29]: [Workshop] ModQuery got 0 results
+[00:01:29]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:01:29]: [Workshop] ItemQuery finished downloading everything
+[00:01:33]: [SetItemOpened_Complete Success:200] {"Error":false,"UserID":"KU_X5RJzTx1","Modified":1756031693.122502,"ItemID":507828999254319369}
+
+[00:01:38]: [SetItemOpened_Complete Success:200] {"Error":false,"UserID":"KU_X5RJzTx1","Modified":1756031698.1383495,"ItemID":507828999254319367}
+
+[00:01:39]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:01:39]: [Workshop] ModQuery got 0 results
+[00:01:39]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:01:39]: [Workshop] ItemQuery finished downloading everything
+[00:02:21]: OpenBox post body {"ItemID": 367922700987564454}
+[00:02:22]: [OpenBox_Complete Success:200] {"Error":false,"Items":[{"ItemID":539735799517891620,"ItemType":"BODY_WINONA_GRASSGECKOP","Modified":1756031741.3600109,"Context":1},{"ItemID":539735799517891621,"ItemType":"WINONA_GRASSGECKO_P","Modified":1756031741.616683,"Context":1}]}
+
+[00:03:40]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:03:40]: [Workshop] ModQuery got 0 results
+[00:03:40]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:03:40]: [Workshop] ItemQuery finished downloading everything
+[00:03:56]: [Connect] OnDirectJoinRequested( '', '-', '90273058850841631' )
+[00:03:56]: [Connect] PendingConnection::Reset(true)
+[00:03:56]: [Connect] PendingConnection::Reset(true)
+[00:03:56]: [Workshop] CancelDownloads for all pending downloads
+[00:03:56]: [Connect] InternalInitClient <2879599995139943008>
+[00:03:56]: [Shard] Starting shard mode as player
+[00:03:56]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:03:56]: [Connect] Sending ping(s)...
+[00:03:56]: [P2P] Create session: 99.161.48.54|1 '90273058850841631'
+[00:03:56]: [Connect] Punchthrough address is 99.161.48.54|1.
+[00:03:56]: [Connect] Punchthrough Ping 99.161.48.54|1
+[00:03:56]: [P2P] Sent to 99.161.48.54|1 '90273058850841631'
+[00:03:56]: [Connect] Punchthrough Ping 99.161.48.54|1
+[00:03:56]: [Connect] Punchthrough Ping 99.161.48.54|1
+[00:03:57]: [Connect] Punchthrough Ping 99.161.48.54|1
+[00:03:57]: [Connect] Punchthrough Ping 99.161.48.54|1
+[00:03:57]: [Connect] Punchthrough Ping 99.161.48.54|1
+[00:03:57]: [Connect] Punchthrough Ping 99.161.48.54|1
+[00:03:57]: [Connect] Punchthrough Ping 99.161.48.54|1
+[00:03:58]: [Connect] Punchthrough Ping 99.161.48.54|1
+[00:04:01]: [P2P] Received from 99.161.48.54|1 '90273058850841631'
+[00:04:01]: [Connect] Ping response from 99.161.48.54|1
+[00:04:01]: [Connect] Joining server from ping response...
+[00:04:01]: Friends are currently playing in 2 games(s)!
+[00:04:01]: You belong to 2 clan(s)!
+[00:04:01]: [Connect] Got join server response from lua
+[00:04:01]: [200] Account Communication Success (13)
+[00:04:01]: [Connect] PendingConnectionDoConnect to 99.161.48.54|1
+[00:04:01]: [Connect] DirectConnect to 99.161.48.54|1
+[00:04:02]: Connection accepted to 99.161.48.54|1 <8939185699303071356>
+[00:04:02]: Network external address discovered: 222.151.245.172|1
+[00:04:02]: SendClientHandShakePacket to <8939185699303071356>
+[00:04:02]: DeserializeHandShakeServerListing
+[00:04:02]: Network tick rate: U=10(3), D=15
+[00:04:02]: Platform: 1
+[00:04:02]: Version: 682257
+[00:04:02]: [Steam] Game Connection initiated
+[00:04:02]: SendClientInventoryHandShakePacket to <8939185699303071356>
+[00:04:03]: Begin Session: 7DCD0C5390211D53
+[00:04:03]: Done Downloading Client Object Data
+[00:04:03]: DownloadMods and temp disable	
+[00:04:04]: Failed to find mod workshop-2477889104 v:1.4.0	
+[00:04:04]: Failed to find mod workshop-666155465 v:0.58	
+[00:04:04]: Failed to find mod workshop-362175979 v:1.4.5	
+[00:04:04]: Failed to find mod workshop-1079538195 v:1.1.1	
+[00:04:04]: Failed to find mod workshop-2078243581 v:1.5	
+[00:04:04]: DownloadTempMods(5)
+[00:04:04]: [Workshop] ModQuery got 5 results
+[00:04:04]: [Workshop] ModQuery queued to download IDs: 2477889104 666155465 362175979 1079538195 2078243581
+[00:04:04]: Temp mod listing complete.
+[00:04:07]: [Workshop] OnDownloadPublishedUGCFile [1] 2477889104
+[00:04:08]: [Workshop] OnDownloadPublishedUGCFile [1] 666155465
+[00:04:09]: [Workshop] OnDownloadPublishedUGCFile [1] 362175979
+[00:04:09]: [Workshop] ODPUF noticed this is a legacy item
+[00:04:09]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\362175979\609478105747897135_legacy.bin
+[00:04:10]: [Workshop] UMFD is now trying to unpack the mod
+[00:04:10]: DelDirectory [../mods/workshop-362175979] 2: FAILED
+[00:04:10]: cWorkshopMod::UnzipMod ../mods/workshop-362175979
+[00:04:12]: [Workshop] OnDownloadPublishedUGCFile [1] 1079538195
+[00:04:12]: [Workshop] ODPUF noticed this is a legacy item
+[00:04:12]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\1079538195\832455290852058235_legacy.bin
+[00:04:12]: [Workshop] UMFD is now trying to unpack the mod
+[00:04:12]: DelDirectory [../mods/workshop-1079538195] 2: FAILED
+[00:04:12]: cWorkshopMod::UnzipMod ../mods/workshop-1079538195
+[00:04:13]: [Workshop] OnDownloadPublishedUGCFile [1] 2078243581
+[00:04:13]: [Workshop] ODPUF noticed this is a legacy item
+[00:04:13]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\2078243581\1007061823171787096_legacy.bin
+[00:04:13]: [Workshop] UMFD is now trying to unpack the mod
+[00:04:13]: DelDirectory [../mods/workshop-2078243581] 2: FAILED
+[00:04:13]: cWorkshopMod::UnzipMod ../mods/workshop-2078243581
+[00:04:13]: [Workshop] ODPUF temp mods completed
+[00:04:13]: ModWorkshop::CompleteCallback (success, Temp mods were updated.) set
+[00:04:13]: SimLuaProxy::OnDownloadTempModsComplete(ok., Temp mods were updated.)
+[00:04:14]: We now have the required mods, enable them for server	
+[00:04:14]: Temp Enabling workshop-378160973	
+[00:04:14]: Temp Enabling workshop-2477889104	
+[00:04:14]: Temp Enabling workshop-666155465	
+[00:04:14]: Temp Enabling workshop-1185229307	
+[00:04:14]: Temp Enabling workshop-362175979	
+[00:04:14]: Temp Enabling workshop-1079538195	
+[00:04:14]: Temp Enabling workshop-2078243581	
+[00:04:14]: ModIndex:SetTempModConfigData	
+[00:04:14]: Setting temp mod config for mod 	workshop-1185229307	
+[00:04:14]: Setting temp mod config for mod 	workshop-666155465	
+[00:04:14]: Setting temp mod config for mod 	workshop-362175979	
+[00:04:14]: Setting temp mod config for mod 	workshop-378160973	
+[00:04:14]: Setting temp mod config for mod 	workshop-1079538195	
+[00:04:14]: Setting temp mod config for mod 	workshop-2477889104	
+[00:04:14]: Setting temp mod config for mod 	workshop-2078243581	
+[00:04:14]: Mods are setup for server, save the mod index and proceed.	
+[00:04:14]: Downloading [0] From: server_temp
+[00:04:16]: 0 (46%) 1/1 server_temp/server_save 114000b / 246747b
+[00:04:17]: 0 (92%) 1/1 server_temp/server_save 228000b / 246747b
+[00:04:17]: 0 (100%) 1/1 server_temp/server_save 246747b / 246747b
+[00:04:17]: Download complete[0] Files: 1 Size: 246747
+[00:04:17]: Collecting garbage...
+[00:04:17]: lua_gc took 0.09 seconds
+[00:04:17]: ~ShardLuaProxy()
+[00:04:17]: ~cEventLeaderboardProxy()
+[00:04:17]: ~ItemServerLuaProxy()
+[00:04:17]: ~InventoryLuaProxy()
+[00:04:17]: ~NetworkLuaProxy()
+[00:04:17]: ~SimLuaProxy()
+[00:04:17]: Cancelling LuaQueryCallback handle [5]
+[00:04:17]: [Workshop] CancelDownloads for all pending downloads
+[00:04:17]: FilesExistAsyncThread aborted.
+[00:04:17]: ... FilesExistAsyncThread complete
+[00:04:17]: lua_close took 0.23 seconds
+[00:04:17]: ReleaseAll
+[00:04:17]: ReleaseAll Finished
+[00:04:17]: cGame::StartPlaying
+[00:04:17]: AppVersion::GetArchitecture() x64
+[00:04:17]: LOADING LUA
+[00:04:17]: DoLuaFile scripts/main.lua
+[00:04:17]: DoLuaFile loading buffer scripts/main.lua
+[00:04:23]:   taskgrouplist:	default	Together	
+[00:04:23]:   taskgrouplist:	classic	Classic	
+[00:04:23]:   taskgrouplist:	cave_default	Underground	
+[00:04:23]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:04:23]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:04:24]: Running main.lua
+	
+[00:04:24]: loaded modindex	
+[00:04:24]: ModIndex: Beginning normal load sequence.
+	
+[00:04:24]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1079538195	
+[00:04:24]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2078243581	
+[00:04:24]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:04:24]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:04:24]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:04:24]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2477889104	
+[00:04:24]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-666155465	
+[00:04:24]: Could not load mod_config_data/modconfiguration_workshop-1079538195_CLIENT	
+[00:04:24]: Loading mod: workshop-1079538195 (Moving Box) Version:1.1.1	
+[00:04:24]: Could not load mod_config_data/modconfiguration_workshop-2078243581_CLIENT	
+[00:04:24]: Loading mod: workshop-2078243581 (Display Attack Range) Version:1.5	
+[00:04:24]: Could not load mod_config_data/modconfiguration_workshop-362175979_CLIENT	
+[00:04:24]: Loading mod: workshop-362175979 (Wormhole Marks) Version:1.4.5	
+[00:04:24]: Could not load mod_config_data/modconfiguration_workshop-378160973_CLIENT	
+[00:04:24]: Loading mod: workshop-378160973 (Global Positions) Version:1.7.5	
+[00:04:24]: Could not load mod_config_data/modconfiguration_workshop-1185229307_CLIENT	
+[00:04:24]: Loading mod: workshop-1185229307 (Epic Healthbar) Version:98	
+[00:04:24]: Could not load mod_config_data/modconfiguration_workshop-2477889104_CLIENT	
+[00:04:24]: Loading mod: workshop-2477889104 (Beefalo Status Bar) Version:1.4.0	
+[00:04:24]: Could not load mod_config_data/modconfiguration_workshop-666155465_CLIENT	
+[00:04:24]: Loading mod: workshop-666155465 (Show Me (Origin)) Version:0.58	
+[00:04:24]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modworldgenmain.lua	
+[00:04:24]: Mod: workshop-1185229307 (Epic Healthbar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:24]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modmain.lua	
+[00:04:24]: Mod: workshop-666155465 (Show Me (Origin))	Loading modworldgenmain.lua	
+[00:04:24]: Mod: workshop-666155465 (Show Me (Origin))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:24]: Mod: workshop-666155465 (Show Me (Origin))	Loading modmain.lua	
+[00:04:24]: ShowMe version:	0.58	
+[00:04:24]: show_food_units	-1	-1	-1	
+[00:04:24]: show_uses	-1	-1	-1	
+[00:04:24]: Detected language for ShowMe: 	auto		
+[00:04:24]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modworldgenmain.lua	
+[00:04:24]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:24]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modmain.lua	
+[00:04:24]: Mod: workshop-2078243581 (Display Attack Range)	Loading modworldgenmain.lua	
+[00:04:24]: Mod: workshop-2078243581 (Display Attack Range)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:24]: Mod: workshop-2078243581 (Display Attack Range)	Loading modmain.lua	
+[00:04:25]: Mod: workshop-1079538195 (Moving Box)	Loading modworldgenmain.lua	
+[00:04:25]: Mod: workshop-1079538195 (Moving Box)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:25]: Mod: workshop-1079538195 (Moving Box)	Loading modmain.lua	
+[00:04:25]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	moving_box	
+[00:04:25]: Mod: workshop-362175979 (Wormhole Marks)	Loading modworldgenmain.lua	
+[00:04:25]: Mod: workshop-362175979 (Wormhole Marks)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:25]: Mod: workshop-362175979 (Wormhole Marks)	Loading modmain.lua	
+[00:04:25]: Mod: workshop-378160973 (Global Positions)	Loading modworldgenmain.lua	
+[00:04:25]: Mod: workshop-378160973 (Global Positions)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:04:25]: Mod: workshop-378160973 (Global Positions)	Loading modmain.lua	
+[00:04:25]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1079538195	
+[00:04:25]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2078243581	
+[00:04:25]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:04:25]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:04:25]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:04:25]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2477889104	
+[00:04:25]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-666155465	
+[00:04:52]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:04:55]: LOADING LUA SUCCESS
+[00:04:55]: Registering Server mod namespace "showmeshint"
+[00:04:55]: Registering Server mod namespace "workshop-378160973"
+[00:04:55]: Registering Server mod namespace "showme"
+[00:04:55]: Registering Client mod namespace "workshop-1185229307"
+[00:04:55]: PlayerDeaths loaded morgue	6368	
+[00:04:55]: PlayerHistory loaded player_history (v2) len:1334	
+[00:04:55]: ServerPreferences loaded server_preferences	2	
+[00:04:55]: ConsoleScreenSettings could not load consolescreen	
+[00:04:55]: bloom_enabled	true	
+[00:04:55]: EnableShadeRenderer: 	true	
+[00:04:55]: OnFilesLoaded()	
+[00:04:55]: OnUpdatePurchaseStateComplete	
+[00:04:55]: Loading world: client_temp/server_save	
+[00:04:55]: Save file is at version 5.156	
+[00:04:55]: Klump load on boot started.	
+[00:04:55]: Klump files loaded: 	0	
+[00:04:55]: 	Unload FE	
+[00:04:55]: 	Unload FE done	
+[00:06:55]: Mod: workshop-1185229307 (Epic Healthbar)	Registering prefabs	
+[00:06:55]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering prefab file: prefabs/epichealth_proxy	
+[00:06:56]: Mod: workshop-1185229307 (Epic Healthbar)	    epichealth_proxy	
+[00:06:56]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering default mod prefab	
+[00:06:56]: Mod: workshop-666155465 (Show Me (Origin))	Registering prefabs	
+[00:06:56]: Mod: workshop-666155465 (Show Me (Origin))	  Registering default mod prefab	
+[00:06:56]: Mod: workshop-2477889104 (Beefalo Status Bar)	Registering prefabs	
+[00:06:56]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Registering default mod prefab	
+[00:06:56]: Mod: workshop-2078243581 (Display Attack Range)	Registering prefabs	
+[00:06:56]: Mod: workshop-2078243581 (Display Attack Range)	  Registering prefab file: prefabs/display_attack_range	
+[00:06:56]: Mod: workshop-2078243581 (Display Attack Range)	    display_attack_range	
+[00:06:56]: Mod: workshop-2078243581 (Display Attack Range)	  Registering default mod prefab	
+[00:06:56]: Mod: workshop-1079538195 (Moving Box)	Registering prefabs	
+[00:06:56]: Mod: workshop-1079538195 (Moving Box)	  Registering prefab file: prefabs/moving_box	
+[00:06:56]: Mod: workshop-1079538195 (Moving Box)	    moving_box	
+[00:06:56]: Mod: workshop-1079538195 (Moving Box)	    moving_box_full	
+[00:06:56]: Mod: workshop-1079538195 (Moving Box)	  Registering default mod prefab	
+[00:06:56]: Mod: workshop-362175979 (Wormhole Marks)	Registering prefabs	
+[00:06:56]: Mod: workshop-362175979 (Wormhole Marks)	  Registering default mod prefab	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	Registering prefabs	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalposition_classified	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	    globalposition_classified	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/smoketrail	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	    smoketrail	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalmapicon_noproxy	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	    globalmapicon_noproxy	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/worldmapexplorer	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	    worldmapexplorer	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/pings	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	    ping_generic	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	    ping_omw	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	    ping_danger	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	    ping_explore	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	    ping_gohere	
+[00:06:56]: Mod: workshop-378160973 (Global Positions)	  Registering default mod prefab	
+[00:06:57]: 	LOAD BE	
+[00:08:19]: 	LOAD BE: done	
+[00:08:19]: OVERRIDE: setting	healthpenalty	to	always	
+[00:08:19]: OVERRIDE: setting	wanderingtrader_enabled	to	always	
+[00:08:19]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:08:19]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_1.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_2.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_3.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_4.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_5.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_6.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_7.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_8.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_9.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_10.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_11.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_12.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_13.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_14.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_15.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_16.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_17.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_18.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_19.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_20.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_21.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_22.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/campfire.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_generic.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_gohere.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_explore.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_danger.xml )
+[00:08:19]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_omw.xml )
+[00:08:19]: Loading 19 new character(s)	
+[00:08:29]: Total 19 character(s) loaded	
+[00:08:30]: World generated on build 682257 with save version: 5.156, using seed: 	
+[00:08:30]: OVERRIDE: setting	ghostenabled	to	always	
+[00:08:30]: OVERRIDE: setting	basicresource_regrowth	to	none	
+[00:08:30]: OVERRIDE: setting	portalresurection	to	none	
+[00:08:30]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:08:30]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[00:08:30]: Reconstructing topology	
+[00:08:30]: 	...Sorting points	
+[00:08:30]: 	...Sorting edges	
+[00:08:30]: 	...Connecting nodes	
+[00:08:30]: 	...Validating connections	
+[00:08:30]: 	...Housekeeping	
+[00:08:30]: 	...Done!	
+[00:08:30]: Check for write access: TRUE
+[00:08:30]: Check for read access: TRUE
+[00:08:30]: Available disk space for save files: 5720 MB
+[00:08:30]: ModIndex: Load sequence finished successfully.	
+[00:08:30]: Reset() returning
+[00:08:47]: LOADING_STATE_LOADING
+[00:08:47]: LOADING_STATE_GENERATING
+[00:08:47]: LOADING_STATE_DONE_LOADING
+[00:08:47]: Client received new session identifier: 420D44B7BFE7B9A3
+[00:08:47]: Begin Session: 420D44B7BFE7B9A3
+[00:08:47]: Stomping previously assigned session identifier, two loads issued.
+[00:08:47]: DownloadMods and temp disable	
+[00:08:48]: We now have the required mods, enable them for server	
+[00:08:48]: Temp Enabling workshop-378160973	
+[00:08:48]: Temp Enabling workshop-2477889104	
+[00:08:48]: Temp Enabling workshop-666155465	
+[00:08:48]: Temp Enabling workshop-1185229307	
+[00:08:48]: Temp Enabling workshop-362175979	
+[00:08:48]: Temp Enabling workshop-1079538195	
+[00:08:48]: Temp Enabling workshop-2078243581	
+[00:08:48]: ModIndex:SetTempModConfigData	
+[00:08:48]: Setting temp mod config for mod 	workshop-1185229307	
+[00:08:48]: Setting temp mod config for mod 	workshop-666155465	
+[00:08:48]: Setting temp mod config for mod 	workshop-362175979	
+[00:08:48]: Setting temp mod config for mod 	workshop-378160973	
+[00:08:48]: Setting temp mod config for mod 	workshop-1079538195	
+[00:08:48]: Setting temp mod config for mod 	workshop-2477889104	
+[00:08:48]: Setting temp mod config for mod 	workshop-2078243581	
+[00:08:48]: Mods are setup for server, save the mod index and proceed.	
+[00:08:48]: Downloading [1] From: server_temp
+[00:08:48]: Server Paused	
+[00:08:59]: 1 (45%) 1/1 server_temp/server_save 114000b / 247387b
+[00:08:59]: 1 (91%) 1/1 server_temp/server_save 228000b / 247387b
+[00:08:59]: 1 (100%) 1/1 server_temp/server_save 247387b / 247387b
+[00:08:59]: Download complete[1] Files: 1 Size: 247387
+[00:09:00]: Collecting garbage...
+[00:09:00]: lua_gc took 0.11 seconds
+[00:09:00]: ~ShardLuaProxy()
+[00:09:00]: ~cEventLeaderboardProxy()
+[00:09:00]: ~ItemServerLuaProxy()
+[00:09:00]: ~InventoryLuaProxy()
+[00:09:00]: ~NetworkLuaProxy()
+[00:09:00]: ~SimLuaProxy()
+[00:09:00]: [Workshop] CancelDownloads for all pending downloads
+[00:09:00]: lua_close took 0.12 seconds
+[00:09:00]: ReleaseAll
+[00:09:00]: ReleaseAll Finished
+[00:09:00]: cGame::StartPlaying
+[00:09:00]: AppVersion::GetArchitecture() x64
+[00:09:00]: LOADING LUA
+[00:09:00]: DoLuaFile scripts/main.lua
+[00:09:00]: DoLuaFile loading buffer scripts/main.lua
+[00:09:01]:   taskgrouplist:	default	Together	
+[00:09:01]:   taskgrouplist:	classic	Classic	
+[00:09:01]:   taskgrouplist:	cave_default	Underground	
+[00:09:01]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:09:01]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:09:01]: Running main.lua
+	
+[00:09:01]: loaded modindex	
+[00:09:01]: ModIndex: Beginning normal load sequence.
+	
+[00:09:01]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1079538195	
+[00:09:01]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2078243581	
+[00:09:01]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:09:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2477889104	
+[00:09:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:09:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:09:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-666155465	
+[00:09:01]: Could not load mod_config_data/modconfiguration_workshop-1079538195_CLIENT	
+[00:09:01]: Loading mod: workshop-1079538195 (Moving Box) Version:1.1.1	
+[00:09:01]: Could not load mod_config_data/modconfiguration_workshop-2078243581_CLIENT	
+[00:09:01]: Loading mod: workshop-2078243581 (Display Attack Range) Version:1.5	
+[00:09:01]: Could not load mod_config_data/modconfiguration_workshop-362175979_CLIENT	
+[00:09:01]: Loading mod: workshop-362175979 (Wormhole Marks) Version:1.4.5	
+[00:09:01]: Could not load mod_config_data/modconfiguration_workshop-2477889104_CLIENT	
+[00:09:01]: Loading mod: workshop-2477889104 (Beefalo Status Bar) Version:1.4.0	
+[00:09:01]: Could not load mod_config_data/modconfiguration_workshop-1185229307_CLIENT	
+[00:09:01]: Loading mod: workshop-1185229307 (Epic Healthbar) Version:98	
+[00:09:01]: Could not load mod_config_data/modconfiguration_workshop-378160973_CLIENT	
+[00:09:01]: Loading mod: workshop-378160973 (Global Positions) Version:1.7.5	
+[00:09:01]: Could not load mod_config_data/modconfiguration_workshop-666155465_CLIENT	
+[00:09:01]: Loading mod: workshop-666155465 (Show Me (Origin)) Version:0.58	
+[00:09:01]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modworldgenmain.lua	
+[00:09:01]: Mod: workshop-1185229307 (Epic Healthbar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:01]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modmain.lua	
+[00:09:01]: Mod: workshop-666155465 (Show Me (Origin))	Loading modworldgenmain.lua	
+[00:09:01]: Mod: workshop-666155465 (Show Me (Origin))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:01]: Mod: workshop-666155465 (Show Me (Origin))	Loading modmain.lua	
+[00:09:02]: ShowMe version:	0.58	
+[00:09:02]: show_food_units	-1	-1	-1	
+[00:09:02]: show_uses	-1	-1	-1	
+[00:09:02]: Detected language for ShowMe: 	auto		
+[00:09:02]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modworldgenmain.lua	
+[00:09:02]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:02]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modmain.lua	
+[00:09:02]: Mod: workshop-2078243581 (Display Attack Range)	Loading modworldgenmain.lua	
+[00:09:02]: Mod: workshop-2078243581 (Display Attack Range)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:02]: Mod: workshop-2078243581 (Display Attack Range)	Loading modmain.lua	
+[00:09:02]: Mod: workshop-1079538195 (Moving Box)	Loading modworldgenmain.lua	
+[00:09:02]: Mod: workshop-1079538195 (Moving Box)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:02]: Mod: workshop-1079538195 (Moving Box)	Loading modmain.lua	
+[00:09:02]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	moving_box	
+[00:09:02]: Mod: workshop-362175979 (Wormhole Marks)	Loading modworldgenmain.lua	
+[00:09:02]: Mod: workshop-362175979 (Wormhole Marks)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:02]: Mod: workshop-362175979 (Wormhole Marks)	Loading modmain.lua	
+[00:09:02]: Mod: workshop-378160973 (Global Positions)	Loading modworldgenmain.lua	
+[00:09:02]: Mod: workshop-378160973 (Global Positions)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:09:02]: Mod: workshop-378160973 (Global Positions)	Loading modmain.lua	
+[00:09:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1079538195	
+[00:09:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2078243581	
+[00:09:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:09:02]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2477889104	
+[00:09:02]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:09:02]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:09:02]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-666155465	
+[00:09:02]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:09:02]: LOADING LUA SUCCESS
+[00:09:02]: Registering Server mod namespace "showmeshint"
+[00:09:02]: Registering Server mod namespace "workshop-378160973"
+[00:09:02]: Registering Server mod namespace "showme"
+[00:09:02]: Registering Client mod namespace "workshop-1185229307"
+[00:09:02]: PlayerDeaths loaded morgue	6368	
+[00:09:02]: PlayerHistory loaded player_history (v2) len:1334	
+[00:09:02]: ServerPreferences loaded server_preferences	2	
+[00:09:02]: ConsoleScreenSettings could not load consolescreen	
+[00:09:02]: bloom_enabled	true	
+[00:09:02]: EnableShadeRenderer: 	true	
+[00:09:02]: OnFilesLoaded()	
+[00:09:02]: OnUpdatePurchaseStateComplete	
+[00:09:02]: Loading world: client_temp/server_save	
+[00:09:02]: Save file is at version 5.156	
+[00:09:02]: Klump load on boot started.	
+[00:09:02]: Klump files loaded: 	0	
+[00:09:03]: 	Unload characters	
+[00:09:03]: 	BE assets already loaded	
+[00:09:04]: Mod: workshop-1185229307 (Epic Healthbar)	Registering prefabs	
+[00:09:04]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering prefab file: prefabs/epichealth_proxy	
+[00:09:05]: Mod: workshop-1185229307 (Epic Healthbar)	    epichealth_proxy	
+[00:09:05]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering default mod prefab	
+[00:09:05]: Mod: workshop-666155465 (Show Me (Origin))	Registering prefabs	
+[00:09:05]: Mod: workshop-666155465 (Show Me (Origin))	  Registering default mod prefab	
+[00:09:05]: Mod: workshop-2477889104 (Beefalo Status Bar)	Registering prefabs	
+[00:09:05]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Registering default mod prefab	
+[00:09:05]: Mod: workshop-2078243581 (Display Attack Range)	Registering prefabs	
+[00:09:05]: Mod: workshop-2078243581 (Display Attack Range)	  Registering prefab file: prefabs/display_attack_range	
+[00:09:05]: Mod: workshop-2078243581 (Display Attack Range)	    display_attack_range	
+[00:09:05]: Mod: workshop-2078243581 (Display Attack Range)	  Registering default mod prefab	
+[00:09:05]: Mod: workshop-1079538195 (Moving Box)	Registering prefabs	
+[00:09:05]: Mod: workshop-1079538195 (Moving Box)	  Registering prefab file: prefabs/moving_box	
+[00:09:05]: Mod: workshop-1079538195 (Moving Box)	    moving_box	
+[00:09:05]: Mod: workshop-1079538195 (Moving Box)	    moving_box_full	
+[00:09:05]: Mod: workshop-1079538195 (Moving Box)	  Registering default mod prefab	
+[00:09:05]: Mod: workshop-362175979 (Wormhole Marks)	Registering prefabs	
+[00:09:05]: Mod: workshop-362175979 (Wormhole Marks)	  Registering default mod prefab	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	Registering prefabs	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalposition_classified	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	    globalposition_classified	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/smoketrail	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	    smoketrail	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalmapicon_noproxy	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	    globalmapicon_noproxy	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/worldmapexplorer	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	    worldmapexplorer	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/pings	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	    ping_generic	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	    ping_omw	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	    ping_danger	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	    ping_explore	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	    ping_gohere	
+[00:09:05]: Mod: workshop-378160973 (Global Positions)	  Registering default mod prefab	
+[00:09:05]: OVERRIDE: setting	healthpenalty	to	always	
+[00:09:05]: OVERRIDE: setting	wanderingtrader_enabled	to	always	
+[00:09:05]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:09:05]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_1.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_2.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_3.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_4.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_5.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_6.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_7.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_8.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_9.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_10.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_11.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_12.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_13.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_14.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_15.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_16.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_17.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_18.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_19.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_20.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_21.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_22.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/campfire.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_generic.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_gohere.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_explore.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_danger.xml )
+[00:09:05]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_omw.xml )
+[00:09:05]: Loading 19 new character(s)	
+[00:09:05]: Total 19 character(s) loaded	
+[00:09:06]: World generated on build 682257 with save version: 5.156, using seed: 	
+[00:09:06]: OVERRIDE: setting	ghostenabled	to	always	
+[00:09:06]: OVERRIDE: setting	basicresource_regrowth	to	none	
+[00:09:06]: OVERRIDE: setting	portalresurection	to	none	
+[00:09:06]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:09:06]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[00:09:06]: Reconstructing topology	
+[00:09:06]: 	...Sorting points	
+[00:09:06]: 	...Sorting edges	
+[00:09:06]: 	...Connecting nodes	
+[00:09:06]: 	...Validating connections	
+[00:09:06]: 	...Housekeeping	
+[00:09:06]: 	...Done!	
+[00:09:06]: Check for write access: TRUE
+[00:09:06]: Check for read access: TRUE
+[00:09:06]: Available disk space for save files: 5755 MB
+[00:09:06]: ModIndex: Load sequence finished successfully.	
+[00:09:06]: Reset() returning
+[00:09:22]: Server Paused	
+[00:12:04]: Server Unpaused	
+[00:12:05]: RakNet detected a missing replica (33513)
+[00:12:05]: RakNet detected a missing replica (1060)
+[00:12:05]: RakNet detected a missing replica (14026756)
+[00:12:05]: RakNet detected a missing replica (64225)
+[00:12:05]: RakNet detected a missing replica (16712194)
+[00:12:05]: RakNet detected a missing replica (10551808)
+[00:12:05]: RakNet detected a missing replica (10151225)
+[00:12:05]: RakNet detected a missing replica (71329)
+[00:12:05]: RakNet detected a missing replica (6886823)
+[00:12:05]: RakNet detected a missing replica (12454912)
+[00:12:05]: RakNet detected a missing replica (4256354)
+[00:12:05]: RakNet detected a missing replica (11076347)
+[00:12:05]: RakNet detected a missing replica (7439103)
+[00:12:05]: RakNet detected a missing replica (12124927)
+[00:12:05]: RakNet detected a missing replica (4264837)
+[00:12:05]: RakNet detected a missing replica (5837710)
+[00:12:05]: RakNet detected a missing replica (2196972)
+[00:12:05]: RakNet detected a missing replica (14255084)
+[00:12:05]: RakNet detected a missing replica (14783374)
+[00:12:05]: RakNet detected a missing replica (11081108)
+[00:12:05]: RakNet detected a missing replica (11601394)
+[00:12:05]: RakNet detected a missing replica (4297885)
+[00:12:05]: RakNet detected a missing replica (9540509)
+[00:12:05]: RakNet detected a missing replica (12159998)
+[00:12:05]: RakNet detected a missing replica (9507983)
+[00:12:05]: RakNet detected a missing replica (1643927)
+[00:12:05]: RakNet detected a missing replica (4789149)
+[00:12:05]: RakNet detected a missing replica (13735058)
+[00:12:05]: RakNet detected a missing replica (11864064)
+[00:12:05]: RakNet detected a missing replica (7554004)
+[00:12:05]: RakNet detected a missing replica (2200201)
+[00:12:05]: RakNet detected a missing replica (13702309)
+[00:12:05]: RakNet detected a missing replica (4297903)
+[00:12:05]: RakNet detected a missing replica (6361757)
+[00:12:05]: RakNet detected a missing replica (3216530)
+[00:12:05]: RakNet detected a missing replica (5313175)
+[00:12:05]: RakNet detected a missing replica (3773578)
+[00:12:05]: RakNet detected a missing replica (6395269)
+[00:12:05]: RakNet detected a missing replica (12583936)
+[00:12:05]: RakNet detected a missing replica (5356397)
+[00:12:05]: RakNet detected a missing replica (16323200)
+[00:12:05]: RakNet detected a missing replica (12685956)
+[00:12:05]: RakNet detected a missing replica (12161673)
+[00:12:05]: RakNet detected a missing replica (6886036)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (9746928)
+[00:12:06]: RakNet detected a missing replica (3298422)
+[00:12:06]: RakNet detected a missing replica (14210336)
+[00:12:06]: RakNet detected a missing replica (33513)
+[00:12:06]: RakNet detected a missing replica (1060)
+[00:12:06]: RakNet detected a missing replica (14026756)
+[00:12:06]: RakNet detected a missing replica (64225)
+[00:12:06]: RakNet detected a missing replica (16712194)
+[00:12:06]: RakNet detected a missing replica (10551808)
+[00:12:06]: RakNet detected a missing replica (10151225)
+[00:12:06]: RakNet detected a missing replica (71329)
+[00:12:06]: RakNet detected a missing replica (6886823)
+[00:12:06]: RakNet detected a missing replica (12454912)
+[00:12:06]: RakNet detected a missing replica (4256354)
+[00:12:06]: RakNet detected a missing replica (11076347)
+[00:12:06]: RakNet detected a missing replica (7439103)
+[00:12:06]: RakNet detected a missing replica (12124927)
+[00:12:06]: RakNet detected a missing replica (4264837)
+[00:12:06]: RakNet detected a missing replica (5837710)
+[00:12:06]: RakNet detected a missing replica (2196972)
+[00:12:06]: RakNet detected a missing replica (14255084)
+[00:12:06]: RakNet detected a missing replica (14783374)
+[00:12:06]: RakNet detected a missing replica (11081108)
+[00:12:06]: RakNet detected a missing replica (11601394)
+[00:12:06]: RakNet detected a missing replica (4297885)
+[00:12:06]: RakNet detected a missing replica (9540509)
+[00:12:06]: RakNet detected a missing replica (12159998)
+[00:12:06]: RakNet detected a missing replica (9507983)
+[00:12:06]: RakNet detected a missing replica (1643927)
+[00:12:06]: RakNet detected a missing replica (4789149)
+[00:12:06]: RakNet detected a missing replica (13735058)
+[00:12:06]: RakNet detected a missing replica (11864064)
+[00:12:06]: RakNet detected a missing replica (7554004)
+[00:12:06]: RakNet detected a missing replica (2200201)
+[00:12:06]: RakNet detected a missing replica (13702309)
+[00:12:06]: RakNet detected a missing replica (4297903)
+[00:12:06]: RakNet detected a missing replica (6361757)
+[00:12:06]: RakNet detected a missing replica (3216530)
+[00:12:06]: RakNet detected a missing replica (5313175)
+[00:12:06]: RakNet detected a missing replica (3773578)
+[00:12:06]: RakNet detected a missing replica (6395269)
+[00:12:06]: RakNet detected a missing replica (12583936)
+[00:12:06]: RakNet detected a missing replica (5356397)
+[00:12:06]: RakNet detected a missing replica (16323200)
+[00:12:06]: RakNet detected a missing replica (12685956)
+[00:12:06]: RakNet detected a missing replica (12161673)
+[00:12:06]: RakNet detected a missing replica (6886036)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (13089264)
+[00:12:06]: RakNet detected a missing replica (3298473)
+[00:12:06]: RakNet detected a missing replica (2682144)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (16431600)
+[00:12:06]: RakNet detected a missing replica (3331291)
+[00:12:06]: RakNet detected a missing replica (6816801)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (3062512)
+[00:12:06]: RakNet detected a missing replica (3298322)
+[00:12:06]: RakNet detected a missing replica (11016993)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (6404848)
+[00:12:06]: RakNet detected a missing replica (3298369)
+[00:12:06]: RakNet detected a missing replica (15217185)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (9747184)
+[00:12:06]: RakNet detected a missing replica (3314804)
+[00:12:06]: RakNet detected a missing replica (2640417)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (13089520)
+[00:12:06]: RakNet detected a missing replica (3298497)
+[00:12:06]: RakNet detected a missing replica (6840609)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (16431856)
+[00:12:06]: RakNet detected a missing replica (3314931)
+[00:12:06]: RakNet detected a missing replica (11040801)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (3062768)
+[00:12:06]: RakNet detected a missing replica (3314727)
+[00:12:06]: RakNet detected a missing replica (15240993)
+[00:12:06]: RakNet detected a missing replica (33513)
+[00:12:06]: RakNet detected a missing replica (1072)
+[00:12:06]: RakNet detected a missing replica (14032900)
+[00:12:06]: RakNet detected a missing replica (64193)
+[00:12:06]: RakNet detected a missing replica (16712194)
+[00:12:06]: RakNet detected a missing replica (10552064)
+[00:12:06]: RakNet detected a missing replica (10151225)
+[00:12:06]: RakNet detected a missing replica (71329)
+[00:12:06]: RakNet detected a missing replica (14226351)
+[00:12:06]: RakNet detected a missing replica (6886823)
+[00:12:06]: RakNet detected a missing replica (12454400)
+[00:12:06]: RakNet detected a missing replica (4256354)
+[00:12:06]: RakNet detected a missing replica (11076347)
+[00:12:06]: RakNet detected a missing replica (2167447)
+[00:12:06]: RakNet detected a missing replica (7439103)
+[00:12:06]: RakNet detected a missing replica (12124927)
+[00:12:06]: RakNet detected a missing replica (4264837)
+[00:12:06]: RakNet detected a missing replica (5837710)
+[00:12:06]: RakNet detected a missing replica (14783374)
+[00:12:06]: RakNet detected a missing replica (11081108)
+[00:12:06]: RakNet detected a missing replica (4297885)
+[00:12:06]: RakNet detected a missing replica (9540509)
+[00:12:06]: RakNet detected a missing replica (12159998)
+[00:12:06]: RakNet detected a missing replica (9507983)
+[00:12:06]: RakNet detected a missing replica (1643927)
+[00:12:06]: RakNet detected a missing replica (4789149)
+[00:12:06]: RakNet detected a missing replica (13735058)
+[00:12:06]: RakNet detected a missing replica (11864064)
+[00:12:06]: RakNet detected a missing replica (7554004)
+[00:12:06]: RakNet detected a missing replica (5837743)
+[00:12:06]: RakNet detected a missing replica (13702309)
+[00:12:06]: RakNet detected a missing replica (4297903)
+[00:12:06]: RakNet detected a missing replica (6361757)
+[00:12:06]: RakNet detected a missing replica (3216530)
+[00:12:06]: RakNet detected a missing replica (5313175)
+[00:12:06]: RakNet detected a missing replica (3773578)
+[00:12:06]: RakNet detected a missing replica (6395269)
+[00:12:06]: RakNet detected a missing replica (12584448)
+[00:12:06]: RakNet detected a missing replica (5356397)
+[00:12:06]: RakNet detected a missing replica (6886580)
+[00:12:06]: RakNet detected a missing replica (16323200)
+[00:12:06]: RakNet detected a missing replica (12685956)
+[00:12:06]: RakNet detected a missing replica (12161673)
+[00:12:06]: RakNet detected a missing replica (6886036)
+[00:12:06]: RakNet detected a missing replica (5870240)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (6405104)
+[00:12:06]: RakNet detected a missing replica (3282010)
+[00:12:06]: RakNet detected a missing replica (4761377)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (9747440)
+[00:12:06]: RakNet detected a missing replica (3298444)
+[00:12:06]: RakNet detected a missing replica (11058721)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (13089776)
+[00:12:06]: RakNet detected a missing replica (3282111)
+[00:12:06]: RakNet detected a missing replica (579105)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (16432112)
+[00:12:06]: RakNet detected a missing replica (3314929)
+[00:12:06]: RakNet detected a missing replica (6876449)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (3063024)
+[00:12:06]: RakNet detected a missing replica (3298342)
+[00:12:06]: RakNet detected a missing replica (14156834)
+[00:12:06]: RakNet detected a missing replica (50277)
+[00:12:06]: RakNet detected a missing replica (32818)
+[00:12:06]: RakNet detected a missing replica (4521984)
+[00:12:06]: RakNet detected a missing replica (6405360)
+[00:12:06]: RakNet detected a missing replica (3298389)
+[00:12:06]: RakNet detected a missing replica (2628642)
+[00:12:06]: RakNet detected a missing replica (33513)
+[00:12:06]: RakNet detected a missing replica (1072)
+[00:12:06]: RakNet detected a missing replica (14032900)
+[00:12:06]: RakNet detected a missing replica (64193)
+[00:12:06]: RakNet detected a missing replica (16712194)
+[00:12:06]: RakNet detected a missing replica (10552064)
+[00:12:06]: RakNet detected a missing replica (10151225)
+[00:12:06]: RakNet detected a missing replica (71329)
+[00:12:06]: RakNet detected a missing replica (14226351)
+[00:12:06]: RakNet detected a missing replica (6886823)
+[00:12:06]: RakNet detected a missing replica (12454400)
+[00:12:06]: RakNet detected a missing replica (4256354)
+[00:12:06]: RakNet detected a missing replica (11076347)
+[00:12:06]: RakNet detected a missing replica (2167447)
+[00:12:06]: RakNet detected a missing replica (7439103)
+[00:12:06]: RakNet detected a missing replica (12124927)
+[00:12:06]: RakNet detected a missing replica (4264837)
+[00:12:06]: RakNet detected a missing replica (5837710)
+[00:12:06]: RakNet detected a missing replica (14783374)
+[00:12:06]: RakNet detected a missing replica (11081108)
+[00:12:06]: RakNet detected a missing replica (4297885)
+[00:12:06]: RakNet detected a missing replica (9540509)
+[00:12:06]: RakNet detected a missing replica (12159998)
+[00:12:06]: RakNet detected a missing replica (9507983)
+[00:12:06]: RakNet detected a missing replica (1643927)
+[00:12:06]: RakNet detected a missing replica (4789149)
+[00:12:06]: RakNet detected a missing replica (13735058)
+[00:12:06]: RakNet detected a missing replica (11864064)
+[00:12:06]: RakNet detected a missing replica (7554004)
+[00:12:06]: RakNet detected a missing replica (5837743)
+[00:12:06]: RakNet detected a missing replica (13702309)
+[00:12:06]: RakNet detected a missing replica (4297903)
+[00:12:06]: RakNet detected a missing replica (6361757)
+[00:12:06]: RakNet detected a missing replica (3216530)
+[00:12:06]: RakNet detected a missing replica (5313175)
+[00:12:06]: RakNet detected a missing replica (3773578)
+[00:12:06]: RakNet detected a missing replica (6395269)
+[00:12:06]: RakNet detected a missing replica (12584448)
+[00:12:06]: RakNet detected a missing replica (5356397)
+[00:12:06]: RakNet detected a missing replica (6886580)
+[00:12:06]: RakNet detected a missing replica (16323200)
+[00:12:06]: RakNet detected a missing replica (12685956)
+[00:12:06]: RakNet detected a missing replica (12161673)
+[00:12:06]: RakNet detected a missing replica (6886036)
+[00:12:06]: RakNet detected a missing replica (5870240)
+[00:12:07]: RakNet detected a missing replica (33513)
+[00:12:07]: RakNet detected a missing replica (1072)
+[00:12:07]: RakNet detected a missing replica (14032900)
+[00:12:07]: RakNet detected a missing replica (64193)
+[00:12:07]: RakNet detected a missing replica (16712194)
+[00:12:07]: RakNet detected a missing replica (10552064)
+[00:12:07]: RakNet detected a missing replica (10151225)
+[00:12:07]: RakNet detected a missing replica (71329)
+[00:12:07]: RakNet detected a missing replica (14226351)
+[00:12:07]: RakNet detected a missing replica (6886823)
+[00:12:07]: RakNet detected a missing replica (12454400)
+[00:12:07]: RakNet detected a missing replica (4256354)
+[00:12:07]: RakNet detected a missing replica (11076347)
+[00:12:07]: RakNet detected a missing replica (2167447)
+[00:12:07]: RakNet detected a missing replica (7439103)
+[00:12:07]: RakNet detected a missing replica (12124927)
+[00:12:07]: RakNet detected a missing replica (4264837)
+[00:12:07]: RakNet detected a missing replica (5837710)
+[00:12:07]: RakNet detected a missing replica (14783374)
+[00:12:07]: RakNet detected a missing replica (11081108)
+[00:12:07]: RakNet detected a missing replica (4297885)
+[00:12:07]: RakNet detected a missing replica (9540509)
+[00:12:07]: RakNet detected a missing replica (12159998)
+[00:12:07]: RakNet detected a missing replica (9507983)
+[00:12:07]: RakNet detected a missing replica (1643927)
+[00:12:07]: RakNet detected a missing replica (4789149)
+[00:12:07]: RakNet detected a missing replica (13735058)
+[00:12:07]: RakNet detected a missing replica (11864064)
+[00:12:07]: RakNet detected a missing replica (7554004)
+[00:12:07]: RakNet detected a missing replica (5837743)
+[00:12:07]: RakNet detected a missing replica (13702309)
+[00:12:07]: RakNet detected a missing replica (4297903)
+[00:12:07]: RakNet detected a missing replica (6361757)
+[00:12:07]: RakNet detected a missing replica (3216530)
+[00:12:07]: RakNet detected a missing replica (5313175)
+[00:12:07]: RakNet detected a missing replica (3773578)
+[00:12:07]: RakNet detected a missing replica (6395269)
+[00:12:07]: RakNet detected a missing replica (12584448)
+[00:12:07]: RakNet detected a missing replica (5356397)
+[00:12:07]: RakNet detected a missing replica (6886580)
+[00:12:07]: RakNet detected a missing replica (16323200)
+[00:12:07]: RakNet detected a missing replica (12685956)
+[00:12:07]: RakNet detected a missing replica (12161673)
+[00:12:07]: RakNet detected a missing replica (6886036)
+[00:12:07]: RakNet detected a missing replica (5870240)
+[00:12:07]: RakNet detected a missing replica (33513)
+[00:12:07]: RakNet detected a missing replica (1072)
+[00:12:07]: RakNet detected a missing replica (14032900)
+[00:12:07]: RakNet detected a missing replica (64193)
+[00:12:07]: RakNet detected a missing replica (16712194)
+[00:12:07]: RakNet detected a missing replica (10552064)
+[00:12:07]: RakNet detected a missing replica (10151225)
+[00:12:07]: RakNet detected a missing replica (71329)
+[00:12:07]: RakNet detected a missing replica (14226351)
+[00:12:07]: RakNet detected a missing replica (6886823)
+[00:12:07]: RakNet detected a missing replica (12454400)
+[00:12:07]: RakNet detected a missing replica (4256354)
+[00:12:07]: RakNet detected a missing replica (11076347)
+[00:12:07]: RakNet detected a missing replica (2167447)
+[00:12:07]: RakNet detected a missing replica (7439103)
+[00:12:07]: RakNet detected a missing replica (12124927)
+[00:12:07]: RakNet detected a missing replica (4264837)
+[00:12:07]: RakNet detected a missing replica (5837710)
+[00:12:07]: RakNet detected a missing replica (14783374)
+[00:12:07]: RakNet detected a missing replica (11081108)
+[00:12:07]: RakNet detected a missing replica (4297885)
+[00:12:07]: RakNet detected a missing replica (9540509)
+[00:12:07]: RakNet detected a missing replica (12159998)
+[00:12:07]: RakNet detected a missing replica (9507983)
+[00:12:07]: RakNet detected a missing replica (1643927)
+[00:12:07]: RakNet detected a missing replica (4789149)
+[00:12:07]: RakNet detected a missing replica (13735058)
+[00:12:07]: RakNet detected a missing replica (11864064)
+[00:12:07]: RakNet detected a missing replica (7554004)
+[00:12:07]: RakNet detected a missing replica (5837743)
+[00:12:07]: RakNet detected a missing replica (13702309)
+[00:12:07]: RakNet detected a missing replica (4297903)
+[00:12:07]: RakNet detected a missing replica (6361757)
+[00:12:07]: RakNet detected a missing replica (3216530)
+[00:12:07]: RakNet detected a missing replica (5313175)
+[00:12:07]: RakNet detected a missing replica (3773578)
+[00:12:07]: RakNet detected a missing replica (6395269)
+[00:12:07]: RakNet detected a missing replica (12584448)
+[00:12:07]: RakNet detected a missing replica (5356397)
+[00:12:07]: RakNet detected a missing replica (6886580)
+[00:12:07]: RakNet detected a missing replica (16323200)
+[00:12:07]: RakNet detected a missing replica (12685956)
+[00:12:07]: RakNet detected a missing replica (12161673)
+[00:12:07]: RakNet detected a missing replica (6886036)
+[00:12:07]: RakNet detected a missing replica (5870240)
+[00:12:07]: RakNet detected a missing replica (50277)
+[00:12:07]: RakNet detected a missing replica (32818)
+[00:12:07]: RakNet detected a missing replica (4521984)
+[00:12:07]: RakNet detected a missing replica (8240368)
+[00:12:07]: RakNet detected a missing replica (3331303)
+[00:12:07]: RakNet detected a missing replica (15265052)
+[00:12:07]: RakNet detected a missing replica (50277)
+[00:12:07]: RakNet detected a missing replica (32818)
+[00:12:07]: RakNet detected a missing replica (4521984)
+[00:12:07]: RakNet detected a missing replica (10140912)
+[00:12:07]: RakNet detected a missing replica (3331319)
+[00:12:07]: RakNet detected a missing replica (15247383)
+[00:12:07]: RakNet detected a missing replica (50277)
+[00:12:07]: RakNet detected a missing replica (32818)
+[00:12:07]: RakNet detected a missing replica (4521984)
+[00:12:07]: RakNet detected a missing replica (12106992)
+[00:12:07]: RakNet detected a missing replica (3314697)
+[00:12:07]: RakNet detected a missing replica (9986834)
+[00:12:07]: RakNet detected a missing replica (50277)
+[00:12:07]: RakNet detected a missing replica (32818)
+[00:12:07]: RakNet detected a missing replica (4521984)
+[00:12:07]: RakNet detected a missing replica (14007536)
+[00:12:07]: RakNet detected a missing replica (3331097)
+[00:12:07]: RakNet detected a missing replica (8920589)
+[00:12:07]: RakNet detected a missing replica (50277)
+[00:12:07]: RakNet detected a missing replica (32818)
+[00:12:07]: RakNet detected a missing replica (4521984)
+[00:12:07]: RakNet detected a missing replica (15908080)
+[00:12:07]: RakNet detected a missing replica (3314730)
+[00:12:07]: RakNet detected a missing replica (6871303)
+[00:12:08]: RakNet detected a missing replica (50277)
+[00:12:08]: RakNet detected a missing replica (32818)
+[00:12:08]: RakNet detected a missing replica (4521984)
+[00:12:08]: RakNet detected a missing replica (1031664)
+[00:12:08]: RakNet detected a missing replica (3331130)
+[00:12:08]: RakNet detected a missing replica (5805058)
+[00:12:08]: RakNet detected a missing replica (33513)
+[00:12:08]: RakNet detected a missing replica (16294358)
+[00:12:08]: RakNet detected a missing replica (131584)
+[00:12:08]: RakNet detected a missing replica (393471)
+[00:12:08]: RakNet detected a missing replica (15022497)
+[00:12:08]: RakNet detected a missing replica (1291930)
+[00:12:08]: RakNet detected a missing replica (1483145)
+[00:12:08]: RakNet detected a missing replica (1223169)
+[00:12:08]: RakNet detected a missing replica (1290145)
+[00:12:08]: RakNet detected a missing replica (1224921)
+[00:12:08]: RakNet detected a missing replica (1419185)
+[00:12:08]: RakNet detected a missing replica (655465)
+[00:12:08]: RakNet detected a missing replica (15884990)
+[00:12:08]: RakNet detected a missing replica (195392)
+[00:12:08]: RakNet detected a missing replica (1218473)
+[00:12:08]: RakNet detected a missing replica (8584993)
+[00:12:08]: RakNet detected a missing replica (196465)
+[00:12:08]: RakNet detected a missing replica (1279417)
+[00:12:08]: RakNet detected a missing replica (1281601)
+[00:12:08]: RakNet detected a missing replica (9670233)
+[00:12:08]: RakNet detected a missing replica (1414369)
+[00:12:08]: RakNet detected a missing replica (9739689)
+[00:12:08]: RakNet detected a missing replica (9674049)
+[00:12:08]: RakNet detected a missing replica (9174615)
+[00:12:08]: RakNet detected a missing replica (1347513)
+[00:12:08]: RakNet detected a missing replica (1415057)
+[00:12:08]: RakNet detected a missing replica (1285401)
+[00:12:08]: RakNet detected a missing replica (9736777)
+[00:12:08]: RakNet detected a missing replica (721105)
+[00:12:08]: RakNet detected a missing replica (4445365)
+[00:12:08]: RakNet detected a missing replica (9603443)
+[00:12:08]: RakNet detected a missing replica (1290017)
+[00:12:08]: RakNet detected a missing replica (1353049)
+[00:12:08]: RakNet detected a missing replica (9744337)
+[00:12:08]: RakNet detected a missing replica (1358145)
+[00:12:08]: RakNet detected a missing replica (1219641)
+[00:12:08]: RakNet detected a missing replica (1219873)
+[00:12:08]: RakNet detected a missing replica (1348193)
+[00:12:08]: RakNet detected a missing replica (1218353)
+[00:12:08]: RakNet detected a missing replica (9734737)
+[00:12:08]: RakNet detected a missing replica (9798969)
+[00:12:08]: RakNet detected a missing replica (458849)
+[00:12:08]: RakNet detected a missing replica (12283328)
+[00:12:08]: RakNet detected a missing replica (9810001)
+[00:12:08]: RakNet detected a missing replica (1356913)
+[00:12:08]: RakNet detected a missing replica (1212521)
+[00:12:08]: RakNet detected a missing replica (9602297)
+[00:12:08]: RakNet detected a missing replica (9603521)
+[00:12:08]: RakNet detected a missing replica (1217721)
+[00:12:08]: RakNet detected a missing replica (9609321)
+[00:12:08]: RakNet detected a missing replica (12871001)
+[00:12:08]: RakNet detected a missing replica (8401408)
+[00:12:08]: RakNet detected a missing replica (4926653)
+[00:12:08]: RakNet detected a missing replica (16593364)

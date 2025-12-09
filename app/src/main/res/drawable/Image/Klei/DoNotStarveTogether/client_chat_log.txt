@@ -1,0 +1,3 @@
+[00:18:30]: [Skin Announcement] Malvaza hand_longgloves_blue_cerulean
+[01:29:13]: [Death Announcement] Malvaza was killed by Fire.
+[01:29:44]: [Vote Announcement] rollback passed

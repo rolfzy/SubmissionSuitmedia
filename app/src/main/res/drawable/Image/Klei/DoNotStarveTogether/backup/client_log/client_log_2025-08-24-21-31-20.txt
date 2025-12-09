@@ -1,0 +1,1808 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 59%
+	Available Physical Memory: 3277m/8081m
+	Available Page File: 5928m/13946m
+	Available Virtual Memory: 134213454m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 33m
+	Working Set Size: 32m
+	Quota Peak Page Pool Usage: 255k
+	Quota Page Pool Usage: 253k
+	Quota Peak Non Paged Pool Usage:18k
+	Quota Non Paged Pool Usage: 17k
+	Page File Usage: 6m
+	Peak Page File Usage: 6m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 682257
+[00:00:00]: Current time: Sun Aug 24 20:45:02 2025
+
+[00:00:00]: Don't Starve Together: 682257 WIN32_STEAM
+[00:00:00]: Build Date: 3490
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: Steam AppBuildID: 19504765
+[00:00:00]: ....Done
+[00:00:00]: PersistUserStorage is now APP:Klei//DoNotStarveTogether/408523563/ 
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (20740)
+[00:00:00]: ProfileIndex:8.41
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:01]: THREAD - started 'IC' (19560)
+[00:00:01]: Texture Streaming: ENABLED
+[00:00:01]: Small Textures: DISABLED
+[00:00:01]: Threaded Renderer: ENABLED
+[00:00:01]: THREAD - started 'SimUpdateThread' (7656)
+[00:00:01]: THREAD - started 'RenderThread' (4092)
+[00:00:01]: [Connect] PendingConnection::Reset(true)
+[00:00:01]: Platform: 1
+[00:00:01]: Network tick rate: U=15(2), D=0
+[00:00:01]: Authorized application G:\SteamLibrary\steamapps\common\Don't Starve Together\bin64\dontstarve_steam_x64.exe is enabled in the firewall.
+[00:00:01]: WindowsFirewall - Application already authorized
+[00:00:01]: THREAD - started 'StreamInput' (10680)
+[00:00:01]: loaded ping_cache
+[00:00:01]: Offline user ID: OU_76561198368789291
+[00:00:01]: Cached userid loaded:
+[00:00:01]: SteamID: 76561198368789291
+[00:00:01]: THREAD - started 'AsynTextureLoadthread' (1012)
+[00:00:01]: THREAD - started 'AsynTextureLoadthread' (17588)
+[00:00:01]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 10 Home Single Language
+    version                   10.0.19045
+    platformSpecific          SP 0.0
+    architecture              64-bit
+  CPU                       
+    clockSpeed                2201
+    name                      Intel(R) Core(TM) i7-3632QM CPU @ 2.20GHz
+    manufacturer              GenuineIntel
+    numCores                  4
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 8192
+  GPU                       
+    megsOfRam                 2048
+    videoModeDescription      
+    name                      NVIDIA GeForce GT 730M
+    driverVersion             24.21.13.9836
+    driverDate                20180624000000.000000-000
+    refreshRate               0
+
+[00:00:01]: cGame::InitializeOnMainThread
+[00:00:01]: WindowManager::Initialize
+[00:00:01]: CreateWindow: Requesting 1217,684 - 5/6/5 - -1/-1/-1 - 0
+[00:00:02]: CreateEGLContext: 12 configs found
+[00:00:02]:      0: 8/8/8 -  0/ 0/ 0 - 0
+[00:00:02]:      1: 8/8/8 -  0/16/ 0 - 0
+[00:00:02]:      2: 8/8/8 -  0/24/ 0 - 0
+[00:00:02]:      3: 8/8/8 -  0/24/ 8 - 0
+[00:00:02]:      4: 5/5/5 -  0/ 0/ 0 - 0
+[00:00:02]:      5: 5/5/5 -  0/16/ 0 - 0
+[00:00:02]:      6: 5/5/5 -  0/24/ 0 - 0
+[00:00:02]:      7: 5/5/5 -  0/24/ 8 - 0
+[00:00:02]:      8: 8/8/8 -  8/ 0/ 0 - 0
+[00:00:02]:      9: 8/8/8 -  8/16/ 0 - 0
+[00:00:02]:     10: 8/8/8 -  8/24/ 0 - 0
+[00:00:02]:     11: 8/8/8 -  8/24/ 8 - 0
+[00:00:02]: RestoreWindowPosition
+[00:00:02]:    Saved Client Pos (409 x 233)
+[00:00:02]:    Adjusted Window Pos (401 x 202)
+[00:00:02]: EnsureWindowOnScreen
+[00:00:02]:    All good.
+[00:00:02]: GLInfo
+[00:00:02]: ~~~~~~
+[00:00:02]: GL_VENDOR: Google Inc.
+[00:00:02]: GL_RENDERER: ANGLE (NVIDIA GeForce GT 730M)
+[00:00:02]: GL_VERSION: OpenGL ES 2.0 (ANGLE 1.0.0.2249)
+[00:00:02]: GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 1.00 (ANGLE 1.0.0.2249)
+[00:00:02]: THREAD - started 'WindowsInputManager' (17988)
+[00:00:02]: OpenGL extensions (19, 19):
+[00:00:02]: GL_ANGLE_depth_texture
+[00:00:02]: GL_ANGLE_framebuffer_blit
+[00:00:02]: GL_ANGLE_framebuffer_multisample
+[00:00:02]: GL_ANGLE_instanced_arrays
+[00:00:02]: GL_ANGLE_pack_reverse_row_order
+[00:00:02]: GL_ANGLE_texture_compression_dxt3
+[00:00:02]: GL_ANGLE_texture_compression_dxt5
+[00:00:02]: GL_ANGLE_texture_usage
+[00:00:02]: GL_ANGLE_translated_shader_source
+[00:00:02]: GL_EXT_read_format_bgra
+[00:00:02]: GL_EXT_robustness
+[00:00:02]: GL_EXT_texture_compression_dxt1
+[00:00:02]: GL_EXT_texture_format_BGRA8888
+[00:00:02]: GL_EXT_texture_storage
+[00:00:02]: GL_OES_get_program_binary
+[00:00:02]: GL_OES_packed_depth_stencil
+[00:00:02]: GL_OES_rgb8_rgba8
+[00:00:02]: GL_OES_standard_derivatives
+[00:00:02]: GL_OES_texture_npot
+[00:00:02]: GL_MAX_TEXTURE_SIZE = 16384
+[00:00:02]: GL_MAX_TEXTURE_IMAGE_UNITS = 16
+[00:00:02]: GL_MAX_RENDERBUFFER_SIZE = 16384
+[00:00:02]: GL_MAX_VIEWPORT_DIMS = 16384, 16384
+[00:00:02]: GL_MAX_VARYING_VECTORS = 10
+[00:00:02]: GL_MAX_VERTEX_ATTRIBS = 16
+[00:00:02]: GL_MAX_VERTEX_UNIFORM_VECTORS = 254
+[00:00:02]: GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS = 4
+[00:00:02]: GL_MAX_FRAGMENT_UNIFORM_VECTORS = 221
+[00:00:02]: 4 compressed texture formats
+[00:00:02]: texture format 0x83f0
+[00:00:02]: texture format 0x83f1
+[00:00:02]: texture format 0x83f2
+[00:00:02]: texture format 0x83f3
+[00:00:03]: Renderer initialize: Okay
+[00:00:05]: AnimManager initialize: Okay
+[00:00:05]: Buffers initialize: Okay
+[00:00:05]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:06]: GameSpecific initialize: Okay
+[00:00:06]: cGame::StartPlaying
+[00:00:06]: AppVersion::GetArchitecture() x64
+[00:00:06]: LOADING LUA
+[00:00:06]: DoLuaFile scripts/main.lua
+[00:00:06]: DoLuaFile loading buffer scripts/main.lua
+[00:00:07]:   taskgrouplist:	default	Together	
+[00:00:07]:   taskgrouplist:	classic	Classic	
+[00:00:07]:   taskgrouplist:	cave_default	Underground	
+[00:00:07]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:07]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:07]: Running main.lua
+	
+[00:00:07]: loaded modindex	
+[00:00:07]: ModIndex: Beginning normal load sequence.
+	
+[00:00:07]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:31]: LOADING LUA SUCCESS
+[00:00:31]: PlayerDeaths loaded morgue	6366	
+[00:00:31]: PlayerHistory loaded player_history (v2) len:217	
+[00:00:31]: ServerPreferences loaded server_preferences	2	
+[00:00:31]: ConsoleScreenSettings could not load consolescreen	
+[00:00:31]: bloom_enabled	true	
+[00:00:31]: EnableShadeRenderer: 	true	
+[00:00:31]: loaded shardsaveindex	
+[00:00:31]: OnFilesLoaded()	
+[00:00:31]: OnUpdatePurchaseStateComplete	
+[00:00:31]: Klump load on boot started.	
+[00:00:31]: Klump files loaded: 	0	
+[00:00:35]: CURL ERROR: (dst.metrics.klei.com) [28]Resolving timed out after 5062 milliseconds
+[00:00:35]: 	Load FE	
+[00:00:36]: CURL ERROR: (dst.metrics.klei.com) [28]Resolving timed out after 5078 milliseconds
+[00:00:40]: 	Load FE: done	
+[00:00:40]: THREAD - started 'FilesExistAsyncThread' (21176)
+[00:00:40]: FilesExistAsyncThread started (27242 files)...
+[00:00:40]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/blocklist.txt (Failure)
+[00:00:40]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/adminlist.txt (Failure)
+[00:00:40]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/408523563/client_save/whitelist.txt (Failure)
+[00:00:40]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257	
+[00:00:40]: Check for write access: TRUE
+[00:00:40]: Check for read access: TRUE
+[00:00:40]: Available disk space for save files: 5800 MB
+[00:00:40]: ModIndex: Load sequence finished successfully.	
+[00:00:40]: Reset() returning
+[00:00:40]: Do AutoLogin	
+[00:00:40]: [Steam] Auth Session Ticket requested...
+[00:00:40]: [Steam] Got Auth Session Ticket
+[00:00:45]: CURL ERROR: (motd.klei.com) [28]Resolving timed out after 5000 milliseconds
+[00:00:45]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257'. Result Code: 0, Status . Retrying (4).	
+[00:00:45]: [200] Account Communication Success (3)
+[00:00:45]: Logging in as KU_X5RJzTx1
+[00:00:46]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257	
+[00:00:47]: ... FilesExistAsyncThread complete
+[00:00:50]: There is no active event to get the status of.
+[00:00:50]: [DLCS] 0, 2132800:0, 1338540:0, 1485060:0, 2236180:0, 282470:0, 840750:0, 1558300:0, 1205500:0, 1084430:0, 1289760:0, 1899050:0, 1051700:0, 3155070:0, 1205501:0, 981701:0, 840770:0, 1167510:0, 1447360:0, 981700:0, 840760:0, 382560:0, 1694780:0, 1874370:0, 798750:0, 1522880:0, 1230830:0, 1710241:0, 457140:0, 1172860:0, 1272440:0, 1710240:0, 2241030:0, 2711510:0, 3373370:0, 393010:0, 987340:0, 2058281:0, 962960:0, 1167330:0, 2170670:0, 2058280:0, 798740:0, 2170671:0, 1612410:0, 1836630:0, 2769680:0, 3373360:0, 974740:0, 1698560:0, 2377640:0, 2007370:0, 712640:0, 981702:0
+[00:00:50]: could not load pending_keyvalues_prod
+[00:00:50]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook7_prod
+[00:00:50]: loaded inventory_cache_prod
+[00:00:50]: using inventory state token from cached file
+[00:00:51]: CURL ERROR: (motd.klei.com) [28]Resolving timed out after 5000 milliseconds
+[00:00:51]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257'. Result Code: 0, Status . Retrying (3).	
+[00:00:52]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod
+[00:00:52]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod_sig
+[00:00:52]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:00:52]: [Workshop] ModQuery got 0 results
+[00:00:52]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:52]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 1079538195
+[00:00:52]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 2078243581
+[00:00:52]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 362175979
+[00:00:52]: [Workshop] ItemQuery deleting 3 pending mods marked to delete
+[00:00:52]: [Workshop] Deleting directory: ../mods/workshop-1079538195
+[00:00:52]: [Workshop] Deleting directory: ../mods/workshop-2078243581
+[00:00:52]: [Workshop] Deleting directory: ../mods/workshop-362175979
+[00:00:52]: [Workshop] ItemQuery finished downloading everything
+[00:00:52]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257	
+[00:00:55]: [MOTD] Done Loading.	
+[00:00:57]: CURL ERROR: (lobby-v2-cdn.klei.com) [6]Could not resolve host: lobby-v2-cdn.klei.com
+[00:00:57]: ERROR reading region capabilities. 
+[00:01:03]: [Connect] OnDirectJoinRequested( '', '-', '90273063509225503' )
+[00:01:03]: [Connect] PendingConnection::Reset(true)
+[00:01:03]: [Connect] PendingConnection::Reset(true)
+[00:01:03]: [Workshop] CancelDownloads for all pending downloads
+[00:01:03]: [Connect] InternalInitClient <250592722503169308>
+[00:01:03]: [Shard] Starting shard mode as player
+[00:01:03]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:01:03]: [Connect] Sending ping(s)...
+[00:01:03]: [P2P] Create session: 13.101.189.246|1 '90273063509225503'
+[00:01:03]: [Connect] Punchthrough address is 13.101.189.246|1.
+[00:01:03]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:03]: [P2P] Sent to 13.101.189.246|1 '90273063509225503'
+[00:01:03]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:03]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:04]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:04]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:04]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:04]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:04]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:05]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:18]: [P2P] Connection failed for '90273063509225503' because of error code 4(The connection timed out because the target user didn't respond.).
+[00:01:23]: [Connect] PendingConnection::Reset(true)
+[00:01:23]: PushNetworkDisconnectEvent With Reason: "ID_CONNECTION_ATTEMPT_FAILED", reset: true
+[00:01:23]: Details: Direct connection timed out
+[00:01:23]: [Shard] Stopping shard mode
+[00:01:23]: [Workshop] CancelDownloads for all pending downloads
+[00:01:40]: [Workshop] CancelDownloads for all pending downloads
+[00:01:40]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:01:40]: [Workshop] ModQuery got 0 results
+[00:01:40]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:01:40]: [Workshop] ItemQuery finished downloading everything
+[00:01:46]: [Connect] OnDirectJoinRequested( '', '-', '90273063509225503' )
+[00:01:46]: [Connect] PendingConnection::Reset(true)
+[00:01:46]: [Connect] PendingConnection::Reset(true)
+[00:01:46]: [Workshop] CancelDownloads for all pending downloads
+[00:01:46]: [Connect] InternalInitClient <2100713041736855742>
+[00:01:46]: [Shard] Starting shard mode as player
+[00:01:46]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:01:46]: [Connect] Sending ping(s)...
+[00:01:46]: [Connect] Punchthrough address is 13.101.189.246|1.
+[00:01:46]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:46]: [P2P] Sent to 13.101.189.246|1 '90273063509225503'
+[00:01:46]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:46]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:46]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:47]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:47]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:47]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:47]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:47]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:01:48]: [P2P] Connection failed for '90273063509225503' because of error code 4(The connection timed out because the target user didn't respond.).
+[00:02:06]: [Connect] PendingConnection::Reset(true)
+[00:02:06]: PushNetworkDisconnectEvent With Reason: "ID_CONNECTION_ATTEMPT_FAILED", reset: true
+[00:02:06]: Details: Direct connection timed out
+[00:02:06]: [Shard] Stopping shard mode
+[00:02:06]: [Workshop] CancelDownloads for all pending downloads
+[00:02:09]: [Workshop] CancelDownloads for all pending downloads
+[00:02:10]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:02:10]: [Workshop] ModQuery got 0 results
+[00:02:10]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:02:10]: [Workshop] ItemQuery finished downloading everything
+[00:02:15]: [Connect] OnDirectJoinRequested( '', '-', '90273063509225503' )
+[00:02:15]: [Connect] PendingConnection::Reset(true)
+[00:02:15]: [Connect] PendingConnection::Reset(true)
+[00:02:15]: [Workshop] CancelDownloads for all pending downloads
+[00:02:15]: [Connect] InternalInitClient <1147623822779475506>
+[00:02:15]: [Shard] Starting shard mode as player
+[00:02:15]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:02:15]: [Connect] Sending ping(s)...
+[00:02:15]: [Connect] Punchthrough address is 13.101.189.246|1.
+[00:02:15]: [Connect] Punchthrough Ping 13.101.189.246|1
+[00:02:15]: [P2P] Sent to 13.101.189.246|1 '90273063509225503'
+[00:02:15]: [P2P] Received from 13.101.189.246|1 '90273063509225503'
+[00:02:15]: [Connect] Ping response from 13.101.189.246|1
+[00:02:15]: [Connect] Joining server from ping response...
+[00:02:15]: Friends are currently playing in 2 games(s)!
+[00:02:15]: You belong to 2 clan(s)!
+[00:02:15]: [Connect] Got join server response from lua
+[00:02:16]: [200] Account Communication Success (13)
+[00:02:16]: [Connect] PendingConnectionDoConnect to 13.101.189.246|1
+[00:02:16]: [Connect] DirectConnect to 13.101.189.246|1
+[00:02:16]: Connection accepted to 13.101.189.246|1 <541842673170192085>
+[00:02:16]: Network external address discovered: 134.216.119.34|1
+[00:02:16]: SendClientHandShakePacket to <541842673170192085>
+[00:02:16]: DeserializeHandShakeServerListing
+[00:02:16]: Network tick rate: U=10(3), D=15
+[00:02:16]: Platform: 1
+[00:02:16]: Version: 682257
+[00:02:16]: [Steam] Game Connection initiated
+[00:02:17]: SendClientInventoryHandShakePacket to <541842673170192085>
+[00:02:17]: Begin Session: 420D44B7BFE7B9A3
+[00:02:18]: Done Downloading Client Object Data
+[00:02:18]: DownloadMods and temp disable	
+[00:02:18]: Failed to find mod workshop-362175979 v:1.4.5	
+[00:02:18]: Failed to find mod workshop-1079538195 v:1.1.1	
+[00:02:18]: Failed to find mod workshop-2078243581 v:1.5	
+[00:02:18]: DownloadTempMods(3)
+[00:02:18]: [Workshop] ModQuery got 3 results
+[00:02:18]: [Workshop] ModQuery queued to download IDs: 362175979 1079538195 2078243581
+[00:02:18]: Temp mod listing complete.
+[00:02:18]: [Workshop] OnDownloadPublishedUGCFile [1] 362175979
+[00:02:18]: [Workshop] ODPUF noticed this is a legacy item
+[00:02:18]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\362175979\609478105747897135_legacy.bin
+[00:02:19]: [Workshop] UMFD is now trying to unpack the mod
+[00:02:19]: DelDirectory [../mods/workshop-362175979] 2: FAILED
+[00:02:19]: cWorkshopMod::UnzipMod ../mods/workshop-362175979
+[00:02:21]: [Workshop] OnDownloadPublishedUGCFile [1] 1079538195
+[00:02:21]: [Workshop] ODPUF noticed this is a legacy item
+[00:02:21]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\1079538195\832455290852058235_legacy.bin
+[00:02:21]: [Workshop] UMFD is now trying to unpack the mod
+[00:02:21]: DelDirectory [../mods/workshop-1079538195] 2: FAILED
+[00:02:21]: cWorkshopMod::UnzipMod ../mods/workshop-1079538195
+[00:02:21]: [Workshop] OnDownloadPublishedUGCFile [1] 2078243581
+[00:02:21]: [Workshop] ODPUF noticed this is a legacy item
+[00:02:21]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\2078243581\1007061823171787096_legacy.bin
+[00:02:22]: [Workshop] UMFD is now trying to unpack the mod
+[00:02:22]: DelDirectory [../mods/workshop-2078243581] 2: FAILED
+[00:02:22]: cWorkshopMod::UnzipMod ../mods/workshop-2078243581
+[00:02:22]: [Workshop] ODPUF temp mods completed
+[00:02:22]: ModWorkshop::CompleteCallback (success, Temp mods were updated.) set
+[00:02:22]: SimLuaProxy::OnDownloadTempModsComplete(ok., Temp mods were updated.)
+[00:02:22]: We now have the required mods, enable them for server	
+[00:02:22]: Temp Enabling workshop-378160973	
+[00:02:22]: Temp Enabling workshop-666155465	
+[00:02:22]: Temp Enabling workshop-2477889104	
+[00:02:22]: Temp Enabling workshop-1185229307	
+[00:02:22]: Temp Enabling workshop-362175979	
+[00:02:22]: Temp Enabling workshop-1079538195	
+[00:02:22]: Temp Enabling workshop-2078243581	
+[00:02:22]: ModIndex:SetTempModConfigData	
+[00:02:22]: Setting temp mod config for mod 	workshop-1185229307	
+[00:02:22]: Setting temp mod config for mod 	workshop-666155465	
+[00:02:22]: Setting temp mod config for mod 	workshop-362175979	
+[00:02:22]: Setting temp mod config for mod 	workshop-378160973	
+[00:02:22]: Setting temp mod config for mod 	workshop-1079538195	
+[00:02:22]: Setting temp mod config for mod 	workshop-2477889104	
+[00:02:22]: Setting temp mod config for mod 	workshop-2078243581	
+[00:02:22]: Mods are setup for server, save the mod index and proceed.	
+[00:02:22]: Downloading [0] From: server_temp
+[00:02:22]: Download complete[0] Files: 1667002479 Size: 861697134
+[00:02:22]: Collecting garbage...
+[00:02:22]: lua_gc took 0.21 seconds
+[00:02:22]: ~ShardLuaProxy()
+[00:02:22]: ~cEventLeaderboardProxy()
+[00:02:22]: ~ItemServerLuaProxy()
+[00:02:22]: ~InventoryLuaProxy()
+[00:02:22]: ~NetworkLuaProxy()
+[00:02:22]: ~SimLuaProxy()
+[00:02:22]: Cancelling LuaQueryCallback handle [7]
+[00:02:22]: [Workshop] CancelDownloads for all pending downloads
+[00:02:23]: lua_close took 0.18 seconds
+[00:02:23]: ReleaseAll
+[00:02:23]: ReleaseAll Finished
+[00:02:23]: cGame::StartPlaying
+[00:02:23]: AppVersion::GetArchitecture() x64
+[00:02:23]: LOADING LUA
+[00:02:23]: DoLuaFile scripts/main.lua
+[00:02:23]: DoLuaFile loading buffer scripts/main.lua
+[00:02:24]:   taskgrouplist:	default	Together	
+[00:02:24]:   taskgrouplist:	classic	Classic	
+[00:02:24]:   taskgrouplist:	cave_default	Underground	
+[00:02:24]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:02:24]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:02:24]: Running main.lua
+	
+[00:02:24]: loaded modindex	
+[00:02:24]: ModIndex: Beginning normal load sequence.
+	
+[00:02:24]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1079538195	
+[00:02:24]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2078243581	
+[00:02:24]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:02:24]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2477889104	
+[00:02:24]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:02:24]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:02:24]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-666155465	
+[00:02:24]: Could not load mod_config_data/modconfiguration_workshop-1079538195_CLIENT	
+[00:02:24]: Loading mod: workshop-1079538195 (Moving Box) Version:1.1.1	
+[00:02:24]: Could not load mod_config_data/modconfiguration_workshop-2078243581_CLIENT	
+[00:02:24]: Loading mod: workshop-2078243581 (Display Attack Range) Version:1.5	
+[00:02:24]: Could not load mod_config_data/modconfiguration_workshop-362175979_CLIENT	
+[00:02:24]: Loading mod: workshop-362175979 (Wormhole Marks) Version:1.4.5	
+[00:02:24]: Could not load mod_config_data/modconfiguration_workshop-2477889104_CLIENT	
+[00:02:24]: Loading mod: workshop-2477889104 (Beefalo Status Bar) Version:1.4.0	
+[00:02:24]: Could not load mod_config_data/modconfiguration_workshop-1185229307_CLIENT	
+[00:02:24]: Loading mod: workshop-1185229307 (Epic Healthbar) Version:98	
+[00:02:24]: Could not load mod_config_data/modconfiguration_workshop-378160973_CLIENT	
+[00:02:24]: Loading mod: workshop-378160973 (Global Positions) Version:1.7.5	
+[00:02:24]: Could not load mod_config_data/modconfiguration_workshop-666155465_CLIENT	
+[00:02:24]: Loading mod: workshop-666155465 (Show Me (Origin)) Version:0.58	
+[00:02:24]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modworldgenmain.lua	
+[00:02:24]: Mod: workshop-1185229307 (Epic Healthbar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:24]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modmain.lua	
+[00:02:24]: Mod: workshop-666155465 (Show Me (Origin))	Loading modworldgenmain.lua	
+[00:02:24]: Mod: workshop-666155465 (Show Me (Origin))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:24]: Mod: workshop-666155465 (Show Me (Origin))	Loading modmain.lua	
+[00:02:24]: ShowMe version:	0.58	
+[00:02:24]: show_food_units	-1	-1	-1	
+[00:02:24]: show_uses	-1	-1	-1	
+[00:02:24]: Detected language for ShowMe: 	auto		
+[00:02:24]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modworldgenmain.lua	
+[00:02:24]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:24]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modmain.lua	
+[00:02:24]: Mod: workshop-2078243581 (Display Attack Range)	Loading modworldgenmain.lua	
+[00:02:24]: Mod: workshop-2078243581 (Display Attack Range)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:24]: Mod: workshop-2078243581 (Display Attack Range)	Loading modmain.lua	
+[00:02:24]: Mod: workshop-1079538195 (Moving Box)	Loading modworldgenmain.lua	
+[00:02:24]: Mod: workshop-1079538195 (Moving Box)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:24]: Mod: workshop-1079538195 (Moving Box)	Loading modmain.lua	
+[00:02:24]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	moving_box	
+[00:02:24]: Mod: workshop-362175979 (Wormhole Marks)	Loading modworldgenmain.lua	
+[00:02:24]: Mod: workshop-362175979 (Wormhole Marks)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:24]: Mod: workshop-362175979 (Wormhole Marks)	Loading modmain.lua	
+[00:02:24]: Mod: workshop-378160973 (Global Positions)	Loading modworldgenmain.lua	
+[00:02:24]: Mod: workshop-378160973 (Global Positions)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:02:24]: Mod: workshop-378160973 (Global Positions)	Loading modmain.lua	
+[00:02:24]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1079538195	
+[00:02:24]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2078243581	
+[00:02:24]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:02:24]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2477889104	
+[00:02:24]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:02:24]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:02:24]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-666155465	
+[00:02:26]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:02:26]: LOADING LUA SUCCESS
+[00:02:26]: Registering Server mod namespace "showmeshint"
+[00:02:26]: Registering Server mod namespace "workshop-378160973"
+[00:02:26]: Registering Server mod namespace "showme"
+[00:02:26]: Registering Client mod namespace "workshop-1185229307"
+[00:02:26]: PlayerDeaths loaded morgue	6366	
+[00:02:26]: PlayerHistory loaded player_history (v2) len:217	
+[00:02:26]: ServerPreferences loaded server_preferences	2	
+[00:02:26]: ConsoleScreenSettings could not load consolescreen	
+[00:02:26]: bloom_enabled	true	
+[00:02:26]: EnableShadeRenderer: 	true	
+[00:02:26]: OnFilesLoaded()	
+[00:02:26]: OnUpdatePurchaseStateComplete	
+[00:02:26]: Loading world: client_temp/server_save	
+[00:02:26]: Save file is at version 5.156	
+[00:02:26]: Klump load on boot started.	
+[00:02:26]: Klump files loaded: 	0	
+[00:02:27]: 	Unload FE	
+[00:02:27]: 	Unload FE done	
+[00:02:38]: Mod: workshop-1185229307 (Epic Healthbar)	Registering prefabs	
+[00:02:38]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering prefab file: prefabs/epichealth_proxy	
+[00:02:38]: Mod: workshop-1185229307 (Epic Healthbar)	    epichealth_proxy	
+[00:02:38]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering default mod prefab	
+[00:02:38]: Mod: workshop-666155465 (Show Me (Origin))	Registering prefabs	
+[00:02:38]: Mod: workshop-666155465 (Show Me (Origin))	  Registering default mod prefab	
+[00:02:38]: Mod: workshop-2477889104 (Beefalo Status Bar)	Registering prefabs	
+[00:02:38]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Registering default mod prefab	
+[00:02:38]: Mod: workshop-2078243581 (Display Attack Range)	Registering prefabs	
+[00:02:38]: Mod: workshop-2078243581 (Display Attack Range)	  Registering prefab file: prefabs/display_attack_range	
+[00:02:38]: Mod: workshop-2078243581 (Display Attack Range)	    display_attack_range	
+[00:02:38]: Mod: workshop-2078243581 (Display Attack Range)	  Registering default mod prefab	
+[00:02:38]: Mod: workshop-1079538195 (Moving Box)	Registering prefabs	
+[00:02:38]: Mod: workshop-1079538195 (Moving Box)	  Registering prefab file: prefabs/moving_box	
+[00:02:38]: Mod: workshop-1079538195 (Moving Box)	    moving_box	
+[00:02:38]: Mod: workshop-1079538195 (Moving Box)	    moving_box_full	
+[00:02:38]: Mod: workshop-1079538195 (Moving Box)	  Registering default mod prefab	
+[00:02:38]: Mod: workshop-362175979 (Wormhole Marks)	Registering prefabs	
+[00:02:38]: Mod: workshop-362175979 (Wormhole Marks)	  Registering default mod prefab	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	Registering prefabs	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalposition_classified	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	    globalposition_classified	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/smoketrail	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	    smoketrail	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalmapicon_noproxy	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	    globalmapicon_noproxy	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/worldmapexplorer	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	    worldmapexplorer	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/pings	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	    ping_generic	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	    ping_omw	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	    ping_danger	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	    ping_explore	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	    ping_gohere	
+[00:02:38]: Mod: workshop-378160973 (Global Positions)	  Registering default mod prefab	
+[00:02:39]: 	LOAD BE	
+[00:04:28]: 	LOAD BE: done	
+[00:04:28]: OVERRIDE: setting	regrowth	to	veryfast	
+[00:04:28]: OVERRIDE: setting	moon_tree_regrowth	to	veryfast	
+[00:04:28]: OVERRIDE: setting	deciduoustree_regrowth	to	veryfast	
+[00:04:28]: OVERRIDE: setting	healthpenalty	to	none	
+[00:04:28]: OVERRIDE: setting	extrastartingitems	to	0	
+[00:04:28]: OVERRIDE: setting	flowers_regrowth	to	veryfast	
+[00:04:28]: OVERRIDE: setting	spiders_setting	to	always	
+[00:04:28]: OVERRIDE: setting	temperaturedamage	to	nonlethal	
+[00:04:28]: OVERRIDE: setting	spiderqueen	to	always	
+[00:04:28]: OVERRIDE: setting	wanderingtrader_enabled	to	always	
+[00:04:28]: OVERRIDE: setting	saltstack_regrowth	to	veryfast	
+[00:04:28]: OVERRIDE: setting	carrots_regrowth	to	veryfast	
+[00:04:28]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:04:28]: OVERRIDE: setting	cactus_regrowth	to	veryfast	
+[00:04:28]: OVERRIDE: setting	evergreen_regrowth	to	veryfast	
+[00:04:28]: OVERRIDE: setting	grassgekkos	to	always	
+[00:04:28]: OVERRIDE: setting	palmconetree_regrowth	to	veryfast	
+[00:04:28]: OVERRIDE: setting	reeds_regrowth	to	veryfast	
+[00:04:28]: OVERRIDE: setting	pigs_setting	to	always	
+[00:04:28]: OVERRIDE: setting	otters_setting	to	never	
+[00:04:28]: OVERRIDE: setting	bunnymen_setting	to	rare	
+[00:04:28]: OVERRIDE: setting	butterfly	to	always	
+[00:04:28]: OVERRIDE: setting	beefaloheat	to	rare	
+[00:04:28]: OVERRIDE: setting	twiggytrees_regrowth	to	veryfast	
+[00:04:28]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_1.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_2.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_3.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_4.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_5.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_6.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_7.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_8.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_9.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_10.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_11.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_12.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_13.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_14.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_15.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_16.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_17.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_18.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_19.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_20.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_21.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_22.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/campfire.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_generic.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_gohere.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_explore.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_danger.xml )
+[00:04:28]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_omw.xml )
+[00:04:29]: Loading 19 new character(s)	
+[00:04:38]: Total 19 character(s) loaded	
+[00:04:38]: World generated on build 682257 with save version: 5.156, using seed: 	
+[00:04:38]: OVERRIDE: setting	ghostenabled	to	none	
+[00:04:38]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:04:38]: OVERRIDE: setting	portalresurection	to	always	
+[00:04:38]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:04:38]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[00:04:38]: Reconstructing topology	
+[00:04:38]: 	...Sorting points	
+[00:04:38]: 	...Sorting edges	
+[00:04:38]: 	...Connecting nodes	
+[00:04:38]: 	...Validating connections	
+[00:04:38]: 	...Housekeeping	
+[00:04:38]: 	...Done!	
+[00:04:38]: Check for write access: TRUE
+[00:04:38]: Check for read access: TRUE
+[00:04:38]: Available disk space for save files: 5793 MB
+[00:04:38]: ModIndex: Load sequence finished successfully.	
+[00:04:38]: Reset() returning
+[00:05:22]: Attempting to send resume request
+[00:05:24]: ReceiveResumeNotification
+[00:05:24]: Deleting user: session/420D44B7BFE7B9A3/A7K4AR9VBNM1/0000000001
+[00:05:38]: Connection lost to 13.101.189.246|1 <541842673170192085>
+[00:05:38]: [Connect] PendingConnection::Reset(true)
+[00:05:38]: PushNetworkDisconnectEvent With Reason: "ID_CONNECTION_LOST", reset: true
+[00:05:38]: [Steam] Game Connection terminated (224771574|1)
+[00:05:38]: [Shard] Stopping shard mode
+[00:05:38]: [Workshop] CancelDownloads for all pending downloads
+[00:05:45]: DoRestart:	false	
+[00:05:46]: [Workshop] CancelDownloads for all pending downloads
+[00:05:46]: Collecting garbage...
+[00:05:46]: lua_gc took 0.11 seconds
+[00:05:46]: ~ShardLuaProxy()
+[00:05:46]: ~cEventLeaderboardProxy()
+[00:05:46]: ~ItemServerLuaProxy()
+[00:05:46]: ~InventoryLuaProxy()
+[00:05:46]: ~NetworkLuaProxy()
+[00:05:46]: ~SimLuaProxy()
+[00:05:46]: [Workshop] CancelDownloads for all pending downloads
+[00:05:47]: lua_close took 0.31 seconds
+[00:05:47]: ReleaseAll
+[00:05:47]: ReleaseAll Finished
+[00:05:47]: cGame::StartPlaying
+[00:05:47]: AppVersion::GetArchitecture() x64
+[00:05:47]: LOADING LUA
+[00:05:47]: DoLuaFile scripts/main.lua
+[00:05:47]: DoLuaFile loading buffer scripts/main.lua
+[00:05:50]:   taskgrouplist:	default	Together	
+[00:05:50]:   taskgrouplist:	classic	Classic	
+[00:05:50]:   taskgrouplist:	cave_default	Underground	
+[00:05:50]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:05:50]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:05:50]: Running main.lua
+	
+[00:05:50]: unloading prefabs for mod workshop-1185229307 (Epic Healthbar)	
+[00:05:50]: unloading prefabs for mod workshop-666155465 (Show Me (Origin))	
+[00:05:50]: unloading prefabs for mod workshop-2477889104 (Beefalo Status Bar)	
+[00:05:50]: unloading prefabs for mod workshop-2078243581 (Display Attack Range)	
+[00:05:50]: unloading prefabs for mod workshop-1079538195 (Moving Box)	
+[00:05:50]: unloading prefabs for mod workshop-362175979 (Wormhole Marks)	
+[00:05:50]: unloading prefabs for mod workshop-378160973 (Global Positions)	
+[00:05:50]: loaded modindex	
+[00:05:50]: ModIndex: Beginning normal load sequence.
+	
+[00:05:54]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:05:55]: LOADING LUA SUCCESS
+[00:05:55]: PlayerDeaths loaded morgue	6366	
+[00:05:55]: PlayerHistory loaded player_history (v2) len:217	
+[00:05:55]: ServerPreferences loaded server_preferences	2	
+[00:05:55]: ConsoleScreenSettings could not load consolescreen	
+[00:05:55]: bloom_enabled	true	
+[00:05:55]: EnableShadeRenderer: 	true	
+[00:05:55]: loaded shardsaveindex	
+[00:05:55]: OnFilesLoaded()	
+[00:05:55]: OnUpdatePurchaseStateComplete	
+[00:05:55]: Klump load on boot started.	
+[00:05:55]: Klump files loaded: 	0	
+[00:05:55]: 	Unload characters	
+[00:05:55]: 	Unload BE	
+[00:05:55]: 	Unload BE done	
+[00:05:56]: Could not unload undefined prefab (ocean_splash_med1)
+[00:05:56]: Could not unload undefined prefab (ocean_splash_med2)
+[00:05:56]: Could not unload undefined prefab (ocean_splash_med1)
+[00:05:56]: Could not unload undefined prefab (ocean_splash_med2)
+[00:05:56]: Could not unload undefined prefab (ocean_splash_med1)
+[00:05:56]: Could not unload undefined prefab (ocean_splash_med2)
+[00:05:56]: Could not unload undefined prefab (ocean_splash_med1)
+[00:05:56]: Could not unload undefined prefab (ocean_splash_med2)
+[00:05:56]: Could not unload undefined prefab (shadowmeteor)
+[00:05:56]: Could not unload undefined prefab (moon_altar_link_contained)
+[00:05:56]: Could not unload undefined prefab (gestalt_alterguardian_projectile)
+[00:05:56]: Could not unload undefined prefab (mining_moonglass_fx)
+[00:05:56]: Could not unload undefined prefab (moon_device_break_stage1)
+[00:05:56]: Could not unload undefined prefab (moon_device_break_stage2)
+[00:05:56]: Could not unload undefined prefab (moon_device_break_stage3)
+[00:05:56]: Could not unload undefined prefab (moon_altar_break)
+[00:05:56]: Could not unload undefined prefab (moon_altar_crown_break)
+[00:05:56]: Could not unload undefined prefab (burntground)
+[00:05:56]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[00:05:56]: Could not unload undefined prefab (construction_container)
+[00:05:56]: Could not unload undefined prefab (moon_altar_link_contained)
+[00:05:56]: Could not unload undefined prefab (moon_device_break_stage1)
+[00:05:56]: Could not unload undefined prefab (moon_device_break_stage2)
+[00:05:56]: Could not unload undefined prefab (moon_device_break_stage3)
+[00:05:56]: Could not unload undefined prefab (moon_altar_break)
+[00:05:56]: Could not unload undefined prefab (moon_altar_crown_break)
+[00:05:56]: Could not unload undefined prefab (burntground)
+[00:05:56]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[00:05:56]: Could not unload undefined prefab (construction_container)
+[00:05:56]: Could not unload undefined prefab (ash)
+[00:05:56]: Could not unload undefined prefab (campfirefire)
+[00:05:56]: Could not unload undefined prefab (ash)
+[00:05:56]: Could not unload undefined prefab (campfirefire)
+[00:05:56]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[00:05:56]: Could not unload undefined prefab (ocean_splash_med1)
+[00:05:56]: Could not unload undefined prefab (ocean_splash_med2)
+[00:05:56]: Could not unload undefined prefab (splash_ocean)
+[00:05:56]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[00:05:56]: Could not unload undefined prefab (ocean_splash_med1)
+[00:05:56]: Could not unload undefined prefab (ocean_splash_med2)
+[00:05:56]: Could not unload undefined prefab (splash_ocean)
+[00:06:01]: 	Load FE	
+[00:06:09]: 	Load FE: done	
+[00:06:09]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/blocklist.txt (Failure)
+[00:06:09]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/adminlist.txt (Failure)
+[00:06:09]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/408523563/client_save/whitelist.txt (Failure)
+[00:06:09]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257	
+[00:06:09]: Check for write access: TRUE
+[00:06:09]: Check for read access: TRUE
+[00:06:09]: Available disk space for save files: 5792 MB
+[00:06:09]: ModIndex: Load sequence finished successfully.	
+[00:06:09]: Reset() returning
+[00:06:09]: [P2P] Connection failed for '90273063509225503' because of error code 4(The connection timed out because the target user didn't respond.).
+[00:06:09]: Do AutoLogin	
+[00:06:14]: CURL ERROR: (motd.klei.com) [28]Resolving timed out after 5062 milliseconds
+[00:06:14]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257'. Result Code: 0, Status . Retrying (4).	
+[00:06:15]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257	
+[00:06:15]: CURL ERROR: (motd.klei.com) [6]Could not resolve host: motd.klei.com
+[00:06:15]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257'. Result Code: 0, Status . Retrying (3).	
+[00:06:16]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257	
+[00:06:17]: CURL ERROR: (motd.klei.com) [6]Could not resolve host: motd.klei.com
+[00:06:17]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257'. Result Code: 0, Status . Retrying (2).	
+[00:06:18]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257	
+[00:06:20]: CURL ERROR: (motd.klei.com) [6]Could not resolve host: motd.klei.com
+[00:06:20]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257'. Result Code: 0, Status . Retrying (1).	
+[00:06:21]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[00:06:21]: [0] Account Failed (6): ""
+[00:06:21]: [Warning] Empty error code received, dumping response:
+[00:06:21]: 
+[00:06:21]: [Connect] PendingConnection::Reset(true)
+[00:06:21]: failed_communication	
+[00:06:21]: [Connect] PendingConnection::Reset(true)
+[00:06:21]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257	
+[00:06:22]: CURL ERROR: (motd.klei.com) [6]Could not resolve host: motd.klei.com
+[00:06:22]: [MOTD] Failed To Get MOTD Info. Too many retries.	
+[00:06:22]: [MOTD] Done Loading.	
+[00:06:39]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[00:06:39]: [0] Account Failed (6): ""
+[00:06:39]: [Warning] Empty error code received, dumping response:
+[00:06:39]: 
+[00:06:39]: [Connect] PendingConnection::Reset(true)
+[00:06:39]: failed_communication	
+[00:06:39]: [Connect] PendingConnection::Reset(true)
+[00:07:25]: [200] Account Communication Success (6)
+[00:07:25]: Received (KU_X5RJzTx1) from TokenPurpose
+[00:07:25]: [Steam] Auth Session Ticket requested...
+[00:07:26]: [Steam] Got Auth Session Ticket
+[00:07:27]: There is no active event to get the status of.
+[00:07:27]: [DLCS] 0, 2132800:0, 1338540:0, 1485060:0, 2236180:0, 282470:0, 840750:0, 1558300:0, 1205500:0, 1084430:0, 1289760:0, 1899050:0, 1051700:0, 3155070:0, 1205501:0, 981701:0, 840770:0, 1167510:0, 1447360:0, 981700:0, 840760:0, 382560:0, 1694780:0, 1874370:0, 798750:0, 1522880:0, 1230830:0, 1710241:0, 457140:0, 1172860:0, 1272440:0, 1710240:0, 2241030:0, 2711510:0, 3373370:0, 393010:0, 987340:0, 2058281:0, 962960:0, 1167330:0, 2170670:0, 2058280:0, 798740:0, 2170671:0, 1612410:0, 1836630:0, 2769680:0, 3373360:0, 974740:0, 1698560:0, 2377640:0, 2007370:0, 712640:0, 981702:0
+[00:07:27]: could not load pending_keyvalues_prod
+[00:07:28]: loaded inventory_cache_prod
+[00:07:28]: using inventory state token from cached file
+[00:07:29]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod
+[00:07:29]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod_sig
+[00:07:30]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:07:30]: [Workshop] ModQuery got 0 results
+[00:07:30]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:07:30]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 1079538195
+[00:07:30]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 2078243581
+[00:07:30]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 362175979
+[00:07:30]: [Workshop] ItemQuery deleting 3 pending mods marked to delete
+[00:07:30]: [Workshop] Deleting directory: ../mods/workshop-1079538195
+[00:07:30]: [Workshop] Deleting directory: ../mods/workshop-2078243581
+[00:07:30]: [Workshop] Deleting directory: ../mods/workshop-362175979
+[00:07:30]: [Workshop] ItemQuery finished downloading everything
+[00:07:39]: [Connect] OnDirectJoinRequested( '', '-', '90273065096624159' )
+[00:07:39]: [Connect] PendingConnection::Reset(true)
+[00:07:39]: [Connect] PendingConnection::Reset(true)
+[00:07:39]: [Workshop] CancelDownloads for all pending downloads
+[00:07:39]: [Connect] InternalInitClient <8696291389135649074>
+[00:07:39]: [Shard] Starting shard mode as player
+[00:07:39]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:07:39]: [Connect] Sending ping(s)...
+[00:07:39]: [P2P] Create session: 13.101.189.247|1 '90273065096624159'
+[00:07:39]: [Connect] Punchthrough address is 13.101.189.247|1.
+[00:07:39]: [Connect] Punchthrough Ping 13.101.189.247|1
+[00:07:39]: [P2P] Sent to 13.101.189.247|1 '90273065096624159'
+[00:07:39]: [Connect] Punchthrough Ping 13.101.189.247|1
+[00:07:40]: [Connect] Punchthrough Ping 13.101.189.247|1
+[00:07:40]: [Connect] Punchthrough Ping 13.101.189.247|1
+[00:07:40]: [Connect] Punchthrough Ping 13.101.189.247|1
+[00:07:40]: [Connect] Punchthrough Ping 13.101.189.247|1
+[00:07:40]: [Connect] Punchthrough Ping 13.101.189.247|1
+[00:07:41]: [Connect] Punchthrough Ping 13.101.189.247|1
+[00:07:41]: [Connect] Punchthrough Ping 13.101.189.247|1
+[00:07:44]: [P2P] Received from 13.101.189.247|1 '90273065096624159'
+[00:07:44]: [Connect] Ping response from 13.101.189.247|1
+[00:07:44]: [Connect] Joining server from ping response...
+[00:07:44]: [Connect] Got join server response from lua
+[00:07:45]: [200] Account Communication Success (13)
+[00:07:45]: [Connect] PendingConnectionDoConnect to 13.101.189.247|1
+[00:07:45]: [Connect] DirectConnect to 13.101.189.247|1
+[00:07:45]: Connection accepted to 13.101.189.247|1 <5298269250705515728>
+[00:07:45]: Network external address discovered: 221.254.99.1|1
+[00:07:45]: SendClientHandShakePacket to <5298269250705515728>
+[00:07:45]: DeserializeHandShakeServerListing
+[00:07:45]: Network tick rate: U=10(3), D=15
+[00:07:45]: Platform: 1
+[00:07:45]: Version: 682257
+[00:07:45]: [Steam] Game Connection initiated
+[00:07:46]: SendClientInventoryHandShakePacket to <5298269250705515728>
+[00:07:46]: Begin Session: 420D44B7BFE7B9A3
+[00:07:46]: Done Downloading Client Object Data
+[00:07:46]: DownloadMods and temp disable	
+[00:07:46]: Failed to find mod workshop-362175979 v:1.4.5	
+[00:07:46]: Failed to find mod workshop-1079538195 v:1.1.1	
+[00:07:46]: Failed to find mod workshop-2078243581 v:1.5	
+[00:07:46]: DownloadTempMods(3)
+[00:07:47]: [Workshop] ModQuery got 3 results
+[00:07:47]: [Workshop] ModQuery queued to download IDs: 362175979 1079538195 2078243581
+[00:07:47]: Temp mod listing complete.
+[00:07:47]: [Workshop] OnDownloadPublishedUGCFile [1] 362175979
+[00:07:47]: [Workshop] ODPUF noticed this is a legacy item
+[00:07:47]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\362175979\609478105747897135_legacy.bin
+[00:07:47]: [Workshop] UMFD is now trying to unpack the mod
+[00:07:47]: DelDirectory [../mods/workshop-362175979] 2: FAILED
+[00:07:47]: cWorkshopMod::UnzipMod ../mods/workshop-362175979
+[00:07:50]: [Workshop] OnDownloadPublishedUGCFile [1] 1079538195
+[00:07:50]: [Workshop] ODPUF noticed this is a legacy item
+[00:07:50]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\1079538195\832455290852058235_legacy.bin
+[00:07:50]: [Workshop] UMFD is now trying to unpack the mod
+[00:07:50]: DelDirectory [../mods/workshop-1079538195] 2: FAILED
+[00:07:50]: cWorkshopMod::UnzipMod ../mods/workshop-1079538195
+[00:07:51]: [Workshop] OnDownloadPublishedUGCFile [1] 2078243581
+[00:07:51]: [Workshop] ODPUF noticed this is a legacy item
+[00:07:51]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\2078243581\1007061823171787096_legacy.bin
+[00:07:51]: [Workshop] UMFD is now trying to unpack the mod
+[00:07:51]: DelDirectory [../mods/workshop-2078243581] 2: FAILED
+[00:07:51]: cWorkshopMod::UnzipMod ../mods/workshop-2078243581
+[00:07:52]: [Workshop] ODPUF temp mods completed
+[00:07:52]: ModWorkshop::CompleteCallback (success, Temp mods were updated.) set
+[00:07:52]: SimLuaProxy::OnDownloadTempModsComplete(ok., Temp mods were updated.)
+[00:07:52]: We now have the required mods, enable them for server	
+[00:07:52]: Temp Enabling workshop-378160973	
+[00:07:52]: Temp Enabling workshop-666155465	
+[00:07:52]: Temp Enabling workshop-2477889104	
+[00:07:52]: Temp Enabling workshop-1185229307	
+[00:07:52]: Temp Enabling workshop-362175979	
+[00:07:52]: Temp Enabling workshop-1079538195	
+[00:07:52]: Temp Enabling workshop-2078243581	
+[00:07:52]: ModIndex:SetTempModConfigData	
+[00:07:52]: Setting temp mod config for mod 	workshop-1185229307	
+[00:07:52]: Setting temp mod config for mod 	workshop-666155465	
+[00:07:52]: Setting temp mod config for mod 	workshop-362175979	
+[00:07:52]: Setting temp mod config for mod 	workshop-378160973	
+[00:07:52]: Setting temp mod config for mod 	workshop-1079538195	
+[00:07:52]: Setting temp mod config for mod 	workshop-2477889104	
+[00:07:52]: Setting temp mod config for mod 	workshop-2078243581	
+[00:07:52]: Mods are setup for server, save the mod index and proceed.	
+[00:07:52]: Downloading [1] From: server_temp
+[00:07:53]: 1 (45%) 1/1 server_temp/server_save 114000b / 252351b
+[00:07:58]: 1 (90%) 1/1 server_temp/server_save 228000b / 252351b
+[00:07:58]: 1 (100%) 1/1 server_temp/server_save 252351b / 252351b
+[00:07:58]: Download complete[1] Files: 1 Size: 252351
+[00:07:59]: Collecting garbage...
+[00:07:59]: lua_gc took 0.13 seconds
+[00:07:59]: ~ShardLuaProxy()
+[00:07:59]: ~cEventLeaderboardProxy()
+[00:07:59]: ~ItemServerLuaProxy()
+[00:07:59]: ~InventoryLuaProxy()
+[00:07:59]: ~NetworkLuaProxy()
+[00:07:59]: ~SimLuaProxy()
+[00:07:59]: Cancelling LuaQueryCallback handle [16]
+[00:07:59]: [Workshop] CancelDownloads for all pending downloads
+[00:07:59]: lua_close took 0.14 seconds
+[00:07:59]: ReleaseAll
+[00:07:59]: ReleaseAll Finished
+[00:07:59]: cGame::StartPlaying
+[00:07:59]: AppVersion::GetArchitecture() x64
+[00:07:59]: LOADING LUA
+[00:07:59]: DoLuaFile scripts/main.lua
+[00:07:59]: DoLuaFile loading buffer scripts/main.lua
+[00:08:01]:   taskgrouplist:	default	Together	
+[00:08:01]:   taskgrouplist:	classic	Classic	
+[00:08:01]:   taskgrouplist:	cave_default	Underground	
+[00:08:01]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:08:01]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:08:01]: Running main.lua
+	
+[00:08:01]: loaded modindex	
+[00:08:01]: ModIndex: Beginning normal load sequence.
+	
+[00:08:01]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1079538195	
+[00:08:01]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2078243581	
+[00:08:01]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:08:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2477889104	
+[00:08:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:08:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:08:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-666155465	
+[00:08:01]: Could not load mod_config_data/modconfiguration_workshop-1079538195_CLIENT	
+[00:08:01]: Loading mod: workshop-1079538195 (Moving Box) Version:1.1.1	
+[00:08:01]: Could not load mod_config_data/modconfiguration_workshop-2078243581_CLIENT	
+[00:08:01]: Loading mod: workshop-2078243581 (Display Attack Range) Version:1.5	
+[00:08:01]: Could not load mod_config_data/modconfiguration_workshop-362175979_CLIENT	
+[00:08:01]: Loading mod: workshop-362175979 (Wormhole Marks) Version:1.4.5	
+[00:08:01]: Could not load mod_config_data/modconfiguration_workshop-2477889104_CLIENT	
+[00:08:01]: Loading mod: workshop-2477889104 (Beefalo Status Bar) Version:1.4.0	
+[00:08:01]: Could not load mod_config_data/modconfiguration_workshop-1185229307_CLIENT	
+[00:08:01]: Loading mod: workshop-1185229307 (Epic Healthbar) Version:98	
+[00:08:01]: Could not load mod_config_data/modconfiguration_workshop-378160973_CLIENT	
+[00:08:01]: Loading mod: workshop-378160973 (Global Positions) Version:1.7.5	
+[00:08:01]: Could not load mod_config_data/modconfiguration_workshop-666155465_CLIENT	
+[00:08:01]: Loading mod: workshop-666155465 (Show Me (Origin)) Version:0.58	
+[00:08:01]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modworldgenmain.lua	
+[00:08:01]: Mod: workshop-1185229307 (Epic Healthbar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:08:01]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modmain.lua	
+[00:08:01]: Mod: workshop-666155465 (Show Me (Origin))	Loading modworldgenmain.lua	
+[00:08:01]: Mod: workshop-666155465 (Show Me (Origin))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:08:01]: Mod: workshop-666155465 (Show Me (Origin))	Loading modmain.lua	
+[00:08:01]: ShowMe version:	0.58	
+[00:08:01]: show_food_units	-1	-1	-1	
+[00:08:01]: show_uses	-1	-1	-1	
+[00:08:01]: Detected language for ShowMe: 	auto		
+[00:08:02]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modworldgenmain.lua	
+[00:08:02]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:08:02]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modmain.lua	
+[00:08:02]: Mod: workshop-2078243581 (Display Attack Range)	Loading modworldgenmain.lua	
+[00:08:02]: Mod: workshop-2078243581 (Display Attack Range)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:08:02]: Mod: workshop-2078243581 (Display Attack Range)	Loading modmain.lua	
+[00:08:02]: Mod: workshop-1079538195 (Moving Box)	Loading modworldgenmain.lua	
+[00:08:02]: Mod: workshop-1079538195 (Moving Box)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:08:02]: Mod: workshop-1079538195 (Moving Box)	Loading modmain.lua	
+[00:08:02]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	moving_box	
+[00:08:02]: Mod: workshop-362175979 (Wormhole Marks)	Loading modworldgenmain.lua	
+[00:08:02]: Mod: workshop-362175979 (Wormhole Marks)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:08:02]: Mod: workshop-362175979 (Wormhole Marks)	Loading modmain.lua	
+[00:08:02]: Mod: workshop-378160973 (Global Positions)	Loading modworldgenmain.lua	
+[00:08:02]: Mod: workshop-378160973 (Global Positions)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:08:02]: Mod: workshop-378160973 (Global Positions)	Loading modmain.lua	
+[00:08:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1079538195	
+[00:08:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2078243581	
+[00:08:02]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:08:02]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2477889104	
+[00:08:02]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:08:02]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:08:02]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-666155465	
+[00:08:03]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:08:05]: LOADING LUA SUCCESS
+[00:08:05]: Registering Server mod namespace "showmeshint"
+[00:08:05]: Registering Server mod namespace "workshop-378160973"
+[00:08:05]: Registering Server mod namespace "showme"
+[00:08:05]: Registering Client mod namespace "workshop-1185229307"
+[00:08:05]: PlayerDeaths loaded morgue	6366	
+[00:08:05]: PlayerHistory loaded player_history (v2) len:217	
+[00:08:05]: ServerPreferences loaded server_preferences	2	
+[00:08:05]: ConsoleScreenSettings could not load consolescreen	
+[00:08:05]: bloom_enabled	true	
+[00:08:05]: EnableShadeRenderer: 	true	
+[00:08:05]: OnFilesLoaded()	
+[00:08:05]: OnUpdatePurchaseStateComplete	
+[00:08:06]: Loading world: client_temp/server_save	
+[00:08:06]: Save file is at version 5.156	
+[00:08:06]: Klump load on boot started.	
+[00:08:06]: Klump files loaded: 	0	
+[00:08:06]: 	Unload FE	
+[00:08:06]: 	Unload FE done	
+[00:08:14]: Mod: workshop-1185229307 (Epic Healthbar)	Registering prefabs	
+[00:08:14]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering prefab file: prefabs/epichealth_proxy	
+[00:08:14]: Mod: workshop-1185229307 (Epic Healthbar)	    epichealth_proxy	
+[00:08:14]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering default mod prefab	
+[00:08:14]: Mod: workshop-666155465 (Show Me (Origin))	Registering prefabs	
+[00:08:14]: Mod: workshop-666155465 (Show Me (Origin))	  Registering default mod prefab	
+[00:08:14]: Mod: workshop-2477889104 (Beefalo Status Bar)	Registering prefabs	
+[00:08:14]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Registering default mod prefab	
+[00:08:14]: Mod: workshop-2078243581 (Display Attack Range)	Registering prefabs	
+[00:08:14]: Mod: workshop-2078243581 (Display Attack Range)	  Registering prefab file: prefabs/display_attack_range	
+[00:08:14]: Mod: workshop-2078243581 (Display Attack Range)	    display_attack_range	
+[00:08:14]: Mod: workshop-2078243581 (Display Attack Range)	  Registering default mod prefab	
+[00:08:14]: Mod: workshop-1079538195 (Moving Box)	Registering prefabs	
+[00:08:14]: Mod: workshop-1079538195 (Moving Box)	  Registering prefab file: prefabs/moving_box	
+[00:08:14]: Mod: workshop-1079538195 (Moving Box)	    moving_box	
+[00:08:14]: Mod: workshop-1079538195 (Moving Box)	    moving_box_full	
+[00:08:14]: Mod: workshop-1079538195 (Moving Box)	  Registering default mod prefab	
+[00:08:14]: Mod: workshop-362175979 (Wormhole Marks)	Registering prefabs	
+[00:08:14]: Mod: workshop-362175979 (Wormhole Marks)	  Registering default mod prefab	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	Registering prefabs	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalposition_classified	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	    globalposition_classified	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/smoketrail	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	    smoketrail	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalmapicon_noproxy	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	    globalmapicon_noproxy	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/worldmapexplorer	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	    worldmapexplorer	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/pings	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	    ping_generic	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	    ping_omw	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	    ping_danger	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	    ping_explore	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	    ping_gohere	
+[00:08:14]: Mod: workshop-378160973 (Global Positions)	  Registering default mod prefab	
+[00:08:14]: 	LOAD BE	
+[00:09:29]: 	LOAD BE: done	
+[00:09:29]: OVERRIDE: setting	regrowth	to	veryfast	
+[00:09:29]: OVERRIDE: setting	moon_tree_regrowth	to	veryfast	
+[00:09:29]: OVERRIDE: setting	deciduoustree_regrowth	to	veryfast	
+[00:09:29]: OVERRIDE: setting	healthpenalty	to	none	
+[00:09:29]: OVERRIDE: setting	extrastartingitems	to	0	
+[00:09:29]: OVERRIDE: setting	flowers_regrowth	to	veryfast	
+[00:09:29]: OVERRIDE: setting	spiders_setting	to	always	
+[00:09:29]: OVERRIDE: setting	temperaturedamage	to	nonlethal	
+[00:09:29]: OVERRIDE: setting	spiderqueen	to	always	
+[00:09:29]: OVERRIDE: setting	wanderingtrader_enabled	to	always	
+[00:09:29]: OVERRIDE: setting	saltstack_regrowth	to	veryfast	
+[00:09:29]: OVERRIDE: setting	carrots_regrowth	to	veryfast	
+[00:09:29]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:09:29]: OVERRIDE: setting	cactus_regrowth	to	veryfast	
+[00:09:29]: OVERRIDE: setting	evergreen_regrowth	to	veryfast	
+[00:09:29]: OVERRIDE: setting	grassgekkos	to	always	
+[00:09:29]: OVERRIDE: setting	palmconetree_regrowth	to	veryfast	
+[00:09:29]: OVERRIDE: setting	reeds_regrowth	to	veryfast	
+[00:09:29]: OVERRIDE: setting	pigs_setting	to	always	
+[00:09:29]: OVERRIDE: setting	otters_setting	to	never	
+[00:09:29]: OVERRIDE: setting	bunnymen_setting	to	rare	
+[00:09:29]: OVERRIDE: setting	butterfly	to	always	
+[00:09:29]: OVERRIDE: setting	beefaloheat	to	rare	
+[00:09:29]: OVERRIDE: setting	twiggytrees_regrowth	to	veryfast	
+[00:09:29]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_1.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_2.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_3.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_4.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_5.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_6.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_7.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_8.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_9.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_10.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_11.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_12.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_13.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_14.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_15.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_16.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_17.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_18.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_19.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_20.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_21.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_22.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/campfire.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_generic.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_gohere.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_explore.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_danger.xml )
+[00:09:29]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_omw.xml )
+[00:09:29]: Loading 19 new character(s)	
+[00:09:38]: Total 19 character(s) loaded	
+[00:09:38]: World generated on build 682257 with save version: 5.156, using seed: 	
+[00:09:38]: OVERRIDE: setting	ghostenabled	to	none	
+[00:09:38]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:09:38]: OVERRIDE: setting	portalresurection	to	always	
+[00:09:38]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:09:38]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[00:09:38]: Reconstructing topology	
+[00:09:38]: 	...Sorting points	
+[00:09:38]: 	...Sorting edges	
+[00:09:38]: 	...Connecting nodes	
+[00:09:38]: 	...Validating connections	
+[00:09:38]: 	...Housekeeping	
+[00:09:38]: 	...Done!	
+[00:09:38]: Check for write access: TRUE
+[00:09:38]: Check for read access: TRUE
+[00:09:38]: Available disk space for save files: 5789 MB
+[00:09:38]: ModIndex: Load sequence finished successfully.	
+[00:09:38]: Reset() returning
+[00:09:38]: Server Paused	
+[00:09:59]: Server Unpaused	
+[00:09:59]: Connection lost to 13.101.189.247|1 <5298269250705515728>
+[00:09:59]: [Connect] PendingConnection::Reset(true)
+[00:09:59]: PushNetworkDisconnectEvent With Reason: "ID_CONNECTION_LOST", reset: true
+[00:09:59]: [Steam] Game Connection terminated (224771575|1)
+[00:09:59]: [Shard] Stopping shard mode
+[00:09:59]: [Workshop] CancelDownloads for all pending downloads
+[00:10:03]: DoRestart:	false	
+[00:10:04]: [Workshop] CancelDownloads for all pending downloads
+[00:10:05]: Collecting garbage...
+[00:10:05]: lua_gc took 0.11 seconds
+[00:10:05]: ~ShardLuaProxy()
+[00:10:05]: ~cEventLeaderboardProxy()
+[00:10:05]: ~ItemServerLuaProxy()
+[00:10:05]: ~InventoryLuaProxy()
+[00:10:05]: ~NetworkLuaProxy()
+[00:10:05]: ~SimLuaProxy()
+[00:10:05]: [Workshop] CancelDownloads for all pending downloads
+[00:10:05]: lua_close took 0.12 seconds
+[00:10:05]: ReleaseAll
+[00:10:05]: ReleaseAll Finished
+[00:10:05]: cGame::StartPlaying
+[00:10:05]: AppVersion::GetArchitecture() x64
+[00:10:05]: LOADING LUA
+[00:10:05]: DoLuaFile scripts/main.lua
+[00:10:05]: DoLuaFile loading buffer scripts/main.lua
+[00:10:06]:   taskgrouplist:	default	Together	
+[00:10:06]:   taskgrouplist:	classic	Classic	
+[00:10:06]:   taskgrouplist:	cave_default	Underground	
+[00:10:06]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:10:06]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:10:06]: Running main.lua
+	
+[00:10:06]: unloading prefabs for mod workshop-1185229307 (Epic Healthbar)	
+[00:10:06]: unloading prefabs for mod workshop-666155465 (Show Me (Origin))	
+[00:10:06]: unloading prefabs for mod workshop-2477889104 (Beefalo Status Bar)	
+[00:10:06]: unloading prefabs for mod workshop-2078243581 (Display Attack Range)	
+[00:10:06]: unloading prefabs for mod workshop-1079538195 (Moving Box)	
+[00:10:06]: unloading prefabs for mod workshop-362175979 (Wormhole Marks)	
+[00:10:06]: unloading prefabs for mod workshop-378160973 (Global Positions)	
+[00:10:06]: loaded modindex	
+[00:10:07]: ModIndex: Beginning normal load sequence.
+	
+[00:10:10]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:10:10]: LOADING LUA SUCCESS
+[00:10:11]: PlayerDeaths loaded morgue	6366	
+[00:10:11]: PlayerHistory loaded player_history (v2) len:217	
+[00:10:11]: ServerPreferences loaded server_preferences	2	
+[00:10:11]: ConsoleScreenSettings could not load consolescreen	
+[00:10:11]: bloom_enabled	true	
+[00:10:11]: EnableShadeRenderer: 	true	
+[00:10:11]: loaded shardsaveindex	
+[00:10:11]: OnFilesLoaded()	
+[00:10:11]: OnUpdatePurchaseStateComplete	
+[00:10:11]: Klump load on boot started.	
+[00:10:11]: Klump files loaded: 	0	
+[00:10:11]: 	Unload characters	
+[00:10:11]: 	Unload BE	
+[00:10:11]: 	Unload BE done	
+[00:10:11]: Could not unload undefined prefab (ocean_splash_med1)
+[00:10:11]: Could not unload undefined prefab (ocean_splash_med2)
+[00:10:11]: Could not unload undefined prefab (ocean_splash_med1)
+[00:10:11]: Could not unload undefined prefab (ocean_splash_med2)
+[00:10:11]: Could not unload undefined prefab (ocean_splash_med1)
+[00:10:11]: Could not unload undefined prefab (ocean_splash_med2)
+[00:10:11]: Could not unload undefined prefab (ocean_splash_med1)
+[00:10:11]: Could not unload undefined prefab (ocean_splash_med2)
+[00:10:11]: Could not unload undefined prefab (shadowmeteor)
+[00:10:11]: Could not unload undefined prefab (moon_altar_link_contained)
+[00:10:11]: Could not unload undefined prefab (gestalt_alterguardian_projectile)
+[00:10:11]: Could not unload undefined prefab (mining_moonglass_fx)
+[00:10:11]: Could not unload undefined prefab (moon_device_break_stage1)
+[00:10:11]: Could not unload undefined prefab (moon_device_break_stage2)
+[00:10:11]: Could not unload undefined prefab (moon_device_break_stage3)
+[00:10:11]: Could not unload undefined prefab (moon_altar_break)
+[00:10:11]: Could not unload undefined prefab (moon_altar_crown_break)
+[00:10:11]: Could not unload undefined prefab (burntground)
+[00:10:11]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[00:10:11]: Could not unload undefined prefab (construction_container)
+[00:10:11]: Could not unload undefined prefab (moon_altar_link_contained)
+[00:10:11]: Could not unload undefined prefab (moon_device_break_stage1)
+[00:10:11]: Could not unload undefined prefab (moon_device_break_stage2)
+[00:10:11]: Could not unload undefined prefab (moon_device_break_stage3)
+[00:10:11]: Could not unload undefined prefab (moon_altar_break)
+[00:10:11]: Could not unload undefined prefab (moon_altar_crown_break)
+[00:10:11]: Could not unload undefined prefab (burntground)
+[00:10:11]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[00:10:11]: Could not unload undefined prefab (construction_container)
+[00:10:11]: Could not unload undefined prefab (ash)
+[00:10:11]: Could not unload undefined prefab (campfirefire)
+[00:10:11]: Could not unload undefined prefab (ash)
+[00:10:11]: Could not unload undefined prefab (campfirefire)
+[00:10:11]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[00:10:11]: Could not unload undefined prefab (ocean_splash_med1)
+[00:10:11]: Could not unload undefined prefab (ocean_splash_med2)
+[00:10:11]: Could not unload undefined prefab (splash_ocean)
+[00:10:11]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[00:10:11]: Could not unload undefined prefab (ocean_splash_med1)
+[00:10:11]: Could not unload undefined prefab (ocean_splash_med2)
+[00:10:11]: Could not unload undefined prefab (splash_ocean)
+[00:10:15]: 	Load FE	
+[00:10:19]: 	Load FE: done	
+[00:10:19]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/blocklist.txt (Failure)
+[00:10:19]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/adminlist.txt (Failure)
+[00:10:19]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/408523563/client_save/whitelist.txt (Failure)
+[00:10:19]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257	
+[00:10:19]: Check for write access: TRUE
+[00:10:19]: Check for read access: TRUE
+[00:10:19]: Available disk space for save files: 5787 MB
+[00:10:19]: ModIndex: Load sequence finished successfully.	
+[00:10:19]: Reset() returning
+[00:10:19]: Do AutoLogin	
+[00:10:20]: [MOTD] Done Loading.	
+[00:10:32]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[00:10:32]: [0] Account Failed (6): ""
+[00:10:32]: [Warning] Empty error code received, dumping response:
+[00:10:32]: 
+[00:10:32]: [Connect] PendingConnection::Reset(true)
+[00:10:32]: failed_communication	
+[00:10:32]: [Connect] PendingConnection::Reset(true)
+[00:10:41]: [P2P] Connection failed for '90273065096624159' because of error code 4(The connection timed out because the target user didn't respond.).
+[00:11:22]: [200] Account Communication Success (6)
+[00:11:22]: Received (KU_X5RJzTx1) from TokenPurpose
+[00:11:22]: [Steam] Auth Session Ticket requested...
+[00:11:23]: [Steam] Got Auth Session Ticket
+[00:11:34]: CURL ERROR: (lobby-v2-cdn.klei.com) [6]Could not resolve host: lobby-v2-cdn.klei.com
+[00:11:34]: CURL ERROR: (items.kleientertainment.com) [6]Could not resolve host: items.kleientertainment.com
+[00:11:34]: ERROR reading region capabilities. 
+[00:11:34]: There is no active event to get the status of.
+[00:11:34]: [DLCS] 0, 2132800:0, 1338540:0, 1485060:0, 2236180:0, 282470:0, 840750:0, 1558300:0, 1205500:0, 1084430:0, 1289760:0, 1899050:0, 1051700:0, 3155070:0, 1205501:0, 981701:0, 840770:0, 1167510:0, 1447360:0, 981700:0, 840760:0, 382560:0, 1694780:0, 1874370:0, 798750:0, 1522880:0, 1230830:0, 1710241:0, 457140:0, 1172860:0, 1272440:0, 1710240:0, 2241030:0, 2711510:0, 3373370:0, 393010:0, 987340:0, 2058281:0, 962960:0, 1167330:0, 2170670:0, 2058280:0, 798740:0, 2170671:0, 1612410:0, 1836630:0, 2769680:0, 3373360:0, 974740:0, 1698560:0, 2377640:0, 2007370:0, 712640:0, 981702:0
+[00:11:35]: could not load pending_keyvalues_prod
+[00:11:36]: loaded inventory_cache_prod
+[00:11:36]: using inventory state token from cached file
+[00:11:37]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod
+[00:11:37]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod_sig
+[00:11:38]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:11:38]: [Workshop] ModQuery got 0 results
+[00:11:38]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:11:38]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 1079538195
+[00:11:38]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 2078243581
+[00:11:38]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 362175979
+[00:11:38]: [Workshop] ItemQuery deleting 3 pending mods marked to delete
+[00:11:38]: [Workshop] Deleting directory: ../mods/workshop-1079538195
+[00:11:38]: [Workshop] Deleting directory: ../mods/workshop-2078243581
+[00:11:38]: [Workshop] Deleting directory: ../mods/workshop-362175979
+[00:11:38]: [Workshop] ItemQuery finished downloading everything
+[00:11:44]: [Connect] OnDirectJoinRequested( '', '-', '90273065274533919' )
+[00:11:44]: [Connect] PendingConnection::Reset(true)
+[00:11:44]: [Connect] PendingConnection::Reset(true)
+[00:11:44]: [Workshop] CancelDownloads for all pending downloads
+[00:11:44]: [Connect] InternalInitClient <3136211443121521634>
+[00:11:44]: [Shard] Starting shard mode as player
+[00:11:44]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:11:44]: [Connect] Sending ping(s)...
+[00:11:45]: [P2P] Create session: 13.101.189.248|1 '90273065274533919'
+[00:11:45]: [Connect] Punchthrough address is 13.101.189.248|1.
+[00:11:45]: [Connect] Punchthrough Ping 13.101.189.248|1
+[00:11:45]: [P2P] Sent to 13.101.189.248|1 '90273065274533919'
+[00:11:45]: [Connect] Punchthrough Ping 13.101.189.248|1
+[00:11:45]: [Connect] Punchthrough Ping 13.101.189.248|1
+[00:11:45]: [Connect] Punchthrough Ping 13.101.189.248|1
+[00:11:45]: [Connect] Punchthrough Ping 13.101.189.248|1
+[00:11:46]: [Connect] Punchthrough Ping 13.101.189.248|1
+[00:11:46]: [Connect] Punchthrough Ping 13.101.189.248|1
+[00:11:46]: [Connect] Punchthrough Ping 13.101.189.248|1
+[00:11:46]: [Connect] Punchthrough Ping 13.101.189.248|1
+[00:11:51]: [P2P] Received from 13.101.189.248|1 '90273065274533919'
+[00:11:51]: [Connect] Ping response from 13.101.189.248|1
+[00:11:51]: [Connect] Joining server from ping response...
+[00:11:51]: [Connect] Got join server response from lua
+[00:11:51]: [200] Account Communication Success (13)
+[00:11:51]: [Connect] PendingConnectionDoConnect to 13.101.189.248|1
+[00:11:51]: [Connect] DirectConnect to 13.101.189.248|1
+[00:11:51]: Connection accepted to 13.101.189.248|1 <7656192777434562670>
+[00:11:51]: Network external address discovered: 225.181.76.208|1
+[00:11:51]: SendClientHandShakePacket to <7656192777434562670>
+[00:11:52]: DeserializeHandShakeServerListing
+[00:11:52]: Network tick rate: U=10(3), D=15
+[00:11:52]: Platform: 1
+[00:11:52]: Version: 682257
+[00:11:52]: [Steam] Game Connection initiated
+[00:11:53]: SendClientInventoryHandShakePacket to <7656192777434562670>
+[00:11:53]: Begin Session: 420D44B7BFE7B9A3
+[00:11:53]: Done Downloading Client Object Data
+[00:11:53]: DownloadMods and temp disable	
+[00:11:53]: Failed to find mod workshop-362175979 v:1.4.5	
+[00:11:53]: Failed to find mod workshop-1079538195 v:1.1.1	
+[00:11:53]: Failed to find mod workshop-2078243581 v:1.5	
+[00:11:53]: DownloadTempMods(3)
+[00:11:54]: [Workshop] ModQuery got 3 results
+[00:11:54]: [Workshop] ModQuery queued to download IDs: 362175979 1079538195 2078243581
+[00:11:54]: Temp mod listing complete.
+[00:11:54]: [Workshop] OnDownloadPublishedUGCFile [1] 362175979
+[00:11:54]: [Workshop] ODPUF noticed this is a legacy item
+[00:11:54]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\362175979\609478105747897135_legacy.bin
+[00:11:54]: [Workshop] UMFD is now trying to unpack the mod
+[00:11:54]: DelDirectory [../mods/workshop-362175979] 2: FAILED
+[00:11:54]: cWorkshopMod::UnzipMod ../mods/workshop-362175979
+[00:11:56]: [Workshop] OnDownloadPublishedUGCFile [1] 1079538195
+[00:11:56]: [Workshop] ODPUF noticed this is a legacy item
+[00:11:56]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\1079538195\832455290852058235_legacy.bin
+[00:11:56]: [Workshop] UMFD is now trying to unpack the mod
+[00:11:56]: DelDirectory [../mods/workshop-1079538195] 2: FAILED
+[00:11:56]: cWorkshopMod::UnzipMod ../mods/workshop-1079538195
+[00:11:57]: [Workshop] OnDownloadPublishedUGCFile [1] 2078243581
+[00:11:57]: [Workshop] ODPUF noticed this is a legacy item
+[00:11:57]: [Workshop] ODPUF is trying to unpack the mod into folder: G:\SteamLibrary\steamapps\workshop\content\322330\2078243581\1007061823171787096_legacy.bin
+[00:11:57]: [Workshop] UMFD is now trying to unpack the mod
+[00:11:57]: DelDirectory [../mods/workshop-2078243581] 2: FAILED
+[00:11:57]: cWorkshopMod::UnzipMod ../mods/workshop-2078243581
+[00:11:58]: [Workshop] ODPUF temp mods completed
+[00:11:58]: ModWorkshop::CompleteCallback (success, Temp mods were updated.) set
+[00:11:58]: SimLuaProxy::OnDownloadTempModsComplete(ok., Temp mods were updated.)
+[00:11:58]: We now have the required mods, enable them for server	
+[00:11:58]: Temp Enabling workshop-378160973	
+[00:11:58]: Temp Enabling workshop-666155465	
+[00:11:58]: Temp Enabling workshop-2477889104	
+[00:11:58]: Temp Enabling workshop-1185229307	
+[00:11:58]: Temp Enabling workshop-362175979	
+[00:11:58]: Temp Enabling workshop-1079538195	
+[00:11:58]: Temp Enabling workshop-2078243581	
+[00:11:58]: ModIndex:SetTempModConfigData	
+[00:11:58]: Setting temp mod config for mod 	workshop-1185229307	
+[00:11:58]: Setting temp mod config for mod 	workshop-666155465	
+[00:11:58]: Setting temp mod config for mod 	workshop-362175979	
+[00:11:58]: Setting temp mod config for mod 	workshop-378160973	
+[00:11:58]: Setting temp mod config for mod 	workshop-1079538195	
+[00:11:58]: Setting temp mod config for mod 	workshop-2477889104	
+[00:11:58]: Setting temp mod config for mod 	workshop-2078243581	
+[00:11:58]: Mods are setup for server, save the mod index and proceed.	
+[00:11:58]: Downloading [2] From: server_temp
+[00:11:58]: 2 (45%) 1/1 server_temp/server_save 114000b / 252351b
+[00:11:58]: 2 (90%) 1/1 server_temp/server_save 228000b / 252351b
+[00:11:59]: 2 (100%) 1/1 server_temp/server_save 252351b / 252351b
+[00:11:59]: Download complete[2] Files: 1 Size: 252351
+[00:11:59]: Collecting garbage...
+[00:11:59]: lua_gc took 0.17 seconds
+[00:11:59]: ~ShardLuaProxy()
+[00:11:59]: ~cEventLeaderboardProxy()
+[00:11:59]: ~ItemServerLuaProxy()
+[00:11:59]: ~InventoryLuaProxy()
+[00:11:59]: ~NetworkLuaProxy()
+[00:11:59]: ~SimLuaProxy()
+[00:11:59]: Cancelling LuaQueryCallback handle [20]
+[00:11:59]: [Workshop] CancelDownloads for all pending downloads
+[00:11:59]: lua_close took 0.16 seconds
+[00:11:59]: ReleaseAll
+[00:11:59]: ReleaseAll Finished
+[00:11:59]: cGame::StartPlaying
+[00:11:59]: AppVersion::GetArchitecture() x64
+[00:11:59]: LOADING LUA
+[00:11:59]: DoLuaFile scripts/main.lua
+[00:11:59]: DoLuaFile loading buffer scripts/main.lua
+[00:12:00]:   taskgrouplist:	default	Together	
+[00:12:00]:   taskgrouplist:	classic	Classic	
+[00:12:00]:   taskgrouplist:	cave_default	Underground	
+[00:12:00]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:12:00]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:12:01]: Running main.lua
+	
+[00:12:01]: loaded modindex	
+[00:12:01]: ModIndex: Beginning normal load sequence.
+	
+[00:12:01]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1079538195	
+[00:12:01]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2078243581	
+[00:12:01]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:12:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2477889104	
+[00:12:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:12:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:12:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-666155465	
+[00:12:01]: Could not load mod_config_data/modconfiguration_workshop-1079538195_CLIENT	
+[00:12:01]: Loading mod: workshop-1079538195 (Moving Box) Version:1.1.1	
+[00:12:01]: Could not load mod_config_data/modconfiguration_workshop-2078243581_CLIENT	
+[00:12:01]: Loading mod: workshop-2078243581 (Display Attack Range) Version:1.5	
+[00:12:01]: Could not load mod_config_data/modconfiguration_workshop-362175979_CLIENT	
+[00:12:01]: Loading mod: workshop-362175979 (Wormhole Marks) Version:1.4.5	
+[00:12:01]: Could not load mod_config_data/modconfiguration_workshop-2477889104_CLIENT	
+[00:12:01]: Loading mod: workshop-2477889104 (Beefalo Status Bar) Version:1.4.0	
+[00:12:01]: Could not load mod_config_data/modconfiguration_workshop-1185229307_CLIENT	
+[00:12:01]: Loading mod: workshop-1185229307 (Epic Healthbar) Version:98	
+[00:12:01]: Could not load mod_config_data/modconfiguration_workshop-378160973_CLIENT	
+[00:12:01]: Loading mod: workshop-378160973 (Global Positions) Version:1.7.5	
+[00:12:01]: Could not load mod_config_data/modconfiguration_workshop-666155465_CLIENT	
+[00:12:01]: Loading mod: workshop-666155465 (Show Me (Origin)) Version:0.58	
+[00:12:01]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modworldgenmain.lua	
+[00:12:01]: Mod: workshop-1185229307 (Epic Healthbar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:12:01]: Mod: workshop-1185229307 (Epic Healthbar)	Loading modmain.lua	
+[00:12:01]: Mod: workshop-666155465 (Show Me (Origin))	Loading modworldgenmain.lua	
+[00:12:01]: Mod: workshop-666155465 (Show Me (Origin))	  Mod had no modworldgenmain.lua. Skipping.	
+[00:12:01]: Mod: workshop-666155465 (Show Me (Origin))	Loading modmain.lua	
+[00:12:01]: ShowMe version:	0.58	
+[00:12:01]: show_food_units	-1	-1	-1	
+[00:12:01]: show_uses	-1	-1	-1	
+[00:12:01]: Detected language for ShowMe: 	auto		
+[00:12:01]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modworldgenmain.lua	
+[00:12:01]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:12:01]: Mod: workshop-2477889104 (Beefalo Status Bar)	Loading modmain.lua	
+[00:12:01]: Mod: workshop-2078243581 (Display Attack Range)	Loading modworldgenmain.lua	
+[00:12:01]: Mod: workshop-2078243581 (Display Attack Range)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:12:01]: Mod: workshop-2078243581 (Display Attack Range)	Loading modmain.lua	
+[00:12:01]: Mod: workshop-1079538195 (Moving Box)	Loading modworldgenmain.lua	
+[00:12:01]: Mod: workshop-1079538195 (Moving Box)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:12:01]: Mod: workshop-1079538195 (Moving Box)	Loading modmain.lua	
+[00:12:01]: Warning: function AddRecipe in modmain is deprecated, please use AddRecipe2. Recipe name:	moving_box	
+[00:12:01]: Mod: workshop-362175979 (Wormhole Marks)	Loading modworldgenmain.lua	
+[00:12:01]: Mod: workshop-362175979 (Wormhole Marks)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:12:01]: Mod: workshop-362175979 (Wormhole Marks)	Loading modmain.lua	
+[00:12:01]: Mod: workshop-378160973 (Global Positions)	Loading modworldgenmain.lua	
+[00:12:01]: Mod: workshop-378160973 (Global Positions)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:12:01]: Mod: workshop-378160973 (Global Positions)	Loading modmain.lua	
+[00:12:01]: ModIndex:GetModsToLoad inserting moddir, 	workshop-1079538195	
+[00:12:01]: ModIndex:GetModsToLoad inserting moddir, 	workshop-2078243581	
+[00:12:01]: ModIndex:GetModsToLoad inserting moddir, 	workshop-362175979	
+[00:12:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-2477889104	
+[00:12:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-1185229307	
+[00:12:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-378160973	
+[00:12:01]: ModIndex:GetModsToLoad inserting forcedmoddir, 	workshop-666155465	
+[00:12:03]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:12:04]: LOADING LUA SUCCESS
+[00:12:04]: Registering Server mod namespace "showmeshint"
+[00:12:04]: Registering Server mod namespace "workshop-378160973"
+[00:12:04]: Registering Server mod namespace "showme"
+[00:12:04]: Registering Client mod namespace "workshop-1185229307"
+[00:12:04]: PlayerDeaths loaded morgue	6366	
+[00:12:04]: PlayerHistory loaded player_history (v2) len:217	
+[00:12:04]: ServerPreferences loaded server_preferences	2	
+[00:12:04]: ConsoleScreenSettings could not load consolescreen	
+[00:12:04]: bloom_enabled	true	
+[00:12:04]: EnableShadeRenderer: 	true	
+[00:12:04]: OnFilesLoaded()	
+[00:12:04]: OnUpdatePurchaseStateComplete	
+[00:12:04]: Loading world: client_temp/server_save	
+[00:12:04]: Save file is at version 5.156	
+[00:12:04]: Klump load on boot started.	
+[00:12:04]: Klump files loaded: 	0	
+[00:12:04]: 	Unload FE	
+[00:12:04]: 	Unload FE done	
+[00:12:08]: Mod: workshop-1185229307 (Epic Healthbar)	Registering prefabs	
+[00:12:08]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering prefab file: prefabs/epichealth_proxy	
+[00:12:08]: Mod: workshop-1185229307 (Epic Healthbar)	    epichealth_proxy	
+[00:12:08]: Mod: workshop-1185229307 (Epic Healthbar)	  Registering default mod prefab	
+[00:12:08]: Mod: workshop-666155465 (Show Me (Origin))	Registering prefabs	
+[00:12:08]: Mod: workshop-666155465 (Show Me (Origin))	  Registering default mod prefab	
+[00:12:08]: Mod: workshop-2477889104 (Beefalo Status Bar)	Registering prefabs	
+[00:12:08]: Mod: workshop-2477889104 (Beefalo Status Bar)	  Registering default mod prefab	
+[00:12:08]: Mod: workshop-2078243581 (Display Attack Range)	Registering prefabs	
+[00:12:08]: Mod: workshop-2078243581 (Display Attack Range)	  Registering prefab file: prefabs/display_attack_range	
+[00:12:08]: Mod: workshop-2078243581 (Display Attack Range)	    display_attack_range	
+[00:12:08]: Mod: workshop-2078243581 (Display Attack Range)	  Registering default mod prefab	
+[00:12:08]: Mod: workshop-1079538195 (Moving Box)	Registering prefabs	
+[00:12:08]: Mod: workshop-1079538195 (Moving Box)	  Registering prefab file: prefabs/moving_box	
+[00:12:08]: Mod: workshop-1079538195 (Moving Box)	    moving_box	
+[00:12:08]: Mod: workshop-1079538195 (Moving Box)	    moving_box_full	
+[00:12:08]: Mod: workshop-1079538195 (Moving Box)	  Registering default mod prefab	
+[00:12:08]: Mod: workshop-362175979 (Wormhole Marks)	Registering prefabs	
+[00:12:08]: Mod: workshop-362175979 (Wormhole Marks)	  Registering default mod prefab	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	Registering prefabs	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalposition_classified	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	    globalposition_classified	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/smoketrail	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	    smoketrail	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/globalmapicon_noproxy	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	    globalmapicon_noproxy	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/worldmapexplorer	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	    worldmapexplorer	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	  Registering prefab file: prefabs/pings	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	    ping_generic	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	    ping_omw	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	    ping_danger	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	    ping_explore	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	    ping_gohere	
+[00:12:08]: Mod: workshop-378160973 (Global Positions)	  Registering default mod prefab	
+[00:12:09]: 	LOAD BE	
+[00:14:02]: 	LOAD BE: done	
+[00:14:02]: OVERRIDE: setting	regrowth	to	veryfast	
+[00:14:02]: OVERRIDE: setting	moon_tree_regrowth	to	veryfast	
+[00:14:02]: OVERRIDE: setting	deciduoustree_regrowth	to	veryfast	
+[00:14:02]: OVERRIDE: setting	healthpenalty	to	none	
+[00:14:02]: OVERRIDE: setting	extrastartingitems	to	0	
+[00:14:02]: OVERRIDE: setting	flowers_regrowth	to	veryfast	
+[00:14:02]: OVERRIDE: setting	spiders_setting	to	always	
+[00:14:02]: OVERRIDE: setting	temperaturedamage	to	nonlethal	
+[00:14:02]: OVERRIDE: setting	spiderqueen	to	always	
+[00:14:02]: OVERRIDE: setting	wanderingtrader_enabled	to	always	
+[00:14:02]: OVERRIDE: setting	saltstack_regrowth	to	veryfast	
+[00:14:02]: OVERRIDE: setting	carrots_regrowth	to	veryfast	
+[00:14:02]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:14:02]: OVERRIDE: setting	cactus_regrowth	to	veryfast	
+[00:14:02]: OVERRIDE: setting	evergreen_regrowth	to	veryfast	
+[00:14:02]: OVERRIDE: setting	grassgekkos	to	always	
+[00:14:02]: OVERRIDE: setting	palmconetree_regrowth	to	veryfast	
+[00:14:02]: OVERRIDE: setting	reeds_regrowth	to	veryfast	
+[00:14:02]: OVERRIDE: setting	pigs_setting	to	always	
+[00:14:02]: OVERRIDE: setting	otters_setting	to	never	
+[00:14:02]: OVERRIDE: setting	bunnymen_setting	to	rare	
+[00:14:02]: OVERRIDE: setting	butterfly	to	always	
+[00:14:02]: OVERRIDE: setting	beefaloheat	to	rare	
+[00:14:02]: OVERRIDE: setting	twiggytrees_regrowth	to	veryfast	
+[00:14:02]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_1.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_2.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_3.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_4.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_5.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_6.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_7.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_8.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_9.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_10.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_11.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_12.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_13.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_14.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_15.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_16.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_17.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_18.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_19.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_20.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_21.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-362175979/images/mark_22.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/campfire.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_generic.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_gohere.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_explore.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_danger.xml )
+[00:14:02]: MiniMapComponent::AddAtlas( ../mods/workshop-378160973/minimap/ping_omw.xml )
+[00:14:02]: Loading 19 new character(s)	
+[00:14:16]: Total 19 character(s) loaded	
+[00:14:17]: World generated on build 682257 with save version: 5.156, using seed: 	
+[00:14:17]: OVERRIDE: setting	ghostenabled	to	none	
+[00:14:17]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:14:17]: OVERRIDE: setting	portalresurection	to	always	
+[00:14:17]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:14:17]: OVERRIDE: setting	ghostsanitydrain	to	always	
+[00:14:17]: Reconstructing topology	
+[00:14:17]: 	...Sorting points	
+[00:14:17]: 	...Sorting edges	
+[00:14:17]: 	...Connecting nodes	
+[00:14:17]: 	...Validating connections	
+[00:14:17]: 	...Housekeeping	
+[00:14:17]: 	...Done!	
+[00:14:17]: Check for write access: TRUE
+[00:14:17]: Check for read access: TRUE
+[00:14:17]: Available disk space for save files: 5786 MB
+[00:14:17]: ModIndex: Load sequence finished successfully.	
+[00:14:17]: Reset() returning
+[00:14:22]: CURL ERROR: (dst.metrics.klei.com) [28]Resolving timed out after 5046 milliseconds
+[00:14:55]: Attempting to send resume request
+[00:14:57]: ReceiveResumeNotification
+[00:14:57]: Deleting user: session/420D44B7BFE7B9A3/A7K4AR9VBNM1/0000000001
+[00:15:10]: Movement prediction enabled	
+[00:15:11]: Deserializing tile data (425 x 425)
+[00:15:11]: Serializing user: session/420D44B7BFE7B9A3/A7K4AR9VBNM1/0000000001
+[00:15:11]: Server Paused	
+[00:15:21]: Server Unpaused	
+[00:15:25]: Locomotor: Waiting for server...
+[00:15:30]: Connection lost to 13.101.189.248|1 <7656192777434562670>
+[00:15:30]: [Connect] PendingConnection::Reset(true)
+[00:15:30]: PushNetworkDisconnectEvent With Reason: "ID_CONNECTION_LOST", reset: true
+[00:15:30]: Serializing user: session/420D44B7BFE7B9A3/A7K4AR9VBNM1/0000000001
+[00:15:30]: [Steam] Game Connection terminated (224771576|1)
+[00:15:30]: [Shard] Stopping shard mode
+[00:15:30]: [Workshop] CancelDownloads for all pending downloads
+[00:15:31]: DoRestart:	false	
+[00:15:32]: [Workshop] CancelDownloads for all pending downloads
+[00:15:33]: Collecting garbage...
+[00:15:33]: lua_gc took 0.12 seconds
+[00:15:33]: ~ShardLuaProxy()
+[00:15:33]: ~cEventLeaderboardProxy()
+[00:15:33]: ~ItemServerLuaProxy()
+[00:15:33]: ~InventoryLuaProxy()
+[00:15:33]: ~NetworkLuaProxy()
+[00:15:33]: ~SimLuaProxy()
+[00:15:33]: [Workshop] CancelDownloads for all pending downloads
+[00:15:33]: lua_close took 0.33 seconds
+[00:15:33]: ReleaseAll
+[00:15:33]: ReleaseAll Finished
+[00:15:33]: cGame::StartPlaying
+[00:15:33]: AppVersion::GetArchitecture() x64
+[00:15:33]: LOADING LUA
+[00:15:33]: DoLuaFile scripts/main.lua
+[00:15:33]: DoLuaFile loading buffer scripts/main.lua
+[00:15:35]:   taskgrouplist:	default	Together	
+[00:15:35]:   taskgrouplist:	classic	Classic	
+[00:15:35]:   taskgrouplist:	cave_default	Underground	
+[00:15:35]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:15:35]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:15:36]: Running main.lua
+	
+[00:15:36]: unloading prefabs for mod workshop-1185229307 (Epic Healthbar)	
+[00:15:36]: unloading prefabs for mod workshop-666155465 (Show Me (Origin))	
+[00:15:36]: unloading prefabs for mod workshop-2477889104 (Beefalo Status Bar)	
+[00:15:36]: unloading prefabs for mod workshop-2078243581 (Display Attack Range)	
+[00:15:36]: unloading prefabs for mod workshop-1079538195 (Moving Box)	
+[00:15:36]: unloading prefabs for mod workshop-362175979 (Wormhole Marks)	
+[00:15:36]: unloading prefabs for mod workshop-378160973 (Global Positions)	
+[00:15:36]: loaded modindex	
+[00:15:36]: ModIndex: Beginning normal load sequence.
+	
+[00:15:41]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:15:41]: LOADING LUA SUCCESS
+[00:15:41]: PlayerDeaths loaded morgue	6366	
+[00:15:41]: PlayerHistory loaded player_history (v2) len:217	
+[00:15:41]: ServerPreferences loaded server_preferences	2	
+[00:15:41]: ConsoleScreenSettings could not load consolescreen	
+[00:15:41]: bloom_enabled	true	
+[00:15:41]: EnableShadeRenderer: 	true	
+[00:15:41]: loaded shardsaveindex	
+[00:15:41]: OnFilesLoaded()	
+[00:15:41]: OnUpdatePurchaseStateComplete	
+[00:15:41]: Klump load on boot started.	
+[00:15:41]: Klump files loaded: 	0	
+[00:15:41]: 	Unload characters	
+[00:15:41]: 	Unload BE	
+[00:15:41]: 	Unload BE done	
+[00:15:42]: Could not unload undefined prefab (ocean_splash_med1)
+[00:15:42]: Could not unload undefined prefab (ocean_splash_med2)
+[00:15:42]: Could not unload undefined prefab (ocean_splash_med1)
+[00:15:42]: Could not unload undefined prefab (ocean_splash_med2)
+[00:15:42]: Could not unload undefined prefab (ocean_splash_med1)
+[00:15:42]: Could not unload undefined prefab (ocean_splash_med2)
+[00:15:42]: Could not unload undefined prefab (ocean_splash_med1)
+[00:15:42]: Could not unload undefined prefab (ocean_splash_med2)
+[00:15:42]: Could not unload undefined prefab (shadowmeteor)
+[00:15:42]: Could not unload undefined prefab (moon_altar_link_contained)
+[00:15:42]: Could not unload undefined prefab (gestalt_alterguardian_projectile)
+[00:15:42]: Could not unload undefined prefab (mining_moonglass_fx)
+[00:15:42]: Could not unload undefined prefab (moon_device_break_stage1)
+[00:15:42]: Could not unload undefined prefab (moon_device_break_stage2)
+[00:15:42]: Could not unload undefined prefab (moon_device_break_stage3)
+[00:15:42]: Could not unload undefined prefab (moon_altar_break)
+[00:15:42]: Could not unload undefined prefab (moon_altar_crown_break)
+[00:15:42]: Could not unload undefined prefab (burntground)
+[00:15:42]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[00:15:42]: Could not unload undefined prefab (construction_container)
+[00:15:42]: Could not unload undefined prefab (moon_altar_link_contained)
+[00:15:42]: Could not unload undefined prefab (moon_device_break_stage1)
+[00:15:42]: Could not unload undefined prefab (moon_device_break_stage2)
+[00:15:42]: Could not unload undefined prefab (moon_device_break_stage3)
+[00:15:42]: Could not unload undefined prefab (moon_altar_break)
+[00:15:42]: Could not unload undefined prefab (moon_altar_crown_break)
+[00:15:42]: Could not unload undefined prefab (burntground)
+[00:15:42]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[00:15:42]: Could not unload undefined prefab (construction_container)
+[00:15:42]: Could not unload undefined prefab (ash)
+[00:15:42]: Could not unload undefined prefab (campfirefire)
+[00:15:42]: Could not unload undefined prefab (ash)
+[00:15:42]: Could not unload undefined prefab (campfirefire)
+[00:15:42]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[00:15:42]: Could not unload undefined prefab (ocean_splash_med1)
+[00:15:42]: Could not unload undefined prefab (ocean_splash_med2)
+[00:15:42]: Could not unload undefined prefab (splash_ocean)
+[00:15:42]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[00:15:42]: Could not unload undefined prefab (ocean_splash_med1)
+[00:15:42]: Could not unload undefined prefab (ocean_splash_med2)
+[00:15:42]: Could not unload undefined prefab (splash_ocean)
+[00:15:46]: 	Load FE	
+[00:15:53]: 	Load FE: done	
+[00:15:53]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/blocklist.txt (Failure)
+[00:15:53]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/adminlist.txt (Failure)
+[00:15:53]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/408523563/client_save/whitelist.txt (Failure)
+[00:15:53]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=682257	
+[00:15:53]: Check for write access: TRUE
+[00:15:53]: Check for read access: TRUE
+[00:15:53]: Available disk space for save files: 5783 MB
+[00:15:53]: ModIndex: Load sequence finished successfully.	
+[00:15:53]: Reset() returning
+[00:15:53]: [P2P] Connection failed for '90273065274533919' because of error code 4(The connection timed out because the target user didn't respond.).
+[00:15:53]: Do AutoLogin	
+[00:15:55]: [MOTD] Done Loading.	
+[00:15:57]: [200] Account Communication Success (6)
+[00:15:57]: Received (KU_X5RJzTx1) from TokenPurpose
+[00:15:57]: [Steam] Auth Session Ticket requested...
+[00:15:57]: [Steam] Got Auth Session Ticket
+[00:15:59]: [Workshop] CancelDownloads for all pending downloads
+[00:15:59]: Collecting garbage...
+[00:15:59]: lua_gc took 0.09 seconds
+[00:15:59]: ~ShardLuaProxy()
+[00:15:59]: ~cEventLeaderboardProxy()
+[00:15:59]: ~ItemServerLuaProxy()
+[00:15:59]: ~InventoryLuaProxy()
+[00:15:59]: ~NetworkLuaProxy()
+[00:15:59]: ~SimLuaProxy()
+[00:15:59]: Cancelling LuaQueryCallback handle [23]
+[00:15:59]: [Workshop] CancelDownloads for all pending downloads
+[00:15:59]: lua_close took 0.10 seconds
+[00:16:00]: [Workshop] CancelDownloads for all pending downloads
+[00:16:00]: [Steam] Auth ticket cancelled
+[00:16:01]:  Manager - ORPHANED UNKNOWN RESOURCES:
+[00:16:01]: anim/hound_ice_ocean.zip - 4
+[00:16:01]: anim/worm_boss_segment.zip - 13
+[00:16:01]: anim/structure_collapse_fx.zip - 7
+[00:16:01]: anim/hound_hedge_ocean.zip - 4
+[00:16:01]: anim/oceanfishing_bobber_sporty_build.zip - 10
+[00:16:01]: anim/costume_king_body.zip - 4
+[00:16:01]: anim/splash_ocean.zip - 4
+[00:16:01]: anim/gems.zip - 19
+[00:16:01]: anim/charlie_lectern.zip - 4
+[00:16:01]: anim/worm_boss.zip - 13
+[00:16:01]: anim/playbill.zip - 4
+[00:16:01]: anim/blueprint_sketch.zip - 4
+[00:16:01]: anim/oceanfishingbobber_goose_build.zip - 10
+[00:16:01]: anim/charlie_seat.zip - 4
+[00:16:01]: anim/costume_mirror_body.zip - 4
+[00:16:01]: anim/statue_ruins_small.zip - 13
+[00:16:01]: anim/oceanfishing_bobber_ball_build.zip - 10
+[00:16:01]: anim/costume_fool_body.zip - 4
+[00:16:01]: anim/statue_ruins.zip - 13
+[00:16:01]: anim/statue_ruins_small_gem.zip - 13
+[00:16:01]: anim/oceanfishingbobber_robin_build.zip - 10
+[00:16:01]: anim/splash_water_drop.zip - 19
+[00:16:01]: anim/oceanfishingbobber_robin_winter_build.zip - 10
+[00:16:01]: anim/hound_basic.zip - 4
+[00:16:01]: anim/costume_doll_body.zip - 4
+[00:16:01]: anim/nightmarefuel.zip - 4
+[00:16:01]: anim/yotb_post_ribbons.zip - 4
+[00:16:01]: anim/hound_hedge_action_water.zip - 4
+[00:16:01]: anim/oceanfishing_bobber_ball.zip - 73
+[00:16:01]: anim/oceanfishingbobber_crow_build.zip - 10
+[00:16:01]: anim/yotb_spotlight.zip - 4
+[00:16:01]: anim/hound_mutated.zip - 4
+[00:16:01]: anim/oceanfishingbobber_canary_build.zip - 10
+[00:16:01]: anim/costume_tree_body.zip - 4
+[00:16:01]: anim/yotb_post_rug.zip - 4
+[00:16:01]: anim/die.zip - 4
+[00:16:01]: anim/hedgehound_bush.zip - 4
+[00:16:01]: anim/hat_mask_doll.zip - 4
+[00:16:01]: anim/worm_boss_segment_2_build.zip - 13
+[00:16:01]: anim/hound_hedge_action.zip - 4
+[00:16:01]: anim/charlie_heckler2.zip - 4
+[00:16:01]: anim/winter_ornaments2024.zip - 4
+[00:16:01]: anim/costume_blacksmith_body.zip - 4
+[00:16:01]: anim/statue_ruins_gem.zip - 13
+[00:16:01]: anim/thulecite.zip - 4
+[00:16:01]: anim/statue_ruins_fx.zip - 4
+[00:16:01]: anim/hound_ocean.zip - 4
+[00:16:01]: anim/oceanfishingbobber_malbatross_build.zip - 10
+[00:16:01]: anim/hound_red_ocean.zip - 4
+[00:16:01]: anim/oceanfishing_hook.zip - 4
+[00:16:01]: anim/costume_queen_body.zip - 4
+[00:16:01]: anim/hound_basic_water.zip - 4
+[00:16:01]: anim/sewing_mannequin.zip - 4
+[00:16:01]: anim/marble.zip - 4
+[00:16:01]: anim/charlie_stage.zip - 7
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]: Orphaned unnamed resource. This resource must have used Add( resource ) to insert itself into the manager.
+[00:16:01]:  Manager - ORPHANED UNKNOWN RESOURCES:
+[00:16:01]: anim/statue_ruins_small_gem.zip:statue_ruins_small_gem--atlas-0.tex - 2
+[00:16:01]: anim/worm_boss_segment_2_build.zip:worm_boss_segment_2_build--atlas-0.tex - 2
+[00:16:01]: anim/thulecite.zip:thulecite--atlas-0.tex - 2
+[00:16:01]: anim/winter_ornaments2024.zip:winter_ornaments2024--atlas-0.tex - 2
+[00:16:01]: anim/hedgehound_bush.zip:hedgehound_bush--atlas-0.tex - 2
+[00:16:01]: anim/charlie_lectern.zip:charlie_lectern--atlas-0.tex - 2
+[00:16:01]: anim/gems.zip:gems--atlas-0.tex - 2
+[00:16:01]: anim/yotb_post_rug.zip:yotb_post_rug--atlas-1.tex - 2
+[00:16:01]: anim/charlie_heckler2.zip:charlie_heckler2--atlas-0.tex - 2
+[00:16:01]: anim/worm_boss_segment.zip:worm_boss_segment--atlas-0.tex - 2
+[00:16:01]: anim/hound_ice_ocean.zip:hound_ice_ocean--atlas-0.tex - 2
+[00:16:01]: anim/costume_queen_body.zip:costume_queen_body--atlas-1.tex - 2
+[00:16:01]: anim/hound_hedge_ocean.zip:hound_hedge_ocean--atlas-0.tex - 2
+[00:16:01]: anim/statue_ruins.zip:statue_ruins--atlas-0.tex - 2
+[00:16:01]: anim/structure_collapse_fx.zip:structure_collapse_fx--atlas-0.tex - 2
+[00:16:01]: anim/hat_mask_doll.zip:hat_mask_doll--atlas-0.tex - 2
+[00:16:01]: anim/costume_fool_body.zip:costume_fool_body--atlas-0.tex - 2
+[00:16:01]: anim/charlie_stage.zip:charlie_stage--atlas-0.tex - 2
+[00:16:01]: anim/worm_boss.zip:worm_boss--atlas-0.tex - 2
+[00:16:01]: anim/costume_mirror_body.zip:costume_mirror_body--atlas-0.tex - 2
+[00:16:01]: anim/yotb_post_ribbons.zip:yotb_post_ribbons--atlas-0.tex - 2
+[00:16:01]: anim/hound_basic_water.zip:hound_basic_water--atlas-0.tex - 2
+[00:16:01]: anim/nightmarefuel.zip:nightmarefuel--atlas-0.tex - 2
+[00:16:01]: anim/statue_ruins_fx.zip:statue_ruins_fx--atlas-0.tex - 2
+[00:16:01]: anim/oceanfishingbobber_robin_winter_build.zip:oceanfishingbobber_robin_winter_build--atlas-0.tex - 2
+[00:16:01]: anim/hound_ocean.zip:hound_ocean--atlas-0.tex - 2
+[00:16:01]: anim/oceanfishingbobber_malbatross_build.zip:oceanfishingbobber_malbatross_build--atlas-0.tex - 2
+[00:16:01]: anim/costume_king_body.zip:costume_king_body--atlas-0.tex - 2
+[00:16:01]: anim/costume_tree_body.zip:costume_tree_body--atlas-0.tex - 2
+[00:16:01]: anim/charlie_stage.zip:charlie_stage--atlas-1.tex - 2
+[00:16:01]: anim/oceanfishingbobber_robin_build.zip:oceanfishingbobber_robin_build--atlas-0.tex - 2
+[00:16:01]: anim/oceanfishing_hook.zip:oceanfishing_hook--atlas-0.tex - 2
+[00:16:01]: anim/yotb_spotlight.zip:yotb_spotlight--atlas-0.tex - 2
+[00:16:01]: anim/statue_ruins_gem.zip:statue_ruins_gem--atlas-0.tex - 2
+[00:16:01]: anim/splash_water_drop.zip:splash_water_drop--atlas-0.tex - 2
+[00:16:01]: anim/splash_ocean.zip:splash_ocean--atlas-0.tex - 2
+[00:16:01]: anim/marble.zip:marble--atlas-0.tex - 2
+[00:16:01]: anim/sewing_mannequin.zip:sewing_mannequin--atlas-0.tex - 2
+[00:16:01]: anim/hound_mutated.zip:hound_mutated--atlas-0.tex - 2
+[00:16:01]: anim/hound_red_ocean.zip:hound_red_ocean--atlas-0.tex - 2
+[00:16:01]: anim/oceanfishingbobber_goose_build.zip:oceanfishingbobber_goose_build--atlas-0.tex - 2
+[00:16:01]: anim/oceanfishing_bobber_sporty_build.zip:oceanfishing_bobber_sporty_build--atlas-0.tex - 2
+[00:16:01]: anim/oceanfishing_bobber_ball_build.zip:oceanfishing_bobber_ball_build--atlas-0.tex - 2
+[00:16:01]: anim/charlie_seat.zip:charlie_seat--atlas-0.tex - 2
+[00:16:01]: anim/oceanfishingbobber_crow_build.zip:oceanfishingbobber_crow_build--atlas-0.tex - 2
+[00:16:01]: anim/costume_doll_body.zip:costume_doll_body--atlas-0.tex - 2
+[00:16:01]: anim/costume_tree_body.zip:costume_tree_body--atlas-1.tex - 2
+[00:16:01]: anim/costume_blacksmith_body.zip:costume_blacksmith_body--atlas-0.tex - 2
+[00:16:01]: anim/playbill.zip:playbill--atlas-0.tex - 2
+[00:16:01]: anim/blueprint_sketch.zip:blueprint_sketch--atlas-0.tex - 2
+[00:16:01]: anim/oceanfishingbobber_canary_build.zip:oceanfishingbobber_canary_build--atlas-0.tex - 2
+[00:16:01]: anim/yotb_post_rug.zip:yotb_post_rug--atlas-0.tex - 2
+[00:16:01]: anim/die.zip:die--atlas-0.tex - 2
+[00:16:01]: anim/statue_ruins_small.zip:statue_ruins_small--atlas-0.tex - 2
+[00:16:01]: anim/costume_queen_body.zip:costume_queen_body--atlas-0.tex - 2
+[00:16:01]: CurlRequestManager::ClientThread::Main() complete
+[00:16:01]: HttpClient2 discarded 1 callbacks.
+[00:16:01]: Shutting down

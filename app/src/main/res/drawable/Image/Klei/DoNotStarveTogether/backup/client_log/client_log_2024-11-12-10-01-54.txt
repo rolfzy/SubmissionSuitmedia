@@ -1,0 +1,285 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 79%
+	Available Physical Memory: 1642m/8081m
+	Available Page File: 5480m/14847m
+	Available Virtual Memory: 134213455m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 32m
+	Working Set Size: 32m
+	Quota Peak Page Pool Usage: 254k
+	Quota Page Pool Usage: 252k
+	Quota Peak Non Paged Pool Usage:18k
+	Quota Non Paged Pool Usage: 17k
+	Page File Usage: 6m
+	Peak Page File Usage: 6m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 639083
+[00:00:00]: Current time: Tue Nov 12 09:51:56 2024
+
+[00:00:00]: Don't Starve Together: 639083 WIN32_STEAM
+[00:00:00]: Build Date: 2939
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: +connect_netid 76561199114341264 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:02]: Steam AppBuildID: 16244386
+[00:00:02]: ....Done
+[00:00:02]: PersistUserStorage is now APP:Klei//DoNotStarveTogether/408523563/ 
+[00:00:02]: Fixing DPI
+[00:00:02]: ...Done
+[00:00:02]: THREAD - started 'GAClient' (15920)
+[00:00:02]: CurlRequestManager::ClientThread::Main()
+[00:00:02]: ProfileIndex:5.05
+[00:00:02]: Mounting file system databundles/klump.zip successful.
+[00:00:02]: Mounting file system databundles/shaders.zip successful.
+[00:00:02]: Mounting file system databundles/fonts.zip successful.
+[00:00:02]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:02]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:02]: Mounting file system databundles/images.zip successful.
+[00:00:02]: Mounting file system databundles/scripts.zip successful.
+[00:00:02]: THREAD - started 'IC' (2256)
+[00:00:02]: Texture Streaming: ENABLED
+[00:00:02]: Texture Streaming: DISABLED
+[00:00:02]: Threaded Renderer: ENABLED
+[00:00:02]: THREAD - started 'SimUpdateThread' (12204)
+[00:00:02]: THREAD - started 'RenderThread' (4636)
+[00:00:02]: [Connect] PendingConnection::Reset(true)
+[00:00:02]: Platform: 1
+[00:00:02]: Network tick rate: U=15(2), D=0
+[00:00:02]: [Connect] OnDirectJoinRequested( '', '-', '76561199114341264' )
+[00:00:02]: [Connect] PendingConnection::Reset(true)
+[00:00:02]: [Connect] PendingConnection::Reset(true)
+[00:00:02]: Authorized application D:\SteamLibrary\steamapps\common\Don't Starve Together\bin64\dontstarve_steam_x64.exe is enabled in the firewall.
+[00:00:02]: WindowsFirewall - Application already authorized
+[00:00:02]: THREAD - started 'StreamInput' (3480)
+[00:00:02]: loaded ping_cache
+[00:00:02]: Offline user ID: OU_76561198368789291
+[00:00:02]: Cached userid loaded:
+[00:00:02]: SteamID: 76561198368789291
+[00:00:02]: THREAD - started 'AsynTextureLoadthread' (10312)
+[00:00:02]: THREAD - started 'AsynTextureLoadthread' (1280)
+[00:00:02]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 10 Home Single Language
+    version                   10.0.19045
+    platformSpecific          SP 0.0
+    architecture              64-bit
+  CPU                       
+    clockSpeed                2201
+    name                      Intel(R) Core(TM) i7-3632QM CPU @ 2.20GHz
+    manufacturer              GenuineIntel
+    numCores                  4
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 8192
+  GPU                       
+    megsOfRam                 2048
+    videoModeDescription      
+    name                      NVIDIA GeForce GT 730M
+    driverVersion             24.21.13.9836
+    driverDate                20180624000000.000000-000
+    refreshRate               0
+
+[00:00:02]: cGame::InitializeOnMainThread
+[00:00:02]: WindowManager::Initialize
+[00:00:02]: CreateWindow: Requesting 1217,684 - 5/6/5 - -1/-1/-1 - 0
+[00:00:03]: CreateEGLContext: 12 configs found
+[00:00:03]:      0: 8/8/8 -  0/ 0/ 0 - 0
+[00:00:03]:      1: 8/8/8 -  0/16/ 0 - 0
+[00:00:03]:      2: 8/8/8 -  0/24/ 0 - 0
+[00:00:03]:      3: 8/8/8 -  0/24/ 8 - 0
+[00:00:03]:      4: 5/5/5 -  0/ 0/ 0 - 0
+[00:00:03]:      5: 5/5/5 -  0/16/ 0 - 0
+[00:00:03]:      6: 5/5/5 -  0/24/ 0 - 0
+[00:00:03]:      7: 5/5/5 -  0/24/ 8 - 0
+[00:00:03]:      8: 8/8/8 -  8/ 0/ 0 - 0
+[00:00:03]:      9: 8/8/8 -  8/16/ 0 - 0
+[00:00:03]:     10: 8/8/8 -  8/24/ 0 - 0
+[00:00:03]:     11: 8/8/8 -  8/24/ 8 - 0
+[00:00:03]: RestoreWindowPosition
+[00:00:03]:    Saved Client Pos (409 x 233)
+[00:00:03]:    Adjusted Window Pos (401 x 202)
+[00:00:03]: EnsureWindowOnScreen
+[00:00:03]:    All good.
+[00:00:03]: GLInfo
+[00:00:03]: ~~~~~~
+[00:00:03]: GL_VENDOR: Google Inc.
+[00:00:03]: GL_RENDERER: ANGLE (NVIDIA GeForce GT 730M)
+[00:00:03]: GL_VERSION: OpenGL ES 2.0 (ANGLE 1.0.0.2249)
+[00:00:03]: GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 1.00 (ANGLE 1.0.0.2249)
+[00:00:03]: OpenGL extensions (19, 19):
+[00:00:03]: GL_ANGLE_depth_texture
+[00:00:03]: GL_ANGLE_framebuffer_blit
+[00:00:03]: GL_ANGLE_framebuffer_multisample
+[00:00:03]: GL_ANGLE_instanced_arrays
+[00:00:03]: GL_ANGLE_pack_reverse_row_order
+[00:00:03]: GL_ANGLE_texture_compression_dxt3
+[00:00:03]: GL_ANGLE_texture_compression_dxt5
+[00:00:03]: GL_ANGLE_texture_usage
+[00:00:03]: GL_ANGLE_translated_shader_source
+[00:00:03]: GL_EXT_read_format_bgra
+[00:00:03]: GL_EXT_robustness
+[00:00:03]: GL_EXT_texture_compression_dxt1
+[00:00:03]: GL_EXT_texture_format_BGRA8888
+[00:00:03]: GL_EXT_texture_storage
+[00:00:03]: GL_OES_get_program_binary
+[00:00:03]: GL_OES_packed_depth_stencil
+[00:00:03]: GL_OES_rgb8_rgba8
+[00:00:03]: GL_OES_standard_derivatives
+[00:00:03]: GL_OES_texture_npot
+[00:00:03]: GL_MAX_TEXTURE_SIZE = 16384
+[00:00:03]: GL_MAX_TEXTURE_IMAGE_UNITS = 16
+[00:00:03]: GL_MAX_RENDERBUFFER_SIZE = 16384
+[00:00:03]: GL_MAX_VIEWPORT_DIMS = 16384, 16384
+[00:00:03]: GL_MAX_VARYING_VECTORS = 10
+[00:00:03]: GL_MAX_VERTEX_ATTRIBS = 16
+[00:00:03]: GL_MAX_VERTEX_UNIFORM_VECTORS = 254
+[00:00:03]: GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS = 4
+[00:00:03]: GL_MAX_FRAGMENT_UNIFORM_VECTORS = 221
+[00:00:03]: THREAD - started 'WindowsInputManager' (8644)
+[00:00:03]: 4 compressed texture formats
+[00:00:03]: texture format 0x83f0
+[00:00:03]: texture format 0x83f1
+[00:00:03]: texture format 0x83f2
+[00:00:03]: texture format 0x83f3
+[00:00:04]: Renderer initialize: Okay
+[00:00:05]: AnimManager initialize: Okay
+[00:00:05]: Buffers initialize: Okay
+[00:00:05]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:05]: GameSpecific initialize: Okay
+[00:00:05]: cGame::StartPlaying
+[00:00:06]: AppVersion::GetArchitecture() x64
+[00:00:06]: LOADING LUA
+[00:00:06]: DoLuaFile scripts/main.lua
+[00:00:06]: DoLuaFile loading buffer scripts/main.lua
+[00:00:09]:   taskgrouplist:	default	Together	
+[00:00:09]:   taskgrouplist:	classic	Classic	
+[00:00:09]:   taskgrouplist:	cave_default	Underground	
+[00:00:09]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:09]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:09]: Running main.lua
+	
+[00:00:09]: loaded modindex	
+[00:00:16]: ModIndex: Beginning normal load sequence.
+	
+[00:00:16]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:43]: LOADING LUA SUCCESS
+[00:00:43]: PlayerDeaths loaded morgue	6200	
+[00:00:43]: PlayerHistory loaded player_history (v2) len:1320	
+[00:00:43]: ServerPreferences loaded server_preferences	2	
+[00:00:43]: ConsoleScreenSettings could not load consolescreen	
+[00:00:43]: bloom_enabled	true	
+[00:00:43]: EnableShadeRenderer: 	true	
+[00:00:43]: loaded shardsaveindex	
+[00:00:43]: OnFilesLoaded()	
+[00:00:44]: OnUpdatePurchaseStateComplete	
+[00:00:44]: Klump load on boot started.	
+[00:00:44]: Klump files loaded: 	0	
+[00:00:47]: CURL ERROR: (dst.metrics.klei.com) [28]SSL connection timeout
+[00:00:47]: 	Load FE	
+[00:00:52]: 	Load FE: done	
+[00:00:52]: THREAD - started 'FilesExistAsyncThread' (5724)
+[00:00:52]: FilesExistAsyncThread started (25695 files)...
+[00:00:52]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/blocklist.txt (Failure)
+[00:00:52]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/adminlist.txt (Failure)
+[00:00:52]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/408523563/client_save/whitelist.txt (Failure)
+[00:00:52]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=639083	
+[00:00:52]: Check for write access: TRUE
+[00:00:52]: Check for read access: TRUE
+[00:00:52]: Available disk space for save files: 6570 MB
+[00:00:52]: ModIndex: Load sequence finished successfully.	
+[00:00:52]: Reset() returning
+[00:00:52]: ForceAuthenticationDialog
+[00:00:52]: [Steam] Auth Session Ticket requested...
+[00:00:53]: FMOD detected a new audio device and set audio to the current default device.
+[00:00:53]: [Steam] Got Auth Session Ticket
+[00:00:54]: [MOTD] Done Loading.	
+[00:00:59]: [200] Account Communication Success (3)
+[00:00:59]: Logging in as KU_X5RJzTx1
+[00:01:00]: There is no active event to get the status of.
+[00:01:01]: could not load pending_keyvalues_prod
+[00:01:02]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_cookbook_prod
+[00:01:02]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_skilltree_prod
+[00:01:02]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook1_prod
+[00:01:02]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook3_prod
+[00:01:02]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook6_prod
+[00:01:02]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook7_prod
+[00:01:02]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook8_prod
+[00:01:02]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook10_prod
+[00:01:02]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook14_prod
+[00:01:02]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/keyvalue_scrapbook15_prod
+[00:01:02]: loaded inventory_cache_prod
+[00:01:02]: using inventory state token from cached file
+[00:01:05]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod
+[00:01:05]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod_sig
+[00:01:05]: [Workshop] CancelDownloads for all pending downloads
+[00:01:05]: [Connect] InternalInitClient <7136289591832530769>
+[00:01:05]: [Shard] Starting shard mode as player
+[00:01:05]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:01:05]: [Connect] Sending ping(s)...
+[00:01:05]: [P2P] Create session: 102.227.127.50|1 '76561199114341264'
+[00:01:05]: [Connect] Punchthrough address is 102.227.127.50|1.
+[00:01:05]: [Connect] Punchthrough Ping 102.227.127.50|1
+[00:01:05]: [P2P] Sent to 102.227.127.50|1 '76561199114341264'
+[00:01:05]: [Connect] Punchthrough Ping 102.227.127.50|1
+[00:01:05]: [Connect] Punchthrough Ping 102.227.127.50|1
+[00:01:06]: [Connect] Punchthrough Ping 102.227.127.50|1
+[00:01:06]: [Connect] Punchthrough Ping 102.227.127.50|1
+[00:01:06]: [Connect] Punchthrough Ping 102.227.127.50|1
+[00:01:06]: [Connect] Punchthrough Ping 102.227.127.50|1
+[00:01:06]: [Connect] Punchthrough Ping 102.227.127.50|1
+[00:01:07]: [Connect] Punchthrough Ping 102.227.127.50|1
+[00:01:20]: [P2P] Connection failed for '76561199114341264' because of error code 4(The connection timed out because the target user didn't respond.).
+[00:01:25]: [Connect] PendingConnection::Reset(true)
+[00:01:25]: PushNetworkDisconnectEvent With Reason: "ID_CONNECTION_ATTEMPT_FAILED", reset: true
+[00:01:25]: Details: Direct connection timed out
+[00:01:25]: [Shard] Stopping shard mode
+[00:01:25]: [Workshop] CancelDownloads for all pending downloads
+[00:01:34]: [Workshop] CancelDownloads for all pending downloads
+[00:01:34]: Do AutoLogin	
+[00:01:34]: [200] Account Communication Success (6)
+[00:01:34]: Received (KU_X5RJzTx1) from TokenPurpose
+[00:01:34]: [Steam] Auth Session Ticket requested...
+[00:01:35]: [Steam] Got Auth Session Ticket
+[00:01:35]: There is no active event to get the status of.
+[00:01:36]: could not load pending_keyvalues_prod
+[00:01:37]: loaded inventory_cache_prod
+[00:01:37]: using inventory state token from cached file
+[00:01:40]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod
+[00:01:40]: saved APP:Klei//DoNotStarveTogether/408523563/client_save/inventory_cache_prod_sig
+[00:01:40]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:01:40]: [Workshop] ModQuery got 0 results
+[00:01:40]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:01:40]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 1079538195
+[00:01:40]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 1581242057
+[00:01:40]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 2078243581
+[00:01:40]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 362175979
+[00:01:40]: [Workshop] ItemQuery deleting 4 pending mods marked to delete
+[00:01:40]: [Workshop] Deleting directory: ../mods/workshop-1079538195
+[00:01:40]: [Workshop] Deleting directory: ../mods/workshop-1581242057
+[00:01:40]: [Workshop] Deleting directory: ../mods/workshop-2078243581
+[00:01:40]: [Workshop] Deleting directory: ../mods/workshop-362175979
+[00:01:41]: [Workshop] ItemQuery finished downloading everything
+[00:02:00]: ... FilesExistAsyncThread complete
+[00:04:24]: [Workshop] CancelDownloads for all pending downloads
+[00:04:24]: Collecting garbage...
+[00:04:25]: lua_gc took 0.09 seconds
+[00:04:25]: ~ShardLuaProxy()
+[00:04:25]: ~cEventLeaderboardProxy()
+[00:04:25]: ~ItemServerLuaProxy()
+[00:04:25]: ~InventoryLuaProxy()
+[00:04:25]: ~NetworkLuaProxy()
+[00:04:25]: ~SimLuaProxy()
+[00:04:25]: [Workshop] CancelDownloads for all pending downloads
+[00:04:25]: lua_close took 0.11 seconds
+[00:04:25]: [Workshop] CancelDownloads for all pending downloads
+[00:04:25]: [Steam] Auth ticket cancelled
+[00:04:26]: CurlRequestManager::ClientThread::Main() complete
+[00:04:26]: HttpClient2 discarded 0 callbacks.
+[00:04:26]: Shutting down

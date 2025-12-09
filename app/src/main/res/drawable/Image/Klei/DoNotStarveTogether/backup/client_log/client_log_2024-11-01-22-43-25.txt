@@ -1,0 +1,478 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 61%
+	Available Physical Memory: 3098m/8081m
+	Available Page File: 7784m/15761m
+	Available Virtual Memory: 134213455m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 32m
+	Working Set Size: 32m
+	Quota Peak Page Pool Usage: 254k
+	Quota Page Pool Usage: 252k
+	Quota Peak Non Paged Pool Usage:18k
+	Quota Non Paged Pool Usage: 17k
+	Page File Usage: 6m
+	Peak Page File Usage: 6m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 639083
+[00:00:00]: Current time: Fri Nov 01 13:23:04 2024
+
+[00:00:00]: Don't Starve Together: 639083 WIN32_STEAM
+[00:00:00]: Build Date: 2939
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:01]: Steam AppBuildID: 16244386
+[00:00:01]: ....Done
+[00:00:01]: PersistUserStorage is now APP:Klei//DoNotStarveTogether/408523563/ 
+[00:00:01]: Fixing DPI
+[00:00:01]: ...Done
+[00:00:01]: THREAD - started 'GAClient' (10668)
+[00:00:01]: CurlRequestManager::ClientThread::Main()
+[00:00:01]: ProfileIndex:6.20
+[00:00:01]: Mounting file system databundles/klump.zip successful.
+[00:00:01]: Mounting file system databundles/shaders.zip successful.
+[00:00:01]: Mounting file system databundles/fonts.zip successful.
+[00:00:01]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:01]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:01]: Mounting file system databundles/images.zip successful.
+[00:00:01]: Mounting file system databundles/scripts.zip successful.
+[00:00:01]: THREAD - started 'IC' (16060)
+[00:00:01]: Texture Streaming: ENABLED
+[00:00:01]: Texture Streaming: DISABLED
+[00:00:01]: Threaded Renderer: ENABLED
+[00:00:01]: THREAD - started 'SimUpdateThread' (8724)
+[00:00:01]: THREAD - started 'RenderThread' (15808)
+[00:00:02]: [Connect] PendingConnection::Reset(true)
+[00:00:02]: Platform: 1
+[00:00:02]: Network tick rate: U=15(2), D=0
+[00:00:02]: Authorized application D:\SteamLibrary\steamapps\common\Don't Starve Together\bin64\dontstarve_steam_x64.exe is enabled in the firewall.
+[00:00:02]: WindowsFirewall - Application already authorized
+[00:00:02]: THREAD - started 'StreamInput' (8480)
+[00:00:02]: loaded ping_cache
+[00:00:02]: Offline user ID: OU_76561198368789291
+[00:00:02]: Cached userid loaded:
+[00:00:02]: SteamID: 76561198368789291
+[00:00:02]: THREAD - started 'AsynTextureLoadthread' (16228)
+[00:00:02]: THREAD - started 'AsynTextureLoadthread' (14196)
+[00:00:02]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 10 Home Single Language
+    version                   10.0.19045
+    platformSpecific          SP 0.0
+    architecture              64-bit
+  CPU                       
+    clockSpeed                2201
+    name                      Intel(R) Core(TM) i7-3632QM CPU @ 2.20GHz
+    manufacturer              GenuineIntel
+    numCores                  4
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 8192
+  GPU                       
+    megsOfRam                 2048
+    videoModeDescription      
+    name                      NVIDIA GeForce GT 730M
+    driverVersion             24.21.13.9836
+    driverDate                20180624000000.000000-000
+    refreshRate               0
+
+[00:00:02]: cGame::InitializeOnMainThread
+[00:00:02]: WindowManager::Initialize
+[00:00:02]: CreateWindow: Requesting 1217,684 - 5/6/5 - -1/-1/-1 - 0
+[00:00:03]: CreateEGLContext: 12 configs found
+[00:00:03]:      0: 8/8/8 -  0/ 0/ 0 - 0
+[00:00:03]:      1: 8/8/8 -  0/16/ 0 - 0
+[00:00:03]:      2: 8/8/8 -  0/24/ 0 - 0
+[00:00:03]:      3: 8/8/8 -  0/24/ 8 - 0
+[00:00:03]:      4: 5/5/5 -  0/ 0/ 0 - 0
+[00:00:03]:      5: 5/5/5 -  0/16/ 0 - 0
+[00:00:03]:      6: 5/5/5 -  0/24/ 0 - 0
+[00:00:03]:      7: 5/5/5 -  0/24/ 8 - 0
+[00:00:03]:      8: 8/8/8 -  8/ 0/ 0 - 0
+[00:00:03]:      9: 8/8/8 -  8/16/ 0 - 0
+[00:00:03]:     10: 8/8/8 -  8/24/ 0 - 0
+[00:00:03]:     11: 8/8/8 -  8/24/ 8 - 0
+[00:00:03]: RestoreWindowPosition
+[00:00:03]:    Saved Client Pos (409 x 233)
+[00:00:03]:    Adjusted Window Pos (401 x 202)
+[00:00:03]: EnsureWindowOnScreen
+[00:00:03]:    All good.
+[00:00:03]: GLInfo
+[00:00:03]: ~~~~~~
+[00:00:03]: THREAD - started 'WindowsInputManager' (5340)
+[00:00:03]: GL_VENDOR: Google Inc.
+[00:00:03]: GL_RENDERER: ANGLE (NVIDIA GeForce GT 730M)
+[00:00:03]: GL_VERSION: OpenGL ES 2.0 (ANGLE 1.0.0.2249)
+[00:00:03]: GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 1.00 (ANGLE 1.0.0.2249)
+[00:00:03]: OpenGL extensions (19, 19):
+[00:00:03]: GL_ANGLE_depth_texture
+[00:00:03]: GL_ANGLE_framebuffer_blit
+[00:00:03]: GL_ANGLE_framebuffer_multisample
+[00:00:03]: GL_ANGLE_instanced_arrays
+[00:00:03]: GL_ANGLE_pack_reverse_row_order
+[00:00:03]: GL_ANGLE_texture_compression_dxt3
+[00:00:03]: GL_ANGLE_texture_compression_dxt5
+[00:00:03]: GL_ANGLE_texture_usage
+[00:00:03]: GL_ANGLE_translated_shader_source
+[00:00:03]: GL_EXT_read_format_bgra
+[00:00:03]: GL_EXT_robustness
+[00:00:03]: GL_EXT_texture_compression_dxt1
+[00:00:03]: GL_EXT_texture_format_BGRA8888
+[00:00:03]: GL_EXT_texture_storage
+[00:00:03]: GL_OES_get_program_binary
+[00:00:03]: GL_OES_packed_depth_stencil
+[00:00:03]: GL_OES_rgb8_rgba8
+[00:00:03]: GL_OES_standard_derivatives
+[00:00:03]: GL_OES_texture_npot
+[00:00:03]: GL_MAX_TEXTURE_SIZE = 16384
+[00:00:03]: GL_MAX_TEXTURE_IMAGE_UNITS = 16
+[00:00:03]: GL_MAX_RENDERBUFFER_SIZE = 16384
+[00:00:03]: GL_MAX_VIEWPORT_DIMS = 16384, 16384
+[00:00:03]: GL_MAX_VARYING_VECTORS = 10
+[00:00:03]: GL_MAX_VERTEX_ATTRIBS = 16
+[00:00:03]: GL_MAX_VERTEX_UNIFORM_VECTORS = 254
+[00:00:03]: GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS = 4
+[00:00:03]: GL_MAX_FRAGMENT_UNIFORM_VECTORS = 221
+[00:00:03]: 4 compressed texture formats
+[00:00:03]: texture format 0x83f0
+[00:00:03]: texture format 0x83f1
+[00:00:03]: texture format 0x83f2
+[00:00:03]: texture format 0x83f3
+[00:00:04]: Renderer initialize: Okay
+[00:00:05]: AnimManager initialize: Okay
+[00:00:05]: Buffers initialize: Okay
+[00:00:05]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:05]: GameSpecific initialize: Okay
+[00:00:05]: cGame::StartPlaying
+[00:00:05]: AppVersion::GetArchitecture() x64
+[00:00:05]: LOADING LUA
+[00:00:05]: DoLuaFile scripts/main.lua
+[00:00:05]: DoLuaFile loading buffer scripts/main.lua
+[00:00:09]:   taskgrouplist:	default	Together	
+[00:00:09]:   taskgrouplist:	classic	Classic	
+[00:00:09]:   taskgrouplist:	cave_default	Underground	
+[00:00:09]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:00:09]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:00:09]: Running main.lua
+	
+[00:00:10]: loaded modindex	
+[00:00:10]: ModIndex: Beginning normal load sequence.
+	
+[00:00:10]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:30]: LOADING LUA SUCCESS
+[00:00:31]: PlayerDeaths loaded morgue	6355	
+[00:00:31]: PlayerHistory loaded player_history (v2) len:1324	
+[00:00:31]: ServerPreferences loaded server_preferences	2	
+[00:00:31]: ConsoleScreenSettings could not load consolescreen	
+[00:00:31]: bloom_enabled	true	
+[00:00:31]: EnableShadeRenderer: 	true	
+[00:00:31]: loaded shardsaveindex	
+[00:00:31]: OnFilesLoaded()	
+[00:00:31]: OnUpdatePurchaseStateComplete	
+[00:00:31]: Klump load on boot started.	
+[00:00:31]: Klump files loaded: 	0	
+[00:00:37]: 	Load FE	
+[00:00:43]: 	Load FE: done	
+[00:00:43]: THREAD - started 'FilesExistAsyncThread' (13472)
+[00:00:43]: FilesExistAsyncThread started (25695 files)...
+[00:00:43]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/blocklist.txt (Failure)
+[00:00:43]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/408523563/client_save/adminlist.txt (Failure)
+[00:00:43]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/408523563/client_save/whitelist.txt (Failure)
+[00:00:43]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=639083	
+[00:00:44]: Check for write access: TRUE
+[00:00:44]: Check for read access: TRUE
+[00:00:44]: Available disk space for save files: 11940 MB
+[00:00:44]: ModIndex: Load sequence finished successfully.	
+[00:00:44]: Reset() returning
+[00:00:44]: Do AutoLogin	
+[00:00:44]: [Steam] Auth Session Ticket requested...
+[00:00:44]: [Steam] Got Auth Session Ticket
+[00:00:47]: [200] Account Communication Success (3)
+[00:00:47]: Logging in as KU_X5RJzTx1
+[00:00:49]: CURL ERROR: (motd.klei.com) [28]Resolving timed out after 5078 milliseconds
+[00:00:49]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=639083'. Result Code: 0, Status . Retrying (4).	
+[00:00:50]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=639083	
+[00:00:55]: CURL ERROR: (motd.klei.com) [6]Could not resolve host: motd.klei.com
+[00:00:55]: [MOTD] Failed To Get MOTD Info from 'https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=639083'. Result Code: 0, Status . Retrying (3).	
+[00:00:56]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=ID&lang=english&version=639083	
+[00:00:57]: [MOTD] Done Loading.	
+[00:00:59]: CURL ERROR: (items.kleientertainment.com) [6]Could not resolve host: items.kleientertainment.com
+[00:00:59]: Error retrieving validating skins data.
+[00:01:00]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:01:00]: [Workshop] ModQuery got 0 results
+[00:01:00]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:01:00]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 1079538195
+[00:01:00]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 1581242057
+[00:01:00]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 2078243581
+[00:01:00]: [Workshop] ItemQuery pending to delete mod from /mods/ folder due to it being no longer subscribed with ID: 362175979
+[00:01:00]: [Workshop] ItemQuery deleting 4 pending mods marked to delete
+[00:01:00]: [Workshop] Deleting directory: ../mods/workshop-1079538195
+[00:01:00]: [Workshop] Deleting directory: ../mods/workshop-1581242057
+[00:01:00]: [Workshop] Deleting directory: ../mods/workshop-2078243581
+[00:01:00]: [Workshop] Deleting directory: ../mods/workshop-362175979
+[00:01:00]: [Workshop] ItemQuery finished downloading everything
+[00:02:54]: ... FilesExistAsyncThread complete
+[00:09:20]: Getting top mod details...
+[00:09:20]: Frontend-Unloading mod 'all'.	
+[00:09:21]: GOT top mod details...50
+[00:09:21]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:09:21]: [Workshop] ModQuery got 0 results
+[00:09:21]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:09:21]: [Workshop] ItemQuery finished downloading everything
+[00:09:21]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:09:21]: [Workshop] ModQuery got 0 results
+[00:09:21]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:09:21]: [Workshop] ItemQuery finished downloading everything
+[00:09:31]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:09:31]: [Workshop] ModQuery got 0 results
+[00:09:31]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:09:31]: [Workshop] ItemQuery finished downloading everything
+[00:09:31]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:09:31]: [Workshop] ModQuery got 0 results
+[00:09:31]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:09:31]: [Workshop] ItemQuery finished downloading everything
+[00:09:40]: [IPC] Signal 'DST_Master_Starting' created  #0000000000000E2C
+[00:09:40]: [IPC] Clearing pending signals #0000000000000E2C...
+[00:09:40]: [IPC] Registering handler for signal #0000000000000E2C
+[00:09:40]: [IPC] Handle #0000000000000E2C added to the Eventhandles
+[00:09:40]: [IPC] Signal 'DST_Master_WorldGen' created  #0000000000000E90
+[00:09:40]: [IPC] Clearing pending signals #0000000000000E90...
+[00:09:40]: [IPC] Registering handler for signal #0000000000000E90
+[00:09:40]: [IPC] Handle #0000000000000E90 added to the Eventhandles
+[00:09:40]: [IPC] Signal 'DST_Master_Ready' created  #0000000000000CEC
+[00:09:40]: [IPC] Clearing pending signals #0000000000000CEC...
+[00:09:40]: [IPC] Registering handler for signal #0000000000000CEC
+[00:09:40]: [IPC] Handle #0000000000000CEC added to the Eventhandles
+[00:09:40]: [IPC] Signal 'DST_Master_ErrPort' created  #0000000000000EA4
+[00:09:40]: [IPC] Clearing pending signals #0000000000000EA4...
+[00:09:40]: [IPC] Registering handler for signal #0000000000000EA4
+[00:09:40]: [IPC] Handle #0000000000000EA4 added to the Eventhandles
+[00:09:40]: [IPC] Signal 'DST_Master_ErrStartup' created  #0000000000000E18
+[00:09:40]: [IPC] Clearing pending signals #0000000000000E18...
+[00:09:40]: [IPC] Registering handler for signal #0000000000000E18
+[00:09:40]: [IPC] Handle #0000000000000E18 added to the Eventhandles
+[00:09:40]: [IPC] Signal 'DST_Master_Kill' created  #0000000000000EF0
+[00:09:40]: [IPC] Clearing pending signals #0000000000000EF0...
+[00:09:40]: [IPC] Signal 'DST_Master_ShutdownNoSave' created  #0000000000000E9C
+[00:09:40]: [IPC] Clearing pending signals #0000000000000E9C...
+[00:09:40]: [IPC] Signal 'DST_Secondary_Starting' created  #0000000000000D5C
+[00:09:40]: [IPC] Clearing pending signals #0000000000000D5C...
+[00:09:40]: [IPC] Registering handler for signal #0000000000000D5C
+[00:09:40]: [IPC] Handle #0000000000000D5C added to the Eventhandles
+[00:09:40]: [IPC] Signal 'DST_Secondary_WorldGen' created  #0000000000000DEC
+[00:09:40]: [IPC] Clearing pending signals #0000000000000DEC...
+[00:09:40]: [IPC] Registering handler for signal #0000000000000DEC
+[00:09:40]: [IPC] Handle #0000000000000DEC added to the Eventhandles
+[00:09:40]: [IPC] Signal 'DST_Secondary_Ready' created  #0000000000000ECC
+[00:09:40]: [IPC] Clearing pending signals #0000000000000ECC...
+[00:09:40]: [IPC] Registering handler for signal #0000000000000ECC
+[00:09:40]: [IPC] Handle #0000000000000ECC added to the Eventhandles
+[00:09:40]: [IPC] Signal 'DST_Secondary_ErrPort' created  #0000000000000E84
+[00:09:40]: [IPC] Clearing pending signals #0000000000000E84...
+[00:09:40]: [IPC] Registering handler for signal #0000000000000E84
+[00:09:40]: [IPC] Handle #0000000000000E84 added to the Eventhandles
+[00:09:40]: [IPC] Signal 'DST_Secondary_ErrStartup' created  #0000000000000DB8
+[00:09:40]: [IPC] Clearing pending signals #0000000000000DB8...
+[00:09:40]: [IPC] Registering handler for signal #0000000000000DB8
+[00:09:40]: [IPC] Handle #0000000000000DB8 added to the Eventhandles
+[00:09:40]: [IPC] Signal 'DST_Secondary_Kill' created  #0000000000000E28
+[00:09:40]: [IPC] Clearing pending signals #0000000000000E28...
+[00:09:40]: [IPC] Signal 'DST_Secondary_ShutdownNoSave' created  #0000000000000D38
+[00:09:40]: [IPC] Clearing pending signals #0000000000000D38...
+[00:10:11]: [IPC] Received DST_Master Starting signal !
+[00:10:11]: [IPC] Received DST_Secondary Starting signal !
+[00:10:20]: [IPC] Received DST_Secondary WorldGen signal !
+[00:10:20]: [IPC] Received DST_Master WorldGen signal !
+[00:12:43]: [IPC] Received DST_Master Ready signal !
+[00:12:53]: [IPC] Received DST_Secondary Ready signal !
+[00:12:53]: [Connect] Init client connection to 127.0.0.1|10999
+[00:12:53]: [Connect] PendingConnection::Reset(true)
+[00:12:53]: [Workshop] CancelDownloads for all pending downloads
+[00:12:53]: [Connect] InternalInitClient <6623710758039387150>
+[00:12:53]: [Shard] Starting shard mode as player
+[00:12:53]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:12:53]: [Connect] Sending ping(s)...
+[00:12:53]: [Connect] DirectConnect Ping 127.0.0.1|10999
+[00:12:53]: [Connect] Ping response from 127.0.0.1|10999
+[00:12:53]: [Connect] Joining server from ping response...
+[00:12:53]: Friends are currently playing in 0 games(s)!
+[00:12:53]: You belong to 2 clan(s)!
+[00:12:53]: [Connect] Got join server response from lua
+[00:12:53]: [Workshop] ItemQuery got this many results: 0, matching: 0
+[00:12:53]: [Workshop] ModQuery got 0 results
+[00:12:53]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:12:53]: [Workshop] ItemQuery finished downloading everything
+[00:12:54]: [200] Account Communication Success (13)
+[00:12:54]: [Connect] PendingConnectionDoConnect to 127.0.0.1|10999
+[00:12:54]: [Connect] DirectConnect to 127.0.0.1|10999
+[00:12:54]: Connection accepted to 127.0.0.1|10999 <4332317648995040718>
+[00:12:54]: Network external address discovered: 127.0.0.1|52793
+[00:12:54]: SendClientHandShakePacket to <4332317648995040718>
+[00:12:54]: DeserializeHandShakeServerListing
+[00:12:54]: Network tick rate: U=10(3), D=15
+[00:12:54]: Platform: 1
+[00:12:54]: Version: 639083
+[00:12:54]: [Steam] Game Connection initiated
+[00:12:54]: SendClientInventoryHandShakePacket to <4332317648995040718>
+[00:12:55]: Begin Session: 113849961B4AB3E2
+[00:12:55]: Done Downloading Client Object Data
+[00:12:55]: DownloadMods and temp disable	
+[00:12:55]: Downloading [0] From: server_temp
+[00:12:56]: 0 (43%) 1/1 server_temp/server_save 114000b / 264439b
+[00:12:56]: 0 (86%) 1/1 server_temp/server_save 228000b / 264439b
+[00:12:56]: 0 (100%) 1/1 server_temp/server_save 264439b / 264439b
+[00:12:56]: Download complete[0] Files: 1 Size: 264439
+[00:12:56]: Collecting garbage...
+[00:12:56]: lua_gc took 0.13 seconds
+[00:12:56]: ~ShardLuaProxy()
+[00:12:56]: ~cEventLeaderboardProxy()
+[00:12:56]: ~ItemServerLuaProxy()
+[00:12:56]: ~InventoryLuaProxy()
+[00:12:56]: ~NetworkLuaProxy()
+[00:12:56]: ~SimLuaProxy()
+[00:12:56]: Cancelling LuaQueryCallback handle [7]
+[00:12:56]: [Workshop] CancelDownloads for all pending downloads
+[00:12:56]: lua_close took 0.16 seconds
+[00:12:56]: ReleaseAll
+[00:12:56]: ReleaseAll Finished
+[00:12:56]: cGame::StartPlaying
+[00:12:56]: AppVersion::GetArchitecture() x64
+[00:12:56]: LOADING LUA
+[00:12:56]: DoLuaFile scripts/main.lua
+[00:12:56]: DoLuaFile loading buffer scripts/main.lua
+[00:12:58]:   taskgrouplist:	default	Together	
+[00:12:58]:   taskgrouplist:	classic	Classic	
+[00:12:58]:   taskgrouplist:	cave_default	Underground	
+[00:12:58]:   taskgrouplist:	lavaarena_taskset	The Forge	
+[00:12:58]:   taskgrouplist:	quagmire_taskset	The Gorge	
+[00:12:58]: Running main.lua
+	
+[00:12:58]: loaded modindex	
+[00:12:58]: ModIndex: Beginning normal load sequence.
+	
+[00:12:59]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:12:59]: LOADING LUA SUCCESS
+[00:13:00]: PlayerDeaths loaded morgue	6355	
+[00:13:00]: PlayerHistory loaded player_history (v2) len:1324	
+[00:13:00]: ServerPreferences loaded server_preferences	2	
+[00:13:00]: ConsoleScreenSettings could not load consolescreen	
+[00:13:00]: bloom_enabled	true	
+[00:13:00]: EnableShadeRenderer: 	true	
+[00:13:00]: OnFilesLoaded()	
+[00:13:00]: OnUpdatePurchaseStateComplete	
+[00:13:00]: Loading world: client_temp/server_save	
+[00:13:00]: Save file is at version 5.151	
+[00:13:00]: Klump load on boot started.	
+[00:13:00]: Klump files loaded: 	0	
+[00:13:00]: 	Unload FE	
+[00:13:00]: 	Unload FE done	
+[00:13:05]: 	LOAD BE	
+[00:13:47]: 	LOAD BE: done	
+[00:13:47]: OVERRIDE: setting	healthpenalty	to	always	
+[00:13:47]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:13:47]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:13:47]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:13:48]: Loading 19 new character(s)	
+[00:13:51]: Total 19 character(s) loaded	
+[00:13:51]: World generated on build 639083 with save version: 5.151, using seed: 	
+[00:13:51]: OVERRIDE: setting	ghostenabled	to	none	
+[00:13:51]: OVERRIDE: setting	resettime	to	none	
+[00:13:51]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:13:51]: OVERRIDE: setting	portalresurection	to	none	
+[00:13:51]: OVERRIDE: setting	spawnmode	to	scatter	
+[00:13:51]: OVERRIDE: setting	ghostsanitydrain	to	none	
+[00:13:51]: Reconstructing topology	
+[00:13:51]: 	...Sorting points	
+[00:13:51]: 	...Sorting edges	
+[00:13:51]: 	...Connecting nodes	
+[00:13:51]: 	...Validating connections	
+[00:13:51]: 	...Housekeeping	
+[00:13:51]: 	...Done!	
+[00:13:52]: Check for write access: TRUE
+[00:13:52]: Check for read access: TRUE
+[00:13:52]: Available disk space for save files: 11998 MB
+[00:13:52]: ModIndex: Load sequence finished successfully.	
+[00:13:52]: Reset() returning
+[00:14:41]: Attempting to send resume request
+[00:14:41]: ReceiveResumeNotification
+[00:14:41]: Deleting user: session/113849961B4AB3E2/A7K4AR9VBNM1/0000000001
+[00:16:12]: Movement prediction enabled	
+[00:16:14]: Deserializing tile data (425 x 425)
+[00:16:14]: Serializing user: session/113849961B4AB3E2/A7K4AR9VBNM1/0000000001
+[00:24:32]: Serializing user: session/113849961B4AB3E2/A7K4AR9VBNM1/0000000001
+[00:28:26]: CURL ERROR: (items.kleientertainment.com) [6]Could not resolve host: items.kleientertainment.com
+[00:28:26]: [FAILED to send item tick heart beat Failure:0] 
+[00:30:03]: [200] Account Communication Success (6)
+[00:30:03]: Received (KU_X5RJzTx1) from TokenPurpose
+[00:30:08]: CURL ERROR: (dst.metrics.klei.com) [28]Resolving timed out after 5046 milliseconds
+[00:32:45]: Serializing user: session/113849961B4AB3E2/A7K4AR9VBNM1/0000000001
+[00:32:57]: CURL ERROR: (items.kleientertainment.com) [6]Could not resolve host: items.kleientertainment.com
+[00:32:57]: [Http] Curl failed[0] with HTTP_0, retrying (1 times). Response: __
+[00:34:26]: CURL ERROR: (items.kleientertainment.com) [6]Could not resolve host: items.kleientertainment.com
+[00:34:26]: [FAILED to send item tick heart beat Failure:0] 
+[00:40:58]: Serializing user: session/113849961B4AB3E2/A7K4AR9VBNM1/0000000001
+[00:41:47]: Server Paused	
+[00:50:25]: Server Unpaused	
+[00:52:26]: CURL ERROR: (items.kleientertainment.com) [6]Could not resolve host: items.kleientertainment.com
+[00:52:26]: [FAILED to send item tick heart beat Failure:0] 
+[00:57:52]: Serializing user: session/113849961B4AB3E2/A7K4AR9VBNM1/0000000001
+[01:00:11]: Locomotor: Waiting for server...
+[01:00:11]: Locomotor: Reset
+[01:00:13]: CURL ERROR: (login.kleientertainment.com) [6]Could not resolve host: login.kleientertainment.com
+[01:00:13]: [0] Account Failed (6): ""
+[01:00:13]: [Warning] Empty error code received, dumping response:
+[01:00:13]: 
+[01:01:10]: SAVING Morgue	39	
+[01:01:15]: Serializing user: session/113849961B4AB3E2/A7K4AR9VBNM1/0000000001
+[01:01:15]: Attempting to send resume request
+[01:01:15]: ReceiveResumeNotification
+[01:01:15]: Deleting user: session/113849961B4AB3E2/A7K4AR9VBNM1/0000000001
+[01:01:23]: Movement prediction enabled	
+[01:01:23]: Deserializing tile data (425 x 425)
+[01:01:23]: Serializing user: session/113849961B4AB3E2/A7K4AR9VBNM1/0000000001
+[01:01:28]: Server Autopaused	
+[01:01:29]: Server Unpaused	
+[01:02:47]: Server Autopaused	
+[01:02:49]: Server Unpaused	
+[01:04:01]: Server Autopaused	
+[01:04:03]: Server Unpaused	
+[01:04:53]: Locomotor: Waiting for server...
+[01:04:53]: Locomotor: Buffering...
+[01:04:53]: Locomotor: Reset
+[01:04:58]: [IPC] Sending signal... #0000000000000EF0
+[01:05:06]: [IPC] Unregistering handler for signal #0000000000000E2C
+[01:05:06]: [IPC] Unregistering handler for signal #0000000000000E90
+[01:05:06]: [IPC] Unregistering handler for signal #0000000000000CEC
+[01:05:06]: [IPC] Unregistering handler for signal #0000000000000EA4
+[01:05:06]: [IPC] Unregistering handler for signal #0000000000000E18
+[01:05:06]: [IPC] Sending signal... #0000000000000E28
+[01:05:10]: [IPC] Unregistering handler for signal #0000000000000D5C
+[01:05:10]: [IPC] Unregistering handler for signal #0000000000000DEC
+[01:05:10]: [IPC] Unregistering handler for signal #0000000000000ECC
+[01:05:10]: [IPC] Unregistering handler for signal #0000000000000E84
+[01:05:10]: [IPC] Unregistering handler for signal #0000000000000DB8
+[01:05:10]: [Steam] Game Connection terminated (2130706433|10999)
+[01:05:10]: [Shard] Stopping shard mode
+[01:05:10]: [Workshop] CancelDownloads for all pending downloads
+[01:05:10]: Collecting garbage...
+[01:05:11]: lua_gc took 0.14 seconds
+[01:05:11]: ~ShardLuaProxy()
+[01:05:11]: ~cEventLeaderboardProxy()
+[01:05:11]: ~ItemServerLuaProxy()
+[01:05:11]: ~InventoryLuaProxy()
+[01:05:11]: ~NetworkLuaProxy()
+[01:05:11]: ~SimLuaProxy()
+[01:05:11]: [Workshop] CancelDownloads for all pending downloads
+[01:05:11]: lua_close took 0.48 seconds
+[01:05:12]: [Workshop] CancelDownloads for all pending downloads
+[01:05:12]: [Steam] Auth ticket cancelled
+[01:05:15]: CurlRequestManager::ClientThread::Main() complete
+[01:05:15]: HttpClient2 discarded 0 callbacks.
+[01:05:15]: Shutting down

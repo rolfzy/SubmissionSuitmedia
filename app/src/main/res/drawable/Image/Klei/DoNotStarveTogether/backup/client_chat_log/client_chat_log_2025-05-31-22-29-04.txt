@@ -1,0 +1,12 @@
+[00:08:12]: [Death Announcement] NeverMore was killed by Blue Hound. She became a spooky ghost!
+[00:08:50]: [Death Announcement] Malvaza was killed by Blue Hound. He became a spooky ghost!
+[00:09:07]: [Leave Announcement] Malvaza
+[00:15:37]: [Death Announcement] NeverMore was killed by Frog. She became a spooky ghost!
+[00:15:46]: [Resurrect Announcement] NeverMore was resurrected by Florid Postern.
+[00:18:02]: [Skin Announcement] Malvaza feet_waxwell_nature
+[00:43:10]: [Death Announcement] NeverMore was killed by Guard Pig. She became a spooky ghost!
+[00:43:32]: [Death Announcement] Malvaza was killed by Beefalo. He became a spooky ghost!
+[00:43:44]: [Resurrect Announcement] Malvaza was resurrected by Touch Stone.
+[00:46:42]: [Resurrect Announcement] NeverMore was resurrected by Florid Postern.
+[00:48:51]: [Leave Announcement] Malvaza
+[00:54:40]: [Leave Announcement] Malvaza

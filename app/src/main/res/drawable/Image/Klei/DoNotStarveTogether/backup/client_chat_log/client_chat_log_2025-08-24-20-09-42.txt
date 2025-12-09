@@ -1,0 +1,15 @@
+[00:03:37]: [Skin Announcement] Malvaza footballhat_western
+[00:49:52]: [Death Announcement] Malvaza was killed by Terrorbeak. He became a spooky ghost!
+[00:50:00]: [Vote Announcement] rollback passed
+[01:26:23]: [Death Announcement] NeverMore was killed by Starvation. He became a spooky ghost!
+[01:29:03]: [Leave Announcement] Malvaza
+[02:01:20]: [Resurrect Announcement] NeverMore was resurrected by Florid Postern.
+[02:03:52]: [Death Announcement] NeverMore was killed by Darkness. He became a spooky ghost!
+[02:04:17]: [Death Announcement] Malvaza was killed by Darkness. He became a spooky ghost!
+[02:04:38]: [Resurrect Announcement] NeverMore was resurrected by Florid Postern.
+[02:04:44]: [Resurrect Announcement] Malvaza was resurrected by Florid Postern.
+[02:04:58]: [Death Announcement] Malvaza was killed by Darkness. He became a spooky ghost!
+[02:05:05]: [Resurrect Announcement] Malvaza was resurrected by Florid Postern.
+[02:05:26]: [Death Announcement] Malvaza was killed by Darkness. He became a spooky ghost!
+[02:05:38]: [Resurrect Announcement] Malvaza was resurrected by Florid Postern.
+[02:14:17]: [Leave Announcement] Malvaza
